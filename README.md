@@ -1,2 +1,2 @@
 # repo-Team17
-(Rodrigo Alanis, Arthur Dao, and Aidan Ruiz)
+(Rodrigo Alanis, Arthur Dao, Elvedin Handzic, and Aidan Ruiz)

@@ -29,12 +29,4 @@ void Party::setVotes(int numberOfVotes) {
   this->votes = numberOfVotes;
 }
 
-void Party::addVoteToCandidate(Candidate& candidate) {
-  for (Candidate& c : candidates) {
-    if (c.getName() == candate.getName()) {
-      c.votes += 1;
-      break;
-    }
-  }
-}
 

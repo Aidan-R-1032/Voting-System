@@ -22,7 +22,7 @@ class OPL : public IElectionDataType {
   * @brief Sorts the Candidates based off of the votes of each Candidate.
   */
 
-  void sortCandidatesByVotes() {
+  void sortCandidatesByVotes(std::vector<Candidate>& candidates) {
   }
 
 };

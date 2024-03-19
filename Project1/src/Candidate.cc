@@ -12,7 +12,7 @@ std::string Candidate::getParty() {
 }
 
 std::string Candidate::getName() {
-  return this-name;
+  return this->name;
 }
 
 int Candidate::getPartyRank() {

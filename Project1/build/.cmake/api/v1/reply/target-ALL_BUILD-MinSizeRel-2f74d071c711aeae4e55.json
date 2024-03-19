@@ -1,0 +1,39 @@
+{
+	"backtrace" : 0,
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : 
+		[
+			"C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			}
+		]
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "gtest::@369a68ff1f44c4df30d3"
+		},
+		{
+			"id" : "gtest_main::@369a68ff1f44c4df30d3"
+		},
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "ALL_BUILD::@369a68ff1f44c4df30d3",
+	"isGeneratorProvided" : true,
+	"name" : "ALL_BUILD",
+	"paths" : 
+	{
+		"build" : "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-build/googletest",
+		"source" : "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest"
+	},
+	"sources" : [],
+	"type" : "UTILITY"
+}

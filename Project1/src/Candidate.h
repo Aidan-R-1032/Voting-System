@@ -18,11 +18,9 @@ class Candidate {
    * @param party the party that the candidate is a member of
    * @param ranking the candidates rank within their party
    */
-  Candidate(std::string name, std::string party, int ranking) {
-    name = name;
-    party = party;
-    ranking = ranking;
-  }
+  Candidate(std::string name, std::string party, int ranking):
+   name(name), party(party), ranking(ranking){}
+  
   /**
    * @brief gets the name of the candidate
    * @return string representing the name of the candidate
@@ -47,7 +45,7 @@ class Candidate {
    * @brief alters the number of votes the candidate has received
    * @param v the number to set the vote tally to
   */
-  int setVotes(int v) { votes = v; }
+  void setVotes(int v) { votes = v; }
 
  private:
   std::string name;

@@ -9,7 +9,7 @@ std::string Party::getName() {
   return this->name;
 }
 
-void Party::addCandidate(candidate c) {
+void Party::addCandidate(Candidate c) {
   this->candidates.push_back(c);
 }
 

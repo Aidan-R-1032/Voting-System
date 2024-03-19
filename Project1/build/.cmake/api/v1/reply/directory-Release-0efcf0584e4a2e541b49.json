@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-build",
+		"source" : "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src"
+	}
+}

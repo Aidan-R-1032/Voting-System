@@ -1,8 +1,8 @@
 #ifndef IELECTIONDATATYPE_H_
 #define IELECTIONDATATYPE_H_
 
-#include <Candidate.h>
-#include <Party.h>
+#include "Candidate.h" 
+#include "Party.h"
 
 #include <vector>
 

@@ -1,8 +1,7 @@
 #ifndef PARTY_H_
 #define PARTY_H_
 
-#include <Candidate.h>
-
+#include "Candidate.h" 
 #include <iostream>
 #include <string>
 #include <vector>
@@ -18,7 +17,7 @@ class Party {
    * @brief Constructor for a party object
    * @param name the name of the party
    */
-  Party(std::string name) { name = name; }
+  Party(std::string name):name(name) {}
   /**
   * @brief gets the name of the party
   */

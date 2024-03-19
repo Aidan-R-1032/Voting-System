@@ -1,6 +1,4 @@
 {
-  "cmake.sourceDirectory": "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/Project1/src",
-
   "C_Cpp_Runner.cCompilerPath": "gcc",
   "C_Cpp_Runner.cppCompilerPath": "g++",
   "C_Cpp_Runner.debuggerPath": "gdb",

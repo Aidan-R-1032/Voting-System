@@ -1,5 +1,0 @@
-add_test([=[CandidateTest.ConstructorAndGetters]=]  [==[C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/Debug/tests.exe]==] [==[--gtest_filter=CandidateTest.ConstructorAndGetters]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[CandidateTest.ConstructorAndGetters]=]  PROPERTIES WORKING_DIRECTORY [==[C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-add_test([=[CandidateTest.SetAndGetVotes]=]  [==[C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/Debug/tests.exe]==] [==[--gtest_filter=CandidateTest.SetAndGetVotes]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[CandidateTest.SetAndGetVotes]=]  PROPERTIES WORKING_DIRECTORY [==[C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-set(  tests_TESTS CandidateTest.ConstructorAndGetters CandidateTest.SetAndGetVotes)

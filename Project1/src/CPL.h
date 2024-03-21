@@ -2,6 +2,10 @@
 #define CPL_H_
 
 #include "IElectionDataType.h"
+#include <vector>
+#include <string>
+#include <Party.h>
+#include <Candidate.h>
 
 /**
 * @class Type Class CPL or Closed-Party List

@@ -12,7 +12,9 @@ class OPL : public IElectionDataType {
   public: 
   /**
   * @brief Decides the ineers of an election using open party list method. 
-  * @return Vector containing Cnadidate objects that represents winners. 
+  * @param no parameters needed.
+  * @return Vector containing Cnadidate objects that represents winners.
+  * @throws ExceptionType | There are no ExceptionType when an exception is thrown.  
   */
 
   std::vector<Candidate> calculateWinners() override {
@@ -20,6 +22,9 @@ class OPL : public IElectionDataType {
 
   /**
   * @brief Sorts the Candidates based off of the votes of each Candidate.
+  * @return no return value, this is a void function. 
+  * @param std::vector<Candidate>& candidates
+  * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
 
   void sortCandidatesByVotes(std::vector<Candidate>& candidates) {

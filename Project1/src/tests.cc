@@ -2,6 +2,12 @@
 #include "Candidate.h" 
 #include "Party.h"
 
+#include <fstream>
+#include <sstream>
+#include "CPL.h"
+#include "OPL.h"
+
+
 
 TEST(CandidateTest, ConstructorAndGetters) {
   Candidate candidate("John Doe", "Party A", 1);
@@ -28,6 +34,7 @@ TEST(PartyTest, AddCandidate) {
     EXPECT_EQ(p.getCandidates().size(), 1);
     EXPECT_EQ(p.getCandidates()[0].getName(), "John Doe");
 }
+
 int main(int argc, char **argv) {
   ::testing::InitGoogleTest(&argc, argv);
   return RUN_ALL_TESTS();

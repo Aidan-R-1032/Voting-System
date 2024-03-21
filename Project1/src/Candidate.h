@@ -7,8 +7,9 @@
 
 /**
  * @class Candidate
- * @brief represents a candidate in a election who may or may not belong to a
- * party
+ * @brief represents a candidate in a election who may or may not belong to a party.
+ * @return There is no return value for this class except the functions below that may have a return value. 
+ * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
  */
 class Candidate {
  public:
@@ -17,33 +18,45 @@ class Candidate {
    * @param name the name of the candidate
    * @param party the party that the candidate is a member of
    * @param ranking the candidates rank within their party
+   * @return No Return value for this | Default Constructor.
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    */
   Candidate(std::string name, std::string party, int ranking):
    name(name), party(party), ranking(ranking){}
   
   /**
    * @brief gets the name of the candidate
+   * @param no parameters
    * @return string representing the name of the candidate
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
   std::string getName() { return name; }
   /**
    * @brief gets the associated party of the candidate
+   * @param no parameters
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    * @return string representing the party name
   */
   std::string getParty() { return party; }
   /**
    * @brief gets the candidates party rank
    * @return the party rank of the candidate
+   * @param no paramters needed.
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
   int getPartyRank() { return ranking; }
   /**
    * @brief gets the number of votes the candidate has received
    * @return the number of votes the candidate has received
+   * @param no parameters
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
   int getVotes() { return votes; }
   /**
    * @brief alters the number of votes the candidate has received
    * @param v the number to set the vote tally to
+   * @return returns the votes | Void function
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
   void setVotes(int v) { votes = v; }
 

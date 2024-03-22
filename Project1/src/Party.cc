@@ -1,4 +1,5 @@
 #include "Party.h"
+#include <algorithm>
 
 
 std::vector<Candidate> Party::getCandidates() {
@@ -29,4 +30,11 @@ void Party::setVotes(int numberOfVotes) {
   this->votes = numberOfVotes;
 }
 
+bool compareCandidates(Candidate c1, Candidate c2) {
+  return c1.getPartyRank() < c2.getPartyRank();
+}
+
+void Party::sortCandidatesByRank() {
+  std::sort(candidates.begin(), candidates.end(), compareCandidates);
+}
 

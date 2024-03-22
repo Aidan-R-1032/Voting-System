@@ -20,7 +20,11 @@ class Party {
    * @return No return as this is the class Party. 
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    */
-  Party(std::string name):name(name) {}
+  Party(std::string name) {
+    static int currentKey = 0;
+    key = currentKey;
+    currentKey++;
+  }
   /**
   * @brief Gets the name of the party
   * @param String name
@@ -70,12 +74,24 @@ class Party {
    * @return Returns the number of seats. 
    */
   void setSeats(int s) { seats = s; }
+    /**
+   * @brief sorts the candidates by their party rank
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   */
+  void sortCandidatesByRank() {}
+  /**
+   * @brief gets the party key
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @return Returns the party key. 
+   */
+  int getPartyKey() { return key; }
 
  private:
   std::string name;
   std::vector<Candidate> candidates;
   int votes;
   int seats;
+  int key;
 };
 
 #endif  // PARTY_H_

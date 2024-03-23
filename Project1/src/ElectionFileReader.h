@@ -1,8 +1,8 @@
 #ifndef ELECTIONFILEREADER_H_
 #define ELECTIONFILEREADER_H_
 
-#include <Candidate.h>
-#include <IElectionDataType.h>
+#include "Candidate.h"
+#include "IElectionDataType.h"
 
 #include <iostream>
 #include <vector>

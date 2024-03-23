@@ -21,6 +21,7 @@ class Party {
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    */
   Party(std::string name) {
+    this->name = name;
     static int currentKey = 0;
     key = currentKey;
     currentKey++;

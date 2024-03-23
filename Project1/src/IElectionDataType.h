@@ -16,7 +16,9 @@ class IElectionDataType {
    * @brief Determines the winners of an election
    * @return vector containing Candidate objects that represent winners
    */
-  virtual std::vector<Candidate> calculateWinners() {}
+  virtual std::vector<Candidate> calculateWinners() {
+    return std::vector<Candidate>();
+  }
   /**
    * @brief Writes the audit file containing for this election
    */
@@ -76,6 +78,9 @@ class IElectionDataType {
     candidates.push_back(c);
     parties[0].addCandidate(c);
   }
+
+  std::vector<Party> getParties(){return parties;}
+
 
  protected:
   int numSeats = 0;

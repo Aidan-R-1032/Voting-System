@@ -5,13 +5,13 @@
 
 /**
 * @class Class Type OPL or Open Party List
-* @brief Represents an Open Party List Voting System. 
+* @brief represents an Open Party List Voting System. 
 */
 
 class OPL : public IElectionDataType {
   public: 
   /**
-  * @brief Decides the ineers of an election using open party list method. 
+  * @brief Decides the winners of an election using open party list method. 
   * @param no parameters needed.
   * @return Vector containing Cnadidate objects that represents winners.
   * @throws ExceptionType | There are no ExceptionType when an exception is thrown.  

@@ -1,0 +1,87 @@
+\hypertarget{classOPL}{}\doxysection{OPL Class Reference}
+\label{classOPL}\index{OPL@{OPL}}
+
+
+Inheritance diagram for OPL\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classOPL__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for OPL\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classOPL__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $>$ \mbox{\hyperlink{classOPL_a6159ec5531cf9abee26b559934fa8b15}{calculate\+Winners}} () override
+\begin{DoxyCompactList}\small\item\em Decides the winners of an election using open party list method. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classOPL_aac2cebc988d9ba1c0159b99eb8acba35}{sort\+Candidates\+By\+Votes}} (std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $>$ \&candidates)
+\begin{DoxyCompactList}\small\item\em Sorts the Candidates based off of the votes of each \mbox{\hyperlink{classCandidate}{Candidate}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classOPL_a6159ec5531cf9abee26b559934fa8b15}\label{classOPL_a6159ec5531cf9abee26b559934fa8b15}} 
+\index{OPL@{OPL}!calculateWinners@{calculateWinners}}
+\index{calculateWinners@{calculateWinners}!OPL@{OPL}}
+\doxysubsubsection{\texorpdfstring{calculateWinners()}{calculateWinners()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$>$ OPL\+::calculate\+Winners (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Decides the winners of an election using open party list method. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em no} & parameters needed. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Vector containing Cnadidate objects that represents winners. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. ~\newline
+ \\
+\hline
+\end{DoxyExceptions}
+
+
+Reimplemented from \mbox{\hyperlink{classIElectionDataType_aed2b27a9d789456328197bce74acfa0b}{IElection\+Data\+Type}}.
+
+\mbox{\Hypertarget{classOPL_aac2cebc988d9ba1c0159b99eb8acba35}\label{classOPL_aac2cebc988d9ba1c0159b99eb8acba35}} 
+\index{OPL@{OPL}!sortCandidatesByVotes@{sortCandidatesByVotes}}
+\index{sortCandidatesByVotes@{sortCandidatesByVotes}!OPL@{OPL}}
+\doxysubsubsection{\texorpdfstring{sortCandidatesByVotes()}{sortCandidatesByVotes()}}
+{\footnotesize\ttfamily void OPL\+::sort\+Candidates\+By\+Votes (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $>$ \&}]{candidates }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Sorts the Candidates based off of the votes of each \mbox{\hyperlink{classCandidate}{Candidate}}. 
+
+\begin{DoxyReturn}{Returns}
+no return value, this is a void function. 
+\end{DoxyReturn}
+
+\begin{DoxyParams}{Parameters}
+{\em std\+::vector$<$\+Candidate$>$\&} & candidates \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Project1/src/OPL.\+h\end{DoxyCompactItemize}

@@ -63,7 +63,7 @@ TEST_F(ElectionDataTypeTest, AddPartyDoesNotAddDuplicateParties) {
   EXPECT_EQ(election.getNumParties(), 1);
   election.addParty(Party("Party 1"));
   EXPECT_EQ(election.getNumParties(), 2);
-  // Creating or adding another same party should not increase the count. 
+  // Creating or adding another same party should not increase the count. . 
   election.addParty(Party("Party 1"));
   EXPECT_EQ(election.getNumParties(), 2);
 }

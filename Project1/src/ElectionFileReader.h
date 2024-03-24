@@ -1,8 +1,8 @@
 #ifndef ELECTIONFILEREADER_H_
 #define ELECTIONFILEREADER_H_
 
-#include <Candidate.h>
-#include <IElectionDataType.h>
+#include "Candidate.h"
+#include "IElectionDataType.h"
 
 #include <iostream>
 #include <vector>
@@ -23,10 +23,10 @@ class ElectionFileReader {
    * @brief gets the winners of the election from the data provide by the csv
    * @return the list of candidates that won seats
    */
-  std::vector<Candidate> getWinners(std::string fileName);
+  std::vector<Candidate*> getWinners();
 
  protected:
-  IElectionDataType ed;
+  IElectionDataType* ed;
 };
 
 #endif  // ELECTIONFILEREADER_H_

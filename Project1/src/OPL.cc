@@ -1,28 +1,33 @@
 #include "OPL.h"
 
-//Algorithm 1: SortCandidatesByVotes
+#include <utility>
+#include <vector>
+#include <algorithm>
 
-void OPL::sortCandidatesByVotes(std::vector<Candidate>& candidates) {
-  for (int i = 0; i < candidates.size(); i++) {
-    for (int j = i + 1; j < candidates.size(); j++) {
-      if (candidates[i].getVotes() < candidates[j].getVotes()) {
-        std::swap(candidates[i], candidates[j]);
-      } else if (candidates[i].getVotes() == candidates[j].getVotes()) {
-        if (tieBreaker(candidates[j], candidates[i]) == 1) {
-          std::swap(candidates[i], candidates[j]);
-        }
-      }
-    }
-  }
+// Algorithm 1: SortCandidatesByVotes
+
+// Pass by reference to sort the original vector
+void OPL::sortCandidatesByVotes() {
+  std::sort(candidates.begin(), candidates.end(),
+            [this](Candidate* a, Candidate* b) {
+              // Standard vote comparison
+              if (a->getVotes() != b->getVotes()) {
+                return a->getVotes() > b->getVotes();  // Descending order
+              }
+              // Handling tie with a deterministic approach
+              return static_cast<bool>(
+                  tieBreaker(a, b));  // Ensure tieBreaker is deterministic
+            });
 }
 
 // Algorithm 2: OPL Calculate the winners (calculateWinners)
 
-std::vector<Candidate> OPL::calculateWinners() {
-  std::vector<Candidate> winners;
-  sortCandidatesByVotes(candidates);
-  for (int i = 0; i < getNumSeats(); i++) {
+std::vector<Candidate*> OPL::calculateWinners() {
+  std::vector<Candidate*> winners;
+  sortCandidatesByVotes();
+  for (int i = 0; i < numSeats; i++) {
     winners.push_back(candidates[i]);
   }
-  return winners; 
+  generateAuditFile("OPL", winners);
+  return winners;
 }

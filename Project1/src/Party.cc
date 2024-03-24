@@ -2,7 +2,7 @@
 #include <algorithm>
 
 
-std::vector<Candidate> Party::getCandidates() {
+std::vector<Candidate*> Party::getCandidates() {
   return this->candidates;
 }
 
@@ -10,7 +10,7 @@ std::string Party::getName() {
   return this->name;
 }
 
-void Party::addCandidate(Candidate c) {
+void Party::addCandidate(Candidate* c) {
   this->candidates.push_back(c);
 }
 

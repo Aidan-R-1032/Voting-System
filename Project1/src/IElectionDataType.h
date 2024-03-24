@@ -1,10 +1,19 @@
 #ifndef IELECTIONDATATYPE_H_
 #define IELECTIONDATATYPE_H_
 
-#include "Candidate.h" 
-#include "Party.h"
-
+#include <algorithm>
+#include <cstdlib>
+#include <ctime>
+#include <fstream>
+#include <iostream>
+#include <map>
+#include <sstream>
+#include <string>
+#include <utility>
 #include <vector>
+
+#include "Candidate.h"
+#include "Party.h"
 
 /**
  * @class IElectionDataType
@@ -16,18 +25,101 @@ class IElectionDataType {
    * @brief Determines the winners of an election
    * @return vector containing Candidate objects that represent winners
    */
-  virtual std::vector<Candidate> calculateWinners() {}
+  virtual std::vector<Candidate*> calculateWinners() = 0;
   /**
    * @brief Writes the audit file containing for this election
    */
-  void generateAuditFile() {}
+  void generateAuditFile(std::string electionType,
+                         std::vector<Candidate*> winners) {
+    if (electionType != "CPL") {
+      allocatePartySeats();
+    }
+    std::ofstream fout;
+    std::string outputFile = sourceFile.substr(0, sourceFile.length() - 4);
+    outputFile.append("results.csv");
+    fout.open(outputFile);
+    fout << "Election Type: " << electionType << "\n";
+    fout << "Number of Parties: " << numParties << "\n";
+    fout << "Number of Ballots: " << numBallots << "\n";
+    fout << "Number of Seats: " << numSeats << "\n";
+
+    for (Party* p : parties) {  // organizes candidates by party
+      fout << p->getName() << " Party\n";
+      std::vector<Candidate*> partyCandidates = p->getCandidates();
+      for (Candidate* c : partyCandidates) {
+        fout << c->getName() << "\n";
+      }
+      fout << "\n";
+    }
+    fout << "Largest Remainder Approach Calculation: ";
+    fout << numBallots << "/" << numSeats << "=" << numBallots / numSeats
+         << "\n";
+
+    fout << "Parties, Votes, FirstAllocation Of Seats, Remaining Votes, Second "
+            "Allocation of Seats, Final Seat Total, % of Vote to % of Seats\n";
+    for (Party* p : parties) {
+      fout << p->getName() << ",";
+      fout << p->getVotes() << ",";
+      fout << p->getFirstAlloc() << ",";
+      fout << p->getRemainder() << ",";
+      fout << p->getSecondAlloc() << ",";
+      fout << p->getSeats() << ",";
+      int percentOfVote = int((static_cast<double>(p->getVotes()) /
+                               static_cast<double>(numBallots)) *
+                              100.0);
+      int percentOfSeats = int(
+          (static_cast<double>(p->getSeats()) / static_cast<double>(numSeats)) *
+          100.0);
+      fout << percentOfVote << "% / " << percentOfSeats << "%\n";
+    }
+    fout << "\nWinners:\n";
+    for (Candidate* c : winners) {
+      fout << c->getName() << "," << c->getParty() << "\n";
+    }
+    fout.close();
+  }
+  /**
+   * @brief Allocates seats to parties based on the largest remainder method
+   * @param no parameters needed.
+   * @return None because it is a void function.
+   * @throws ExceptionType | There are no ExceptionType when an exception is
+   * thrown.
+   */
+  void allocatePartySeats() {
+    int remainingSeats = numSeats;        // number of seats to be distributed
+    int divider = numBallots / numSeats;  // used for first allocation of seats
+
+    for (Party* p : parties) {
+      int seats = p->getVotes() / divider;
+      int remainder = p->getVotes() % divider;
+      p->setSeats(seats);  // first allocation of seats
+      p->setFirstAlloc(seats);
+      p->setRemainder(remainder);
+      remainingSeats -= seats;
+    }
+    std::sort(parties.begin(), parties.end(), [](Party* a, Party* b) {
+      return a->getRemainder() < b->getRemainder();
+    });
+    int index = 1;
+    while (remainingSeats > 0) {  // while seats remain
+      Party* largestRemainParty = parties[parties.size() - index];
+      largestRemainParty->setSecondAlloc(1);
+      largestRemainParty->setSeats(largestRemainParty->getSeats() + 1);
+      index++;
+      remainingSeats -= 1;
+    }
+  }
   /**
    * @brief determines which of two candidates wins in the event of a tie
    * @param candidate1 the first candidate participating
    * @param candidate2 the second candidate participating
    * @return 1 if candidate1 wins, 0 if candidate2 wins
    */
-  int tieBreaker(Candidate candidate1, Candidate candidate2) {}
+  int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
+    srand(time(0));
+    int randomNum = rand();
+    return randomNum % 2;
+  }
   /**
    * @brief returns the number of seats up for election
    * @return the number of seats up for election
@@ -38,6 +130,11 @@ class IElectionDataType {
    * @param s the new number of seats up for electoin
    */
   void setNumSeats(int s) { numSeats = s; }
+  /**
+   * @brief alters the number of ballots
+   * @param b the new number of ballots
+   */
+  void setNumBallots(int b) { numBallots = b; }
   /**
    * @brief gets the number of candidates participating in this election
    * @return the number of candidates participating in the election
@@ -51,10 +148,10 @@ class IElectionDataType {
   /**
    * @brief adds a party to the election, no two parties can have the same name
    */
-  void addParty(Party p) {
+  void addParty(Party* p) {
     bool ok = true;
-    for (Party party : parties) {
-      if (party.getName().compare(p.getName()) == 0) {
+    for (Party* party : parties) {
+      if (party->getName().compare(p->getName()) == 0) {
         ok = false;
       }
     }
@@ -66,24 +163,59 @@ class IElectionDataType {
   /**
    * @brief adds a candidate to the election
    */
-  void addCandidate(Candidate c) {
-    for (Party party : parties) {
-      if (party.getName().compare(c.getName()) == 0) {
-        party.addCandidate(c);
+  void addCandidate(Candidate* c) {
+    for (Party* party : parties) {
+      if (party->getName().compare(c->getParty()) == 0) {
+        party->addCandidate(c);
         break;
       }
     }
     candidates.push_back(c);
-    parties[0].addCandidate(c);
   }
+  /**
+   * @brief sets the name of the source file
+   * @param sf the name of the source file
+   */
+  void setSourceFile(std::string sf) { sourceFile = sf; }
+  /**
+   * @brief gets the name of the file where the data originated
+   */
+  std::string getSourceFile() { return sourceFile; }
+  /**
+   * @brief adds a vote to the candidate in the vector at a specified index
+   * @param index the index of the candidate in the candidates vector
+   */
+  void addCandidateVote(int index) {
+    Candidate* c = candidates[index];
+    c->setVotes(c->getVotes() + 1);
+  }
+  /**
+   * @brief adds a vote to the candidate in the vector at a specified index
+   * @param index the index of the candidate in the candidates vector
+   */
+  void addPartyVote(int index) {
+    Party* p = parties[index];
+    p->setVotes(p->getVotes() + 1);
+  }
+  /**
+   * @brief gets the candidate at a specific index
+   * @param index the index of the candidate in the candidates vector
+   */
+  Candidate* candidateAt(int index) { return candidates[index]; }
+  /**
+   * @brief gets the party at a specific index
+   * @param index the index of the party in the parties vector
+   */
+  Party* partyAt(int index) { return parties[index]; }
 
  protected:
   int numSeats = 0;
   int numBallots = 0;
   int numCandidates = 0;
-  int numParties = 1;
-  std::vector<Party> parties = {Party("Independents")};
-  std::vector<Candidate> candidates = {};
+  int numParties = 0;
+  std::vector<Party*> parties = {};
+  std::vector<Candidate*> candidates = {};
+  std::string sourceFile;
 };
 
 #endif  // IELECTIONDATATYPE_H_

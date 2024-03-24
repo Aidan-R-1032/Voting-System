@@ -4,8 +4,8 @@
 #include "IElectionDataType.h"
 #include <vector>
 #include <string>
-#include <Party.h>
-#include <Candidate.h>
+#include "Party.h"
+#include "Candidate.h"
 
 /**
 * @class Type Class CPL or Closed-Party List
@@ -24,17 +24,7 @@ class CPL : public IElectionDataType {
   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
 
-  std::vector<Candidate> calculateWinners() override {
-  }
-
-  /**
-  * @brief Allocates seats to parties based on the largest remainder method
-  * @param no parameters needed.
-  * @return None because it is a void function. 
-  * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
-  */
-  void allocatePartySeats() {
-  }
+  std::vector<Candidate*> calculateWinners() ;
 
 };
 

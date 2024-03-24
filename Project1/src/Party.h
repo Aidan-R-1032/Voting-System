@@ -39,14 +39,14 @@ class Party {
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    * @return std::string<Candidate> that represents a list of the candidates
    */
-  std::vector<Candidate> getCandidates() { return this->candidates; }
+  std::vector<Candidate*> getCandidates() { return this->candidates; }
   /**
    * @brief adds a candidate to the party
    * @param No parameters need as this is a get Function.
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    * @return Returns the candidate that is being pointed at.
    */
-  void addCandidate(Candidate c) { candidates.push_back(c); }
+  void addCandidate(Candidate* c) { candidates.push_back(c); }
   /**
    * @brief gets the number of votes this party has received
    * @param Specific Candidate "c".
@@ -86,13 +86,54 @@ class Party {
    * @return Returns the party key. 
    */
   int getPartyKey() { return key; }
+  /**
+   * @brief gets the first seat allocation
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @return Returns the first seat allocation 
+   */
+  int getFirstAlloc() { return firstAlloc; }
+  /**
+   * @brief gets the second seat allocation
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @return Returns the second seat allocation 
+   */
+  int getSecondAlloc() { return secondAlloc; }
+  /**
+   * @brief gets the remainder for seat allocation
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @return Returns the remainder for seat allocatoin
+   */
+  int getRemainder() { return remainder; }
+  /**
+   * @brief sets the first seat allocation
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @param f the first seat allocation 
+   */
+  void setFirstAlloc(int f) { firstAlloc = f; }
+  /**
+   * @brief sets the second seat allocation
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @param s the second seat allocation 
+   */
+  void setSecondAlloc(int s) { secondAlloc = s; }
+  /**
+   * @brief sets the remainder for seat allocation
+   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+   * @param r the remainder 
+   */
+  void setRemainder(int r) { remainder = r; }
+
+
 
  private:
   std::string name;
-  std::vector<Candidate> candidates;
+  std::vector<Candidate*> candidates;
   int votes;
   int seats;
   int key;
+  int firstAlloc = 0;
+  int secondAlloc = 0;
+  int remainder = 0;
 };
 
 #endif  // PARTY_H_

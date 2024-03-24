@@ -24,28 +24,7 @@ class CPL : public IElectionDataType {
   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
 
-  std::vector<Candidate> calculateWinners() override {
-    allocatePartySeats();
-  std::vector<Candidate> winners = {};
-  for (Party p : parties) {
-    p.sortCandidatesByRank();  // orders candidates by their party rank
-    for (int i = 0; i < p.getSeats(); i++) {
-      winners.push_back(p.getCandidates()[i]);  // selects winners from the
-                                                // party (if applicable)
-    }
-  }
-  generateAuditFile();
-  return winners;
-  }
-
-  /**
-  * @brief Allocates seats to parties based on the largest remainder method
-  * @param no parameters needed.
-  * @return None because it is a void function. 
-  * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
-  */
-  void allocatePartySeats() {
-  }
+  std::vector<Candidate*> calculateWinners() override;
 
 };
 

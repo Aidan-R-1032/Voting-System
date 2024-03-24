@@ -4,8 +4,8 @@
 #include "IElectionDataType.h"
 #include <vector>
 #include <string>
-#include <Party.h>
-#include <Candidate.h>
+#include "Party.h"
+#include "Candidate.h"
 
 /**
 * @class ClosedPartyList
@@ -25,6 +25,17 @@ class CPL : public IElectionDataType {
   */
 
   std::vector<Candidate> calculateWinners() override {
+    allocatePartySeats();
+  std::vector<Candidate> winners = {};
+  for (Party p : parties) {
+    p.sortCandidatesByRank();  // orders candidates by their party rank
+    for (int i = 0; i < p.getSeats(); i++) {
+      winners.push_back(p.getCandidates()[i]);  // selects winners from the
+                                                // party (if applicable)
+    }
+  }
+  generateAuditFile();
+  return winners;
   }
 
   /**

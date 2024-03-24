@@ -5,26 +5,27 @@
 
 // Algorithm 3 --> calculate the winners (CPL::calculateWinners)
 
-bool compareRemainders(std::pair<Party, int> p1, std::pair<Party, int> p2) {
+bool compareRemainders(std::pair<Party*, int>& p1, std::pair<Party*, int>& p2) {
   return p1.second < p2.second;
 }
 
 void CPL::allocatePartySeats() {
-  std::vector<Party, int> remainders =
-      {};  // holds the remainder needed for second allocation
+  std::vector<std::pair<Party*, int>> remainders;  // holds the remainder needed for second allocation
   int remainingSeats = numSeats;        // number of seats to be distributed
   int divider = numBallots / numSeats;  // used for first allocation of seats
-  for (Party p : parties) {
-    p.setSeats(p.getVotes() / divider);  // first allocation of seats
-    remainingSeats -= p.getVotes();
-    remainders[p.getPartyKey()] = p, p.getVotes() % divider;
+  for (Party& p : parties) {
+    p.setSeats((p.getVotes() / divider));  // first allocation of seats
+    remainingSeats -= (p.getVotes()/divider);
+    int remainder =  p.getVotes() % divider;
+    remainders.push_back(std::make_pair(&p, remainder));
+    // [p.getPartyKey()] = p, p.getVotes() % divider;
   }
   std::sort(remainders.begin(), remainders.end(), compareRemainders);
-  while (remainingSeats > 0) {
-    Party largestP = remainders.back().first;  // party with greatest remainder
-    remainders.pop_back();
-    largestP.setSeats(largestP.getSeats() + 1);  // second allocation of seats
-    remainingSeats -= 1;
+  while (remainingSeats > 0 && !remainders.empty()) {
+    Party* partyWithLargestRemainder = remainders.back().first;// party with greatest remainder
+        partyWithLargestRemainder->setSeats(partyWithLargestRemainder->getSeats() + 1);
+        remainders.pop_back();
+        remainingSeats--;
   }
 }
 

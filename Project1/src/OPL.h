@@ -18,6 +18,12 @@ class OPL : public IElectionDataType {
   */
 
   std::vector<Candidate> calculateWinners() override {
+    std::vector<Candidate> winners;
+  sortCandidatesByVotes(candidates);
+  for (int i = 0; i < getNumSeats(); i++) {
+    winners.push_back(candidates[i]);
+  }
+  return winners; 
   }
 
   /**

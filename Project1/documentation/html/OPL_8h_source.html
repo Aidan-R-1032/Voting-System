@@ -76,21 +76,28 @@ $(function() {
 <div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160; </div>
 <div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="preprocessor">#include &quot;IElectionDataType.h&quot;</span></div>
 <div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160; </div>
-<div class="line"><a name="l00014"></a><span class="lineno"><a class="line" href="classOPL.html">   14</a></span>&#160;<span class="keyword">class </span><a class="code" href="classOPL.html">OPL</a> : <span class="keyword">public</span> <a class="code" href="classIElectionDataType.html">IElectionDataType</a> {</div>
-<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;  <span class="keyword">public</span>: </div>
-<div class="line"><a name="l00023"></a><span class="lineno"><a class="line" href="classOPL.html#a6159ec5531cf9abee26b559934fa8b15">   23</a></span>&#160;  std::vector&lt;Candidate&gt; <a class="code" href="classOPL.html#a6159ec5531cf9abee26b559934fa8b15">calculateWinners</a>()<span class="keyword"> override </span>{</div>
-<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;  }</div>
-<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160; </div>
-<div class="line"><a name="l00033"></a><span class="lineno"><a class="line" href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">   33</a></span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">sortCandidatesByVotes</a>(std::vector&lt;Candidate&gt;&amp; candidates) {</div>
-<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;  }</div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160; </div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;};</div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160; </div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;<span class="preprocessor">#endif </span></div>
+<div class="line"><a name="l00011"></a><span class="lineno"><a class="line" href="classOPL.html">   11</a></span>&#160;<span class="keyword">class </span><a class="code" href="classOPL.html">OPL</a> : <span class="keyword">public</span> <a class="code" href="classIElectionDataType.html">IElectionDataType</a> {</div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;  <span class="keyword">public</span>: </div>
+<div class="line"><a name="l00020"></a><span class="lineno"><a class="line" href="classOPL.html#a6159ec5531cf9abee26b559934fa8b15">   20</a></span>&#160;  std::vector&lt;Candidate&gt; <a class="code" href="classOPL.html#a6159ec5531cf9abee26b559934fa8b15">calculateWinners</a>()<span class="keyword"> override </span>{</div>
+<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;    std::vector&lt;Candidate&gt; winners;</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;  <a class="code" href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">sortCandidatesByVotes</a>(candidates);</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; <a class="code" href="classIElectionDataType.html#a8f7dd1eb85dc7770da7282fa41c7d603">getNumSeats</a>(); i++) {</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;    winners.push_back(candidates[i]);</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;  }</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;  <span class="keywordflow">return</span> winners; </div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;  }</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160; </div>
+<div class="line"><a name="l00036"></a><span class="lineno"><a class="line" href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">   36</a></span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">sortCandidatesByVotes</a>(std::vector&lt;Candidate&gt;&amp; candidates) {</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;  }</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160; </div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;};</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160; </div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;<span class="preprocessor">#endif </span></div>
 <div class="ttc" id="aclassIElectionDataType_html"><div class="ttname"><a href="classIElectionDataType.html">IElectionDataType</a></div><div class="ttdoc">represents an election in a politcal system</div><div class="ttdef"><b>Definition:</b> IElectionDataType.h:13</div></div>
-<div class="ttc" id="aclassOPL_html"><div class="ttname"><a href="classOPL.html">OPL</a></div><div class="ttdef"><b>Definition:</b> OPL.h:14</div></div>
-<div class="ttc" id="aclassOPL_html_a6159ec5531cf9abee26b559934fa8b15"><div class="ttname"><a href="classOPL.html#a6159ec5531cf9abee26b559934fa8b15">OPL::calculateWinners</a></div><div class="ttdeci">std::vector&lt; Candidate &gt; calculateWinners() override</div><div class="ttdoc">Decides the winners of an election using open party list method.</div><div class="ttdef"><b>Definition:</b> OPL.h:23</div></div>
-<div class="ttc" id="aclassOPL_html_aac2cebc988d9ba1c0159b99eb8acba35"><div class="ttname"><a href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">OPL::sortCandidatesByVotes</a></div><div class="ttdeci">void sortCandidatesByVotes(std::vector&lt; Candidate &gt; &amp;candidates)</div><div class="ttdoc">Sorts the Candidates based off of the votes of each Candidate.</div><div class="ttdef"><b>Definition:</b> OPL.h:33</div></div>
+<div class="ttc" id="aclassIElectionDataType_html_a8f7dd1eb85dc7770da7282fa41c7d603"><div class="ttname"><a href="classIElectionDataType.html#a8f7dd1eb85dc7770da7282fa41c7d603">IElectionDataType::getNumSeats</a></div><div class="ttdeci">int getNumSeats()</div><div class="ttdoc">returns the number of seats up for election</div><div class="ttdef"><b>Definition:</b> IElectionDataType.h:37</div></div>
+<div class="ttc" id="aclassOPL_html"><div class="ttname"><a href="classOPL.html">OPL</a></div><div class="ttdef"><b>Definition:</b> OPL.h:11</div></div>
+<div class="ttc" id="aclassOPL_html_a6159ec5531cf9abee26b559934fa8b15"><div class="ttname"><a href="classOPL.html#a6159ec5531cf9abee26b559934fa8b15">OPL::calculateWinners</a></div><div class="ttdeci">std::vector&lt; Candidate &gt; calculateWinners() override</div><div class="ttdoc">Decides the winners of an election using open party list method.</div><div class="ttdef"><b>Definition:</b> OPL.h:20</div></div>
+<div class="ttc" id="aclassOPL_html_aac2cebc988d9ba1c0159b99eb8acba35"><div class="ttname"><a href="classOPL.html#aac2cebc988d9ba1c0159b99eb8acba35">OPL::sortCandidatesByVotes</a></div><div class="ttdeci">void sortCandidatesByVotes(std::vector&lt; Candidate &gt; &amp;candidates)</div><div class="ttdoc">Sorts the Candidates based off of the votes of each Candidate.</div><div class="ttdef"><b>Definition:</b> OPL.h:36</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

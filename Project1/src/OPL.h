@@ -4,7 +4,7 @@
 #include "IElectionDataType.h"
 
 /**
-* @class Class Type OPL or Open Party List
+* @class OpenPartyList
 * @brief represents an Open Party List Voting System. 
 */
 

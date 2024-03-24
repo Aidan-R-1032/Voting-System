@@ -79,7 +79,7 @@ TEST_F(ElectionDataTypeTest, AddCandidateAddsCandidateToParty) {
   EXPECT_EQ(election.getNumCandidates(), 2);
   EXPECT_EQ(election.getNumParties(), 3);
   EXPECT_EQ(election.parties[0].getNumCandidates(), 1); 
-  // Party 1 is at Index 1 assumption.
+  // Party 1 is at Index 1 assumption. .
   EXPECT_EQ(election.parties[1].getNumCandidates(), 1);
   // Party 2 is at Indext 2 assumption..
 }

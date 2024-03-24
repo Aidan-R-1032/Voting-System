@@ -208,6 +208,9 @@ class IElectionDataType {
    */
   Party* partyAt(int index) { return parties[index]; }
 
+  std::vector<Party*> getParties(){return parties;}
+
+
  protected:
   int numSeats = 0;
   int numBallots = 0;

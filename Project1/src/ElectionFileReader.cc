@@ -51,6 +51,7 @@ void ElectionFileReader::readFile(std::string filename) {
         Party* newParty = new Party(partyName);
         ed->addParty(newParty);
         lastPartyName = partyName;
+        numParties++;
       }
       Candidate* newCandidate = new Candidate(candidateName, partyName, 0);
       ed->addCandidate(newCandidate);
@@ -99,6 +100,7 @@ void ElectionFileReader::readFile(std::string filename) {
                                    // at the end of buffer
         Candidate* newCandidate = new Candidate(candidateName, partyName, rank);
         ed->addCandidate(newCandidate);
+        numCandidates++;
         rank++;  // candidates are organized by rank
       }
     }

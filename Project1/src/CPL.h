@@ -8,10 +8,10 @@
 #include "Candidate.h"
 
 /**
-* @class Type Class CPL or Closed-Party List
-* @brief Represents a Closed-Party List Voting System
+* @class ClosedPartyList
+* @brief represents a Closed-Party List Voting System
 * @return No Return Value
-* @param no Parameters
+* @param no parameters
 * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
 */
 
@@ -24,7 +24,7 @@ class CPL : public IElectionDataType {
   * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
 
-  std::vector<Candidate*> calculateWinners() ;
+  std::vector<Candidate*> calculateWinners() override;
 
 };
 

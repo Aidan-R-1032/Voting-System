@@ -169,11 +169,6 @@ TEST_F(ElectionDataTypeTest, AddCandidateAddsCandidateToParty) {
   EXPECT_EQ(election.parties[1].getNumCandidates(), 1);
   // Party 2 is at Indext 2 assumption..
 }
-
-
-
-
-
 int main(int argc, char **argv) {
   ::testing::InitGoogleTest(&argc, argv);
   return RUN_ALL_TESTS();

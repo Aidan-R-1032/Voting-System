@@ -139,12 +139,12 @@ class IElectionDataType {
    * @brief gets the number of candidates participating in this election
    * @return the number of candidates participating in the election
    */
-  int getNumCandidates() { return numCandidates; }
+  int getNumCandidates() { return candidates.size(); }
   /**
    * @brief gets the number of parties participating in this election
    * @return the number of parties participating in the election
    */
-  int getNumParties() { return numParties; }
+  int getNumParties() { return parties.size(); }
   /**
    * @brief adds a party to the election, no two parties can have the same name
    */
@@ -167,6 +167,7 @@ class IElectionDataType {
     for (Party* party : parties) {
       if (party->getName().compare(c->getParty()) == 0) {
         party->addCandidate(c);
+        numCandidates++;
         break;
       }
     }

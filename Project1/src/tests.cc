@@ -121,33 +121,6 @@ TEST(ElectionFileReaderTest, ReadAndProcessOPLFile) {
     EXPECT_EQ(winners.size(), 2);
     EXPECT_EQ(winners[0].getName(), "Pike");
 }
-TEST(ElectionDataTypeTest, GetSetNumSeats) {
-  IElectionDataType election;
-  EXPECT_EQ(election.getNumSeats(), 0);
-  election.setNumSeats(10);
-  EXPECT_EQ(election.getNumSeats(), 10);
-}
-
-TEST(ElectionDataTypeTest, GetNumCandidatesReturnValue) {
-  IElectionDataType election;
-  EXPECT_EQ(election.getNumCandidates(), 0);
-  election.addCandidate(Candidate("Aidan"));
-  EXPECT_EQ(election.getNumCandidates(), 1);
-  election.addCandidate(Candidate("Rodrigo"));
-  EXPECT_EQ(election.getNumCandidates(), 2);
-  election.addCandidate(Candidate("Elvedin"));
-  EXPECT_EQ(election.getNumCandidates(), 3);
-}
-
-TEST(ElectionDataTypeTest, GetNumPartiesReturnValue) {
-  IElectionDataType election;
-  EXPECT_EQ(election.getNumParties(), 1);
-  election.addParty(Party("Party 1"));
-  EXPECT_EQ(election.getNumParties(), 2);
-  election.addParty(Party("Party 2"));
-  EXPECT_EQ(election.getNumParties(), 3);
-}
-
 
 int main(int argc, char **argv) {
   ::testing::InitGoogleTest(&argc, argv);

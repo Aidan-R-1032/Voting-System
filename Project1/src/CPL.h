@@ -8,13 +8,8 @@
 #include "Candidate.h"
 
 /**
-* @class ClosedPartyList
-* @brief represents a Closed-Party List Voting System
-* @return No Return Value
-* @param no parameters
-* @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
+* @brief Class representing the Closed Party List method for election.
 */
-
 class CPL : public IElectionDataType {
   public:
   /**

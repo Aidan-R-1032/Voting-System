@@ -2,7 +2,17 @@
 \label{classCPL}\index{CPL@{CPL}}
 
 
-Inheritance diagram for CPL\+:\nopagebreak
+Class representing the Closed \mbox{\hyperlink{classParty}{Party}} List method for election.  
+
+
+
+
+{\ttfamily \#include $<$CPL.\+h$>$}
+
+
+
+Inheritance diagram for CPL\+:
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -11,7 +21,8 @@ Inheritance diagram for CPL\+:\nopagebreak
 \end{figure}
 
 
-Collaboration diagram for CPL\+:\nopagebreak
+Collaboration diagram for CPL\+:
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -21,42 +32,20 @@ Collaboration diagram for CPL\+:\nopagebreak
 \doxysubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $>$ \mbox{\hyperlink{classCPL_a47ddfc234c8bb3512d5420df80f89539}{calculate\+Winners}} () override
-\begin{DoxyCompactList}\small\item\em Traverses and determines the winners of an election based on using the Closed \mbox{\hyperlink{classParty}{Party}} List Method. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{classCPL_a55dd024efbb68cfc3aae99049c9a205f}{allocate\+Party\+Seats}} ()
-\begin{DoxyCompactList}\small\item\em Allocates seats to parties based on the largest remainder method. \end{DoxyCompactList}\end{DoxyCompactItemize}
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classCPL_aaae96b3a11470823719d670157090b70}{calculate\+Winners}} () override
+\begin{DoxyCompactList}\small\item\em Traverses and determines the winners of an election based on using the Closed \mbox{\hyperlink{classParty}{Party}} List Method. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsection*{Additional Inherited Members}
 
 
+\doxysubsection{Detailed Description}
+Class representing the Closed \mbox{\hyperlink{classParty}{Party}} List method for election. 
+
 \doxysubsection{Member Function Documentation}
-\mbox{\Hypertarget{classCPL_a55dd024efbb68cfc3aae99049c9a205f}\label{classCPL_a55dd024efbb68cfc3aae99049c9a205f}} 
-\index{CPL@{CPL}!allocatePartySeats@{allocatePartySeats}}
-\index{allocatePartySeats@{allocatePartySeats}!CPL@{CPL}}
-\doxysubsubsection{\texorpdfstring{allocatePartySeats()}{allocatePartySeats()}}
-{\footnotesize\ttfamily void CPL\+::allocate\+Party\+Seats (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
-
-
-
-Allocates seats to parties based on the largest remainder method. 
-
-
-\begin{DoxyParams}{Parameters}
-{\em no} & parameters needed. \\
-\hline
-\end{DoxyParams}
-\begin{DoxyReturn}{Returns}
-None because it is a void function. 
-\end{DoxyReturn}
-
-\begin{DoxyExceptions}{Exceptions}
-{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
-\hline
-\end{DoxyExceptions}
-\mbox{\Hypertarget{classCPL_a47ddfc234c8bb3512d5420df80f89539}\label{classCPL_a47ddfc234c8bb3512d5420df80f89539}} 
+\mbox{\Hypertarget{classCPL_aaae96b3a11470823719d670157090b70}\label{classCPL_aaae96b3a11470823719d670157090b70}} 
 \index{CPL@{CPL}!calculateWinners@{calculateWinners}}
 \index{calculateWinners@{calculateWinners}!CPL@{CPL}}
 \doxysubsubsection{\texorpdfstring{calculateWinners()}{calculateWinners()}}
-{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$>$ CPL\+::calculate\+Winners (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$\ast$$>$ CPL\+::calculate\+Winners (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -77,7 +66,7 @@ Returns a Vector that contains the \mbox{\hyperlink{classCandidate}{Candidate}} 
 \end{DoxyExceptions}
 
 
-Reimplemented from \mbox{\hyperlink{classIElectionDataType_aed2b27a9d789456328197bce74acfa0b}{IElection\+Data\+Type}}.
+Implements \mbox{\hyperlink{classIElectionDataType_aab05b3132df337a7c3df733fd696a02f}{IElection\+Data\+Type}}.
 
 
 

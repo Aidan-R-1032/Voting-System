@@ -25,7 +25,7 @@ class ElectionFileReader {
    */
   std::vector<Candidate*> getWinners();
 
- protected:
+protected:
   IElectionDataType* ed;
 };
 

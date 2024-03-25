@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <utility>
 
+
 // Algorithm 3 --> calculate the winners (CPL::calculateWinners)
 
 std::vector<Candidate*> CPL::calculateWinners() {

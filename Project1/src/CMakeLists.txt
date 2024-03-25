@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.14)  
+cmake_minimum_required(VERSION 3.14)
 
 project(VotingSystem)
 
@@ -13,9 +13,18 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(googletest)
 
-add_executable(tests tests.cc) 
+set(PROJECT_SOURCES
+    ElectionFileReader.cc
+    OPL.cc
+    CPL.cc
+    IElectionDataType.h
+)
 
-target_link_libraries(tests PRIVATE gtest_main) 
+add_executable(tests tests.cc ${PROJECT_SOURCES})
+
+target_link_libraries(tests PRIVATE gtest_main)
 
 include(GoogleTest)
 gtest_discover_tests(tests)
+
+target_include_directories(tests PRIVATE ${PROJECT_SOURCE_DIR})

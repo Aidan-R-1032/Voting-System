@@ -5,6 +5,7 @@ Candidate::Candidate(std::string party, std::string name, int ranking) {
   this->party = party;
   this->ranking = ranking;
   this->votes = 0; //Default value to be 0. 
+  this->coinTossResult = -1;
 }
 
 std::string Candidate::getParty() {
@@ -26,3 +27,4 @@ int Candidate::getVotes() {
 void Candidate::setVotes(int numberOfVotes) {
   this->votes = numberOfVotes;
 }
+

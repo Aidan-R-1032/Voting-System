@@ -86,6 +86,7 @@
   </PropertyGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest/include" /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest"</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
@@ -105,10 +106,10 @@
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -143,6 +144,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest/include" /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest"</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <ExceptionHandling>Sync</ExceptionHandling>
@@ -162,10 +164,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -200,6 +202,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest/include" /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest"</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <ExceptionHandling>Sync</ExceptionHandling>
@@ -219,10 +222,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -257,6 +260,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
     <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest/include" /external:I "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/_deps/googletest-src/googletest"</AdditionalOptions>
       <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
       <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
@@ -275,10 +279,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     </ClCompile>
     <ResourceCompile>
       <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ResourceCompile>
     <Midl>
-      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest\include;C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\_deps\googletest-src\googletest;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
       <HeaderFileName>%(Filename).h</HeaderFileName>
       <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
@@ -370,6 +374,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src\tests.cc" />
+    <ClCompile Include="C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src\ElectionFileReader.cc" />
+    <ClCompile Include="C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src\OPL.cc" />
+    <ClCompile Include="C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src\CPL.cc" />
+    <ClInclude Include="C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\Project1\src\IElectionDataType.h" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="C:\Users\Rodri\Desktop\Csci 5801\repo-Team17\build\ZERO_CHECK.vcxproj">

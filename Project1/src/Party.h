@@ -128,8 +128,8 @@ class Party {
  private:
   std::string name;
   std::vector<Candidate*> candidates;
-  int votes;
-  int seats;
+  int votes = 0;
+  int seats = 0;
   int key;
   int firstAlloc = 0;
   int secondAlloc = 0;

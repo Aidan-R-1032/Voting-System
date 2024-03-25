@@ -90,6 +90,7 @@ class IElectionDataType {
     int divider = numBallots / numSeats;  // used for first allocation of seats
 
     for (Party* p : parties) {
+
       int seats = p->getVotes() / divider;
       int remainder = p->getVotes() % divider;
       p->setSeats(seats);  // first allocation of seats
@@ -109,17 +110,32 @@ class IElectionDataType {
       remainingSeats -= 1;
     }
   }
-  /**
+  
+
+  void preAssignCoinTossResults() {
+    srand(static_cast<unsigned int>(time(nullptr)));
+    for (Candidate* candidate : candidates) {
+        candidate->setCoinTossResult(rand() % 2); 
+    }
+}
+/**
    * @brief determines which of two candidates wins in the event of a tie
    * @param candidate1 the first candidate participating
    * @param candidate2 the second candidate participating
    * @return 1 if candidate1 wins, 0 if candidate2 wins
    */
-  int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
-    srand(time(0));
-    int randomNum = rand();
-    return randomNum % 2;
-  }
+int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
+    if (candidate1->getCoinTossResult() == candidate2->getCoinTossResult()) {
+        return candidate1->getName() < candidate2->getName() ? 1 : 0;
+    }
+    return candidate1->getCoinTossResult() > candidate2->getCoinTossResult() ? 1 : 0;
+}
+  // int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
+    
+  //   srand(time(0));
+  //   int randomNum = rand();
+  //   return randomNum % 2;
+  // }
   /**
    * @brief returns the number of seats up for election
    * @return the number of seats up for election

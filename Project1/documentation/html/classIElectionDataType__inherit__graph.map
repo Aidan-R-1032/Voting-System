@@ -1,5 +1,5 @@
 <map id="IElectionDataType" name="IElectionDataType">
 <area shape="rect" id="node1" title="represents an election in a politcal system" alt="" coords="5,5,144,32"/>
-<area shape="rect" id="node2" href="$classCPL.html" title=" " alt="" coords="17,80,63,107"/>
-<area shape="rect" id="node3" href="$classOPL.html" title=" " alt="" coords="87,80,134,107"/>
+<area shape="rect" id="node2" href="$classCPL.html" title="Class representing the Closed Party List method for election." alt="" coords="17,80,63,107"/>
+<area shape="rect" id="node3" href="$classOPL.html" title="Class representing the Open Party List method for election." alt="" coords="87,80,134,107"/>
 </map>

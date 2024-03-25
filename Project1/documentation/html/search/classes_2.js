@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['ielectiondatatype_35',['IElectionDataType',['../classIElectionDataType.html',1,'']]]
+  ['ielectiondatatype_45',['IElectionDataType',['../classIElectionDataType.html',1,'']]]
 ];

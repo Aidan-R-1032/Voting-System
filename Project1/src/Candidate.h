@@ -21,8 +21,7 @@ class Candidate {
    * @return No Return value for this | Default Constructor.
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    */
-  Candidate(std::string name, std::string party, int ranking):
-   name(name), party(party), ranking(ranking){}
+  Candidate(std::string name, std::string party, int ranking);
   
   /**
    * @brief gets the name of the candidate
@@ -30,44 +29,46 @@ class Candidate {
    * @return string representing the name of the candidate
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
-  std::string getName() { return name; }
+  std::string getName();
   /**
    * @brief gets the associated party of the candidate
    * @param no parameters
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
    * @return string representing the party name
   */
-  std::string getParty() { return party; }
+  std::string getParty();
   /**
    * @brief gets the candidates party rank
    * @return the party rank of the candidate
    * @param no paramters needed.
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
-  int getPartyRank() { return ranking; }
+  int getPartyRank();
   /**
    * @brief gets the number of votes the candidate has received
    * @return the number of votes the candidate has received
    * @param no parameters
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
-  int getVotes() { return votes; }
+  int getVotes();
   /**
    * @brief alters the number of votes the candidate has received
    * @param v the number to set the vote tally to
    * @return returns the votes | Void function
    * @throws ExceptionType | There are no ExceptionType when an exception is thrown. 
   */
-  void setVotes(int v) { votes = v; }
+  void setVotes(int v);
 
-
-  void setCoinTossResult(int result) {
-    coinTossResult = result;
-  }
-
-  int getCoinTossResult() const {
-    return coinTossResult;
-  }
+  /**
+   * @brief sets coin toss result
+   * @param result results number
+  */
+  void setCoinTossResult(int result);
+  /**
+   * @brief sets coin toss result
+   * @return returns cointoss result
+  */
+ int getCoinTossResult();
  private:
   std::string name;
   std::string party;

@@ -28,4 +28,8 @@ int Candidate::getVotes() {
 void Candidate::setVotes(int numberOfVotes) {
   this->votes = numberOfVotes;
 }
+  int Candidate::getCoinTossResult(){
+    return this->coinTossResult;
+  }
+
 

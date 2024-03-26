@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <utility>
+#include "Party.h"
 
 // Algorithm 3 --> calculate the winners (CPL::calculateWinners)
 

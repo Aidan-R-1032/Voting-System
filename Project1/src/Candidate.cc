@@ -1,10 +1,10 @@
 #include "Candidate.h"
 
-Candidate::Candidate(std::string party, std::string name, int ranking) {
+Candidate::Candidate(std::string name, std::string party, int ranking) {
   this->name = name;
   this->party = party;
   this->ranking = ranking;
-  this->votes = 0; //Default value to be 0. 
+  this->votes = 0; //Default value to be 0.
 }
 
 std::string Candidate::getParty() {

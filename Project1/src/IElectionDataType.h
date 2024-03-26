@@ -31,6 +31,9 @@ class IElectionDataType {
    */
   void generateAuditFile(std::string electionType,
                          std::vector<Candidate*> winners) {
+
+    std::stringstream aS; //as - auditString to return data
+
     if (electionType != "CPL") {
       allocatePartySeats();
     }
@@ -38,32 +41,50 @@ class IElectionDataType {
     std::string outputFile = sourceFile.substr(0, sourceFile.length() - 4);
     outputFile.append("results.csv");
     fout.open(outputFile);
+
     fout << "Election Type: " << electionType << "\n";
+    aS << "Election Type: " << electionType << "\n";
     fout << "Number of Parties: " << numParties << "\n";
+    aS << "Number of Parties: " << numParties << "\n";
     fout << "Number of Ballots: " << numBallots << "\n";
+    aS << "Number of Ballots: " << numBallots << "\n";
     fout << "Number of Seats: " << numSeats << "\n";
+    aS << "Number of Seats: " << numSeats << "\n";
 
     for (Party* p : parties) {  // organizes candidates by party
       fout << p->getName() << " Party\n";
+      aS << p->getName() << " Party\n";
       std::vector<Candidate*> partyCandidates = p->getCandidates();
       for (Candidate* c : partyCandidates) {
         fout << c->getName() << "\n";
+        aS << c->getName() << "\n";
       }
       fout << "\n";
+      aS << "\n";
     }
     fout << "Largest Remainder Approach Calculation: ";
-    fout << numBallots << "/" << numSeats << "=" << numBallots / numSeats
+    aS << "Largest Remainder Approach Calculation: ";
+    fout << numBallots << "/" << numSeats << "=" << numBallots / numSeats << "\n";
+    aS << numBallots << "/" << numSeats << "=" << numBallots / numSeats
          << "\n";
 
     fout << "Parties, Votes, FirstAllocation Of Seats, Remaining Votes, Second "
             "Allocation of Seats, Final Seat Total, % of Vote to % of Seats\n";
+    aS << "Parties, Votes, FirstAllocation Of Seats, Remaining Votes, Second "
+            "Allocation of Seats, Final Seat Total, % of Vote to % of Seats\n";
     for (Party* p : parties) {
       fout << p->getName() << ",";
+      aS << p->getName() << ",";
       fout << p->getVotes() << ",";
+      aS << p->getVotes() << ",";
       fout << p->getFirstAlloc() << ",";
+      aS << p->getFirstAlloc() << ",";
       fout << p->getRemainder() << ",";
+      aS << p->getRemainder() << ",";
       fout << p->getSecondAlloc() << ",";
+      aS << p->getSecondAlloc() << ",";
       fout << p->getSeats() << ",";
+      aS << p->getSeats() << ",";
       int percentOfVote = int((static_cast<double>(p->getVotes()) /
                                static_cast<double>(numBallots)) *
                               100.0);
@@ -71,12 +92,16 @@ class IElectionDataType {
           (static_cast<double>(p->getSeats()) / static_cast<double>(numSeats)) *
           100.0);
       fout << percentOfVote << "% / " << percentOfSeats << "%\n";
+      aS << percentOfVote << "% / " << percentOfSeats << "%\n";
     }
     fout << "\nWinners:\n";
+    aS << "\nWinners:\n";
     for (Candidate* c : winners) {
       fout << c->getName() << "," << c->getParty() << "\n";
+      aS << c->getName() << "," << c->getParty() << "\n";
     }
     fout.close();
+    auditString = aS.str();
   }
   /**
    * @brief Allocates seats to parties based on the largest remainder method
@@ -206,6 +231,9 @@ int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
     Candidate* c = candidates[index];
     c->setVotes(c->getVotes() + 1);
   }
+  std::string getAuditFile() {
+    return auditString;
+  }
   /**
    * @brief adds a vote to the candidate in the vector at a specified index
    * @param index the index of the candidate in the candidates vector
@@ -236,6 +264,7 @@ int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
   std::vector<Party*> parties = {};
   std::vector<Candidate*> candidates = {};
   std::string sourceFile;
+  std::string auditString;
 };
 
 #endif  // IELECTIONDATATYPE_H_

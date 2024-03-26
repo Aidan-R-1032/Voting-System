@@ -10,12 +10,8 @@
 #include "OPL.h"
 
 void ElectionFileReader::readFile(std::string filename) {
-  std::ifstream file(filename);  // file that is being read from
-  if (!file.is_open()) {
-    std::cerr << "Failed to open file: " << filename << std::endl;
-    return;  // Exit if file cannot be opened
-  }
   std::string line;              // a single line from the file
+  std::ifstream file(filename);  // file that is being read from
 
   std::string electionType;  // OPL or CPL
   std::getline(file, electionType);
@@ -121,4 +117,7 @@ void ElectionFileReader::readFile(std::string filename) {
 
 std::vector<Candidate*> ElectionFileReader::getWinners() {
   return ed->calculateWinners();
+}
+std::string ElectionFileReader::getAuditFileFromElection() {
+  return ed->getAuditFile();
 }

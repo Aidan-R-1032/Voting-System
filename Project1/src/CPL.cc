@@ -4,6 +4,7 @@
 #include <utility>
 #include "Party.h"
 
+
 // Algorithm 3 --> calculate the winners (CPL::calculateWinners)
 
 std::vector<Candidate*> CPL::calculateWinners() {

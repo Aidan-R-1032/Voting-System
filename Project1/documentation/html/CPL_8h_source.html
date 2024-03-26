@@ -80,34 +80,16 @@ $(function() {
 <div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="preprocessor">#include &quot;Party.h&quot;</span></div>
 <div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="preprocessor">#include &quot;Candidate.h&quot;</span></div>
 <div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160; </div>
-<div class="line"><a name="l00018"></a><span class="lineno"><a class="line" href="classCPL.html">   18</a></span>&#160;<span class="keyword">class </span><a class="code" href="classCPL.html">CPL</a> : <span class="keyword">public</span> <a class="code" href="classIElectionDataType.html">IElectionDataType</a> {</div>
-<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;  <span class="keyword">public</span>:</div>
-<div class="line"><a name="l00027"></a><span class="lineno"><a class="line" href="classCPL.html#a47ddfc234c8bb3512d5420df80f89539">   27</a></span>&#160;  std::vector&lt;Candidate&gt; <a class="code" href="classCPL.html#a47ddfc234c8bb3512d5420df80f89539">calculateWinners</a>()<span class="keyword"> override </span>{</div>
-<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    <a class="code" href="classCPL.html#a55dd024efbb68cfc3aae99049c9a205f">allocatePartySeats</a>();</div>
-<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;  std::vector&lt;Candidate&gt; winners = {};</div>
-<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;  <span class="keywordflow">for</span> (<a class="code" href="classParty.html">Party</a> p : parties) {</div>
-<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;    p.sortCandidatesByRank();  <span class="comment">// orders candidates by their party rank</span></div>
-<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; p.getSeats(); i++) {</div>
-<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;      winners.push_back(p.getCandidates()[i]);  <span class="comment">// selects winners from the</span></div>
-<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;                                                <span class="comment">// party (if applicable)</span></div>
-<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;    }</div>
-<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;  }</div>
-<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;  <a class="code" href="classIElectionDataType.html#a37a79857e87b0f35bb1c101092e6fffc">generateAuditFile</a>();</div>
-<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;  <span class="keywordflow">return</span> winners;</div>
-<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;  }</div>
-<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160; </div>
-<div class="line"><a name="l00047"></a><span class="lineno"><a class="line" href="classCPL.html#a55dd024efbb68cfc3aae99049c9a205f">   47</a></span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classCPL.html#a55dd024efbb68cfc3aae99049c9a205f">allocatePartySeats</a>() {</div>
-<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;  }</div>
-<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160; </div>
-<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;};</div>
-<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160; </div>
-<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;<span class="preprocessor">#endif</span></div>
-<div class="ttc" id="aclassCPL_html"><div class="ttname"><a href="classCPL.html">CPL</a></div><div class="ttdef"><b>Definition:</b> CPL.h:18</div></div>
-<div class="ttc" id="aclassCPL_html_a47ddfc234c8bb3512d5420df80f89539"><div class="ttname"><a href="classCPL.html#a47ddfc234c8bb3512d5420df80f89539">CPL::calculateWinners</a></div><div class="ttdeci">std::vector&lt; Candidate &gt; calculateWinners() override</div><div class="ttdoc">Traverses and determines the winners of an election based on using the Closed Party List Method.</div><div class="ttdef"><b>Definition:</b> CPL.h:27</div></div>
-<div class="ttc" id="aclassCPL_html_a55dd024efbb68cfc3aae99049c9a205f"><div class="ttname"><a href="classCPL.html#a55dd024efbb68cfc3aae99049c9a205f">CPL::allocatePartySeats</a></div><div class="ttdeci">void allocatePartySeats()</div><div class="ttdoc">Allocates seats to parties based on the largest remainder method.</div><div class="ttdef"><b>Definition:</b> CPL.h:47</div></div>
-<div class="ttc" id="aclassIElectionDataType_html"><div class="ttname"><a href="classIElectionDataType.html">IElectionDataType</a></div><div class="ttdoc">represents an election in a politcal system</div><div class="ttdef"><b>Definition:</b> IElectionDataType.h:13</div></div>
-<div class="ttc" id="aclassIElectionDataType_html_a37a79857e87b0f35bb1c101092e6fffc"><div class="ttname"><a href="classIElectionDataType.html#a37a79857e87b0f35bb1c101092e6fffc">IElectionDataType::generateAuditFile</a></div><div class="ttdeci">void generateAuditFile()</div><div class="ttdoc">Writes the audit file containing for this election.</div><div class="ttdef"><b>Definition:</b> IElectionDataType.h:25</div></div>
-<div class="ttc" id="aclassParty_html"><div class="ttname"><a href="classParty.html">Party</a></div><div class="ttdoc">represents an party in a politcal system that can participate in an election.</div><div class="ttdef"><b>Definition:</b> Party.h:15</div></div>
+<div class="line"><a name="l00013"></a><span class="lineno"><a class="line" href="classCPL.html">   13</a></span>&#160;<span class="keyword">class </span><a class="code" href="classCPL.html">CPL</a> : <span class="keyword">public</span> <a class="code" href="classIElectionDataType.html">IElectionDataType</a> {</div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;  <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00022"></a><span class="lineno"><a class="line" href="classCPL.html#aaae96b3a11470823719d670157090b70">   22</a></span>&#160;  std::vector&lt;Candidate*&gt; <a class="code" href="classCPL.html#aaae96b3a11470823719d670157090b70">calculateWinners</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160; </div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;};</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160; </div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclassCPL_html"><div class="ttname"><a href="classCPL.html">CPL</a></div><div class="ttdoc">Class representing the Closed Party List method for election.</div><div class="ttdef"><b>Definition:</b> CPL.h:13</div></div>
+<div class="ttc" id="aclassCPL_html_aaae96b3a11470823719d670157090b70"><div class="ttname"><a href="classCPL.html#aaae96b3a11470823719d670157090b70">CPL::calculateWinners</a></div><div class="ttdeci">std::vector&lt; Candidate * &gt; calculateWinners() override</div><div class="ttdoc">Traverses and determines the winners of an election based on using the Closed Party List Method.</div></div>
+<div class="ttc" id="aclassIElectionDataType_html"><div class="ttname"><a href="classIElectionDataType.html">IElectionDataType</a></div><div class="ttdoc">represents an election in a politcal system</div><div class="ttdef"><b>Definition:</b> IElectionDataType.h:22</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

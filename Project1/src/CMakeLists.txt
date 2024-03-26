@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.14)  
+cmake_minimum_required(VERSION 3.14)
 
 project(VotingSystem)
 
@@ -50,7 +50,9 @@ target_link_libraries(VotingSystem Qt5::Widgets Qt5::Core Qt5::Gui)
 
 add_executable(tests tests.cc) 
 
-target_link_libraries(tests PRIVATE gtest_main) 
+target_link_libraries(tests PRIVATE gtest_main)
 
 include(GoogleTest)
 gtest_discover_tests(tests)
+
+target_include_directories(tests PRIVATE ${PROJECT_SOURCE_DIR})

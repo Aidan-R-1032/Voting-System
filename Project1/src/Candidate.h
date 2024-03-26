@@ -60,11 +60,20 @@ class Candidate {
   */
   void setVotes(int v) { votes = v; }
 
+
+  void setCoinTossResult(int result) {
+    coinTossResult = result;
+  }
+
+  int getCoinTossResult() const {
+    return coinTossResult;
+  }
  private:
   std::string name;
   std::string party;
   int ranking;
   int votes = 0;
+  int coinTossResult;
 };
 
 #endif  // CANDIDATE_H_

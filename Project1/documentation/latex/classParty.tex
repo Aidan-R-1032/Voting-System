@@ -16,9 +16,9 @@ represents an party in a politcal system that can participate in an election.
 \begin{DoxyCompactList}\small\item\em Constructor for a party object. \end{DoxyCompactList}\item 
 std\+::string \mbox{\hyperlink{classParty_aac52af6d958b5e84cfcef5d2705330e7}{get\+Name}} ()
 \begin{DoxyCompactList}\small\item\em Gets the name of the party. \end{DoxyCompactList}\item 
-std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $>$ \mbox{\hyperlink{classParty_a03367eb05e8713620596e54a2f61f0c2}{get\+Candidates}} ()
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classParty_adc951a3e8c65310e34035cf22777ff29}{get\+Candidates}} ()
 \begin{DoxyCompactList}\small\item\em gets the candidates who are members of this party \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{classParty_a71a4f3e47cc5c4810d5e4771782da027}{add\+Candidate}} (\mbox{\hyperlink{classCandidate}{Candidate}} c)
+void \mbox{\hyperlink{classParty_aa2e41c666ab22826303897d874f2cd83}{add\+Candidate}} (\mbox{\hyperlink{classCandidate}{Candidate}} $\ast$c)
 \begin{DoxyCompactList}\small\item\em adds a candidate to the party \end{DoxyCompactList}\item 
 int \mbox{\hyperlink{classParty_af90c58d031501f291f8604df9c534552}{get\+Votes}} ()
 \begin{DoxyCompactList}\small\item\em gets the number of votes this party has received \end{DoxyCompactList}\item 
@@ -31,7 +31,19 @@ void \mbox{\hyperlink{classParty_a61e4532e9c1a47d3a4c5703f25809cdf}{set\+Seats}}
 void \mbox{\hyperlink{classParty_a08a8e2ffe3fc187780380482695cf369}{sort\+Candidates\+By\+Rank}} ()
 \begin{DoxyCompactList}\small\item\em sorts the candidates by their party rank \end{DoxyCompactList}\item 
 int \mbox{\hyperlink{classParty_a5e17c4711c5df7ef4a13c4be1dba2dc5}{get\+Party\+Key}} ()
-\begin{DoxyCompactList}\small\item\em gets the party key \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em gets the party key \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classParty_a52dc675fa0cf622a017893c00043691a}{get\+First\+Alloc}} ()
+\begin{DoxyCompactList}\small\item\em gets the first seat allocation \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classParty_af943d6fc0b2a03401336fac61e2f318d}{get\+Second\+Alloc}} ()
+\begin{DoxyCompactList}\small\item\em gets the second seat allocation \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classParty_ad14b136bbc9fc8f330e695e8dc45d35a}{get\+Remainder}} ()
+\begin{DoxyCompactList}\small\item\em gets the remainder for seat allocation \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classParty_a0ddd59359898d510a7207d7bbefe9828}{set\+First\+Alloc}} (int f)
+\begin{DoxyCompactList}\small\item\em sets the first seat allocation \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classParty_a2532bbc34e85955356a50b2425972ac7}{set\+Second\+Alloc}} (int s)
+\begin{DoxyCompactList}\small\item\em sets the second seat allocation \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classParty_aa1b20d2616a5e86b211016d608a7b096}{set\+Remainder}} (int r)
+\begin{DoxyCompactList}\small\item\em sets the remainder for seat allocation \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
@@ -74,11 +86,11 @@ No return as this is the class \mbox{\hyperlink{classParty}{Party}}.
 
 
 \doxysubsection{Member Function Documentation}
-\mbox{\Hypertarget{classParty_a71a4f3e47cc5c4810d5e4771782da027}\label{classParty_a71a4f3e47cc5c4810d5e4771782da027}} 
+\mbox{\Hypertarget{classParty_aa2e41c666ab22826303897d874f2cd83}\label{classParty_aa2e41c666ab22826303897d874f2cd83}} 
 \index{Party@{Party}!addCandidate@{addCandidate}}
 \index{addCandidate@{addCandidate}!Party@{Party}}
 \doxysubsubsection{\texorpdfstring{addCandidate()}{addCandidate()}}
-{\footnotesize\ttfamily void Party\+::add\+Candidate (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classCandidate}{Candidate}}}]{c }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily void Party\+::add\+Candidate (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classCandidate}{Candidate}} $\ast$}]{c }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
 
 
@@ -97,11 +109,11 @@ adds a candidate to the party
 \begin{DoxyReturn}{Returns}
 Returns the candidate that is being pointed at. 
 \end{DoxyReturn}
-\mbox{\Hypertarget{classParty_a03367eb05e8713620596e54a2f61f0c2}\label{classParty_a03367eb05e8713620596e54a2f61f0c2}} 
+\mbox{\Hypertarget{classParty_adc951a3e8c65310e34035cf22777ff29}\label{classParty_adc951a3e8c65310e34035cf22777ff29}} 
 \index{Party@{Party}!getCandidates@{getCandidates}}
 \index{getCandidates@{getCandidates}!Party@{Party}}
 \doxysubsubsection{\texorpdfstring{getCandidates()}{getCandidates()}}
-{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$>$ Party\+::get\+Candidates (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$\ast$$>$ Party\+::get\+Candidates (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
 
 
 
@@ -119,6 +131,24 @@ gets the candidates who are members of this party
 \end{DoxyExceptions}
 \begin{DoxyReturn}{Returns}
 std\+::string$<$\+Candidate$>$ that represents a list of the candidates 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classParty_a52dc675fa0cf622a017893c00043691a}\label{classParty_a52dc675fa0cf622a017893c00043691a}} 
+\index{Party@{Party}!getFirstAlloc@{getFirstAlloc}}
+\index{getFirstAlloc@{getFirstAlloc}!Party@{Party}}
+\doxysubsubsection{\texorpdfstring{getFirstAlloc()}{getFirstAlloc()}}
+{\footnotesize\ttfamily int Party\+::get\+First\+Alloc (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+gets the first seat allocation 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxyReturn}{Returns}
+Returns the first seat allocation 
 \end{DoxyReturn}
 \mbox{\Hypertarget{classParty_aac52af6d958b5e84cfcef5d2705330e7}\label{classParty_aac52af6d958b5e84cfcef5d2705330e7}} 
 \index{Party@{Party}!getName@{getName}}
@@ -161,6 +191,24 @@ gets the party key
 \begin{DoxyReturn}{Returns}
 Returns the party key. 
 \end{DoxyReturn}
+\mbox{\Hypertarget{classParty_ad14b136bbc9fc8f330e695e8dc45d35a}\label{classParty_ad14b136bbc9fc8f330e695e8dc45d35a}} 
+\index{Party@{Party}!getRemainder@{getRemainder}}
+\index{getRemainder@{getRemainder}!Party@{Party}}
+\doxysubsubsection{\texorpdfstring{getRemainder()}{getRemainder()}}
+{\footnotesize\ttfamily int Party\+::get\+Remainder (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+gets the remainder for seat allocation 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxyReturn}{Returns}
+Returns the remainder for seat allocatoin 
+\end{DoxyReturn}
 \mbox{\Hypertarget{classParty_a88c0d6edcf133d537b434fe2f3cc3209}\label{classParty_a88c0d6edcf133d537b434fe2f3cc3209}} 
 \index{Party@{Party}!getSeats@{getSeats}}
 \index{getSeats@{getSeats}!Party@{Party}}
@@ -183,6 +231,24 @@ gets the number of seats that the party has won
 \end{DoxyParams}
 \begin{DoxyReturn}{Returns}
 no Return $\vert$ Void Function 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classParty_af943d6fc0b2a03401336fac61e2f318d}\label{classParty_af943d6fc0b2a03401336fac61e2f318d}} 
+\index{Party@{Party}!getSecondAlloc@{getSecondAlloc}}
+\index{getSecondAlloc@{getSecondAlloc}!Party@{Party}}
+\doxysubsubsection{\texorpdfstring{getSecondAlloc()}{getSecondAlloc()}}
+{\footnotesize\ttfamily int Party\+::get\+Second\+Alloc (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+gets the second seat allocation 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxyReturn}{Returns}
+Returns the second seat allocation 
 \end{DoxyReturn}
 \mbox{\Hypertarget{classParty_af90c58d031501f291f8604df9c534552}\label{classParty_af90c58d031501f291f8604df9c534552}} 
 \index{Party@{Party}!getVotes@{getVotes}}
@@ -207,6 +273,46 @@ gets the number of votes this party has received
 \begin{DoxyReturn}{Returns}
 the number of votes this party has received 
 \end{DoxyReturn}
+\mbox{\Hypertarget{classParty_a0ddd59359898d510a7207d7bbefe9828}\label{classParty_a0ddd59359898d510a7207d7bbefe9828}} 
+\index{Party@{Party}!setFirstAlloc@{setFirstAlloc}}
+\index{setFirstAlloc@{setFirstAlloc}!Party@{Party}}
+\doxysubsubsection{\texorpdfstring{setFirstAlloc()}{setFirstAlloc()}}
+{\footnotesize\ttfamily void Party\+::set\+First\+Alloc (\begin{DoxyParamCaption}\item[{int}]{f }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+sets the first seat allocation 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Parameters}
+{\em f} & the first seat allocation \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classParty_aa1b20d2616a5e86b211016d608a7b096}\label{classParty_aa1b20d2616a5e86b211016d608a7b096}} 
+\index{Party@{Party}!setRemainder@{setRemainder}}
+\index{setRemainder@{setRemainder}!Party@{Party}}
+\doxysubsubsection{\texorpdfstring{setRemainder()}{setRemainder()}}
+{\footnotesize\ttfamily void Party\+::set\+Remainder (\begin{DoxyParamCaption}\item[{int}]{r }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+sets the remainder for seat allocation 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Parameters}
+{\em r} & the remainder \\
+\hline
+\end{DoxyParams}
 \mbox{\Hypertarget{classParty_a61e4532e9c1a47d3a4c5703f25809cdf}\label{classParty_a61e4532e9c1a47d3a4c5703f25809cdf}} 
 \index{Party@{Party}!setSeats@{setSeats}}
 \index{setSeats@{setSeats}!Party@{Party}}
@@ -230,6 +336,26 @@ alters the number of seats that the party has won
 \begin{DoxyReturn}{Returns}
 Returns the number of seats. 
 \end{DoxyReturn}
+\mbox{\Hypertarget{classParty_a2532bbc34e85955356a50b2425972ac7}\label{classParty_a2532bbc34e85955356a50b2425972ac7}} 
+\index{Party@{Party}!setSecondAlloc@{setSecondAlloc}}
+\index{setSecondAlloc@{setSecondAlloc}!Party@{Party}}
+\doxysubsubsection{\texorpdfstring{setSecondAlloc()}{setSecondAlloc()}}
+{\footnotesize\ttfamily void Party\+::set\+Second\+Alloc (\begin{DoxyParamCaption}\item[{int}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+sets the second seat allocation 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+
+\begin{DoxyParams}{Parameters}
+{\em s} & the second seat allocation \\
+\hline
+\end{DoxyParams}
 \mbox{\Hypertarget{classParty_aac79cad89ecc2b82320e955d72d35a3c}\label{classParty_aac79cad89ecc2b82320e955d72d35a3c}} 
 \index{Party@{Party}!setVotes@{setVotes}}
 \index{setVotes@{setVotes}!Party@{Party}}

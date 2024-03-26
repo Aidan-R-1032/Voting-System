@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['tiebreaker_63',['tieBreaker',['../classIElectionDataType.html#a408668cb3192cdeabd012fe962d141fa',1,'IElectionDataType']]]
+  ['tiebreaker_85',['tieBreaker',['../classIElectionDataType.html#a5ef18c0652f1a2df48521419f5cd455a',1,'IElectionDataType']]]
 ];

@@ -12,6 +12,8 @@
 #include <QTextCodec>
 #include <QDesktopServices>
 #include <QFileDialog>
+#include "ElectionFileReader.h"
+#include <sstream>
 
 
 
@@ -21,6 +23,8 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    ui->plainTextEdit->setReadOnly(true);
+
 }
 MainWindow::~MainWindow()
 {
@@ -50,7 +54,18 @@ void MainWindow::on_RunElectionButton_clicked()
 
     }
     else{
-        //RUN
+        ElectionFileReader* efr = new ElectionFileReader();
+        efr->readFile(ui->FilePathDisplay->text().toStdString());
+        std::stringstream winnerString; //winnerString - winnerString to return data
+
+        winnerString << "\n" << "The winners of the election are: \n";
+        std::vector<Candidate*> winners = efr->getWinners();
+        for (Candidate* c : winners) {
+            winnerString << c->getName() << "\n";
+        }
+        QString qAuditFile = QString::fromStdString(winnerString.str() + "\n\n" + efr->getAuditFileFromElection());
+        ui->plainTextEdit->setPlainText(qAuditFile);
+
     }
 }
 

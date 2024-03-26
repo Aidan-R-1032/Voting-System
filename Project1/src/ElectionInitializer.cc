@@ -3,7 +3,7 @@
 #include "Gui.h"
 #include "iostream"
 #include "terminalUI.h"
-// #include "iUserInterface.h" UNCOMMENT THIS LATER
+#include "iUserInterface.h"
 
 ElectionInitializer::ElectionInitializer(std::string electionProcessStartDate,
                                          int uiType) {

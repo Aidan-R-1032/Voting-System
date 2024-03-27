@@ -14,6 +14,6 @@ Gui::Gui(QApplication &a, MainWindow &w) {
   a.exec(); 
 };
 
-std::string Gui::getFileName() { return "test"; }
+std::string Gui::getFileName() const { return "test"; }
 
-void Gui::displayResults() {}
+void Gui::displayResults() const{}

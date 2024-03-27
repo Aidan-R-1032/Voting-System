@@ -3,6 +3,7 @@
 #include <QApplication>
 #include <iostream>
 #include <string>
+#include "iUserInterface.h"
 
 #include "mainwindow.h"
 
@@ -10,7 +11,7 @@
  * @class Gui
  * @brief This class represents the class that starts and works with QT window
  */
-class Gui {
+class Gui : iUserInterface{
  public:
   /**
    * @brief Constructor for a Gui object.
@@ -21,12 +22,12 @@ class Gui {
    * @brief Retrieves the file path of csv
    * @return A string with filepath
    */
-  std::string getFileName();
+  std::string getFileName() const override;
 
   /**
    * @brief Displays the results on the Gui.
    */
-  void displayResults();
+  void displayResults() const override;
 };
 
 #endif  // GUI_H_

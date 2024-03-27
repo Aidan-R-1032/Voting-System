@@ -2,16 +2,13 @@
 #include <sstream>
 #include <string>
 #include <cstring>
-#include "CPL.h"
-#include "Candidate.h"
 #include "ElectionFileReader.h"
-#include "OPL.h"
 #include "terminalUI.h"
 terminalUI::terminalUI(){
   displayResults();
 };
 
-std::string terminalUI::getFileName() {
+std::string terminalUI::getFileName() const  {
   std::string pathName;
   bool corPath = false;
   while (corPath == false){
@@ -32,7 +29,7 @@ std::string terminalUI::getFileName() {
   return pathName;
 }
 
-void terminalUI::displayResults() {
+void terminalUI::displayResults() const  {
   ElectionFileReader* efr = new ElectionFileReader();
   efr->readFile(getFileName());
   efr->getWinners();

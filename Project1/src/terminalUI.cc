@@ -12,7 +12,7 @@ std::string terminalUI::getFileName() const {
   std::string pathName;
   bool corPath = false;
   while (corPath == false) {
-    std::cout << "Enter file path of ballot CSV you would like to process: ";
+    std::cout << "Enter the ABSOLUTE file path of ballot CSV you would like to process: ";
     std::cin >> pathName;
     std::cout << "Ballot CSV entered is: " << pathName << "\n";
     std::ifstream file(pathName);  // file that is being read from

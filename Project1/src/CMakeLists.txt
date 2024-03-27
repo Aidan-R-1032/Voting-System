@@ -14,6 +14,7 @@ find_package(Qt5 COMPONENTS Widgets Core Gui REQUIRED)
 if(CMAKE_VERSION VERSION_LESS "3.7.0")
     set(CMAKE_INCLUDE_CURRENT_DIR ON)
 endif()
+
 include(FetchContent)
 FetchContent_Declare(
   googletest
@@ -32,17 +33,21 @@ add_executable(VotingSystem
     CPL.cc
     OPL.cc
     Candidate.cc
-
-
 )
 target_link_libraries(VotingSystem Qt5::Widgets Qt5::Core Qt5::Gui)
 
-
-add_executable(tests tests.cc) 
-
-target_link_libraries(tests PRIVATE gtest_main)
-
+add_executable(tests 
+    tests.cc 
+    ElectionInitializer.cc
+    terminalUI.cc
+    ElectionFileReader.cc
+    Party.cc
+    CPL.cc
+    OPL.cc
+    Candidate.cc
+    mainwindow.cpp
+)
+target_link_libraries(tests gtest_main Qt5::Widgets Qt5::Core Qt5::Gui)
 include(GoogleTest)
 gtest_discover_tests(tests)
 
-target_include_directories(tests PRIVATE ${PROJECT_SOURCE_DIR})

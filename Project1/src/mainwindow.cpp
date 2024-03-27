@@ -53,7 +53,10 @@ void MainWindow::on_RunElectionButton_clicked() {
     QString qAuditFile = QString::fromStdString(
         winnerString.str() + "\n\n" + efr->getAuditFileFromElection());
     ui->plainTextEdit->setPlainText(qAuditFile);
-    ui->AuditFilePath->setText(efr->getSourceFileFromElection() + "results.csv");
+    std::string auditFullFilePath = "Results: " + efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
+    auditFullFilePath.append("results.csv");
+    QString qAuditFilePath = QString::fromStdString(auditFullFilePath);
+    ui->AuditFilePath->setText(qAuditFilePath);
   }
 }
 

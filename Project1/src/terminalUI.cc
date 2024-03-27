@@ -38,8 +38,6 @@ void terminalUI::displayResults() const {
     std::cout << c->getName() << std::endl;
   }
 
-  std::cout << "\n"
-            << "Here are the detailed results: \n";
   bool corInput = false;
   std::string chooseOpt;
 
@@ -51,7 +49,10 @@ void terminalUI::displayResults() const {
     if (chooseOpt == "n") {
       corInput = true;
     } else if (chooseOpt == "y") {
-      std::cout << "\n" << efr->getAuditFileFromElection();
+      std::cout << "\n" << efr->getAuditFileFromElection() << "\n";
+      std::string auditFullFilePath = efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
+      auditFullFilePath.append("results.csv");
+      std::cout << "Results written to: " << auditFullFilePath<< "\n";
       corInput = true;
     } else {
       std::cout << "**NEED TO CHOOSE y or n **: \n";

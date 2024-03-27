@@ -16,7 +16,6 @@ ElectionInitializer::ElectionInitializer(std::string electionProcessStartDate,
 }
 
 void ElectionInitializer::openUI() {
-  std::cout << "STARTING Using Terminal now " << std::endl;
   terminalUI terminalObj;
 }
 

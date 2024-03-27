@@ -5,7 +5,6 @@
 #include <sstream>
 
 #include "ElectionInitializer.h"
-#include "mainwindow.h"
 
 int main(int argc, char* argv[]) {
   std::chrono::system_clock::time_point now = std::chrono::system_clock::now();

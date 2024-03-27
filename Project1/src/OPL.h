@@ -1,7 +1,7 @@
 /**
 File Name: OPL.cc
 Description: Header file for calculating winners usingOPL
-Author: Arthur Dao
+Author: Aidan Ruiz
 */
 
 #ifndef OPL_H_

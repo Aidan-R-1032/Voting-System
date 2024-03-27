@@ -1,7 +1,7 @@
 /**
 File Name: OPL.cc
 Description: Calculates winners usingOPL
-Author: Arthur Dao
+Author: Aidan Ruiz
 */
 #include "OPL.h"
 

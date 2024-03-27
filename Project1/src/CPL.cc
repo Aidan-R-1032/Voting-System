@@ -1,3 +1,9 @@
+/**
+File Name: Candidate.cc
+Description:
+Author:
+*/
+
 #include "CPL.h"
 
 #include <algorithm>

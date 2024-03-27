@@ -1,3 +1,9 @@
+/**
+File Name: Candidate.cc
+Description:
+Author:
+*/
+
 #ifndef CPL_H_
 #define CPL_H_
 

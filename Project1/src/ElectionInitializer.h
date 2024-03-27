@@ -1,3 +1,9 @@
+/**
+File Name: ElectionInitializer.h
+Description: Kicks off the election process and opens UI based on user preferance
+Author: Elvedin Handzic
+*/
+
 #ifndef ELECTIONINIT_H_
 #define ELECTIONINIT_H_
 

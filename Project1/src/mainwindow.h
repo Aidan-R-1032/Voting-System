@@ -1,3 +1,9 @@
+/**
+File Name: mainwindow.h
+Description: Header file for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display theme
+Author: Elvedin Handzic
+*/
+
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
 

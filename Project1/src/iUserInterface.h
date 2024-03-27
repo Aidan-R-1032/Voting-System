@@ -1,3 +1,9 @@
+/**
+File Name: iUserInterface.h
+Description: Interface that both UI types implement to read the file in and then calculate and display results
+Author: Elvedin Handzic
+*/
+
 #ifndef IUSERINTERFACE_H_
 #define IUSERINTERFACE_H_
 

@@ -1,3 +1,9 @@
+/**
+File Name: mainwindow.cpp
+Description: Qt GUI for Voting System that allows user to enter ballot file, calculate results and display them
+Author: Elvedin Handzic
+*/
+
 #include "mainwindow.h"
 
 #include <QApplication>

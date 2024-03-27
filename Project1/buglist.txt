@@ -1,0 +1,15 @@
+Bug#,
+- Description of Bug (be specific
+About what is not working)
+- Location of Bug
+(file, class, method, etc)
+- Steps to Recreate Bug
+and/or Test Case #
+- Root Cause Analysis
+Note
+
+Bug 1:
+ - Description: When entering ballot file that is incorrectly formatted it crashes program
+ - Location of Bug: ElectionFileReader.cc
+ - Steps to Recreate: Create empty csv file, input into QT UI or Terminal UI
+ - Root Cause Analysis: Breaks at atoi()

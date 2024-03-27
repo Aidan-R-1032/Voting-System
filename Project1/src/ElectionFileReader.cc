@@ -1,3 +1,9 @@
+/**
+File Name: Candidate.cc
+Description:
+Author:
+*/
+
 #include "ElectionFileReader.h"
 
 #include <fstream>

@@ -1,3 +1,9 @@
+/**
+File Name: terminalUI.cc
+Description: Terminal UI for Voting System that allows user to enter ballot file, calculate results and display them
+Author: Elvedin Handzic
+*/
+
 #include "terminalUI.h"
 
 #include <cstring>

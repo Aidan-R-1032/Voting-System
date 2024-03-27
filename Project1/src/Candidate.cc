@@ -1,3 +1,9 @@
+/**
+File Name: Candidate.cc
+Description:
+Author:
+*/
+
 #include "Candidate.h"
 
 Candidate::Candidate(std::string name, std::string party, int ranking) {

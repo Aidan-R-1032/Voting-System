@@ -1,3 +1,9 @@
+/**
+File Name: Candidate.cc
+Description:
+Author:
+*/
+
 #ifndef PARTY_H_
 #define PARTY_H_
 

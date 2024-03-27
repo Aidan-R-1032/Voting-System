@@ -1,3 +1,9 @@
+/**
+File Name: ElectionInitializer.cc
+Description: Kicks off the election process and opens UI based on user preferance
+Author: Elvedin Handzic
+*/
+
 #include "ElectionInitializer.h"
 
 #include <QApplication>

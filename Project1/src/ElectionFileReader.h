@@ -1,3 +1,9 @@
+/**
+File Name: Candidate.cc
+Description:
+Author:
+*/
+
 #ifndef ELECTIONFILEREADER_H_
 #define ELECTIONFILEREADER_H_
 

@@ -1,3 +1,9 @@
+/**
+File Name: terminalUI.h
+Description: Header file for terminal UI for Voting System that allows user to enter ballot file, calculate results and display them
+Author: Elvedin Handzic
+*/
+
 #ifndef TUI_H_
 #define TUI_H_
 #include <iostream>

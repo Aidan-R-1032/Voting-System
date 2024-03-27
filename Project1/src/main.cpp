@@ -1,3 +1,9 @@
+/**
+File Name: main.cpp
+Description: Main entry point for Voting System
+Author: Elvedin Handzic
+*/
+
 #include <QApplication>
 #include <chrono>
 #include <ctime>

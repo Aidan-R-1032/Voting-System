@@ -121,3 +121,6 @@ std::vector<Candidate*> ElectionFileReader::getWinners() {
 std::string ElectionFileReader::getAuditFileFromElection() {
   return ed->getAuditFile();
 }
+std::string ElectionFileReader::getSourceFileFromElection() {
+  return ed->getSourceFile();
+}

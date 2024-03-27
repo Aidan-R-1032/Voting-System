@@ -18,7 +18,7 @@ int main(int argc, char* argv[]) {
   int userOpt;
   // getting UI choice input from user
   std::cout << "Enter 1 to get UI or Enter 2 for terminal: " << '\n';
-  std::cout << "NOTE: IF SSH YOU NEED TO USE OPTION 2 OR ENABLE userOpt11 FORWARDING"
+  std::cout << "NOTE: IF SSH YOU NEED TO USE OPTION 2 OR ENABLE X11 FORWARDING"
             << '\n';
   std::cin >> userOpt;
   if (userOpt == 1) {

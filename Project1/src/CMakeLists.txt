@@ -21,21 +21,11 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(googletest)
 
-# add_executable(VotingSystem
-#     mainwindow.ui
-#     mainwindow.cpp
-#     main.cpp
-#     ElectionInitializer.cc
-#     Gui.cc
-#     terminalUI.cc
-
-# )
 add_executable(VotingSystem
     mainwindow.ui
     mainwindow.cpp
     main.cpp
     ElectionInitializer.cc
-    Gui.cc
     terminalUI.cc
     ElectionFileReader.cc
     Party.cc

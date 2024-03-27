@@ -21,7 +21,7 @@ class ElectionInitializer {
    */
   ElectionInitializer(std::string electionProcessStartDate, int uiType);
   void openUI();
-  void openUI(QApplication &a, MainWindow &w);
+  void openUI(QApplication &a);
 
  private:
   std::string electionProcessStartDate;

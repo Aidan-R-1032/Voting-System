@@ -25,8 +25,7 @@ int main(int argc, char* argv[]) {
     ElectionInitializer uiStart(string_time.str(), 1);
     // Needed for qt
     QApplication a(argc, argv);
-    MainWindow w;
-    uiStart.openUI(a, w);
+    uiStart.openUI(a);
   } else if (x == 2) {
     ElectionInitializer uiStart(string_time.str(), 2);
     uiStart.openUI();

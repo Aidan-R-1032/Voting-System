@@ -67,5 +67,10 @@ void MainWindow::on_RunElectionButton_clicked()
         ui->plainTextEdit->setPlainText(qAuditFile);
 
     }
+
 }
+
+std::string MainWindow::getFileName() const { return "test"; }
+
+void MainWindow::displayResults() const{}
 

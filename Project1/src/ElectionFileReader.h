@@ -1,12 +1,12 @@
 #ifndef ELECTIONFILEREADER_H_
 #define ELECTIONFILEREADER_H_
 
+#include <iostream>
+#include <string>
+#include <vector>
+
 #include "Candidate.h"
 #include "IElectionDataType.h"
-
-#include <iostream>
-#include <vector>
-#include <string>
 
 /**
  * @class ElectionFileReader
@@ -16,7 +16,8 @@
 class ElectionFileReader {
  public:
   /**
-   * @brief takes in the name of a csv and stores data into IElectionDataType object ed
+   * @brief takes in the name of a csv and stores data into IElectionDataType
+   * object ed
    */
   void readFile(std::string filename);
   /**
@@ -27,7 +28,7 @@ class ElectionFileReader {
 
   std::string getAuditFileFromElection();
 
-protected:
+ protected:
   IElectionDataType* ed;
 };
 

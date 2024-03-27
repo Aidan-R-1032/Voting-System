@@ -8,10 +8,10 @@
  * @brief Interface for user interface classes.
  */
 class iUserInterface {
-public:
-    virtual ~iUserInterface() {}
-    virtual std::string getFileName() const = 0;
-    virtual void displayResults() const = 0;
+ public:
+  virtual ~iUserInterface() {}
+  virtual std::string getFileName() const = 0;
+  virtual void displayResults() const = 0;
 };
 
-#endif // IUSERINTERFACE_H_
+#endif  // IUSERINTERFACE_H_

@@ -1,9 +1,11 @@
 #include "ElectionInitializer.h"
+
 #include <QApplication>
-#include "mainwindow.h"
-#include "iostream"
-#include "terminalUI.h"
+
 #include "iUserInterface.h"
+#include "iostream"
+#include "mainwindow.h"
+#include "terminalUI.h"
 
 ElectionInitializer::ElectionInitializer(std::string electionProcessStartDate,
                                          int uiType) {
@@ -19,7 +21,7 @@ void ElectionInitializer::openUI() {
 }
 
 void ElectionInitializer::openUI(QApplication& a) {
-    MainWindow* w = new MainWindow();
-    w->show();
-    a.exec();
-    }
+  MainWindow* w = new MainWindow();
+  w->show();
+  a.exec();
+}

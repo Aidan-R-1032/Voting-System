@@ -2,12 +2,13 @@
 #define TUI_H_
 #include <iostream>
 #include <string>
+
 #include "iUserInterface.h"
 /**
  * @class terminalUI
  * @brief This class represents the class that starts and works with QT window
  */
-class terminalUI : iUserInterface{
+class terminalUI : iUserInterface {
  public:
   /**
    * @brief Constructor for a Gui object.

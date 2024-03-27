@@ -1,8 +1,8 @@
 #include "OPL.h"
 
+#include <algorithm>
 #include <utility>
 #include <vector>
-#include <algorithm>
 
 // Algorithm 1: SortCandidatesByVotes
 

@@ -16,8 +16,10 @@ class ElectionInitializer {
  public:
   /**
    * @brief Constructor for a ElectionInitializer object
-   * @param electionProcessStartDate date when the election process is kicked off in format <Day-Month-Year>
-   * @param uiType selection of type of UI to processes election data with choice of terminalUI or GUI
+   * @param electionProcessStartDate date when the election process is kicked
+   * off in format <Day-Month-Year>
+   * @param uiType selection of type of UI to processes election data with
+   * choice of terminalUI or GUI
    */
   ElectionInitializer(std::string electionProcessStartDate, int uiType);
   void openUI();

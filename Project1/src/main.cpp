@@ -15,7 +15,6 @@ int main(int argc, char* argv[]) {
   string_time << local_tm.tm_mon + 1 << "-" << local_tm.tm_mday << "-"
               << local_tm.tm_year + 1900;
   std::cout << "Election voting system run on: " << string_time.str() << '\n';
-
   int x;
   std::cout << "Enter 1 to get UI or Enter 2 for terminal: " << '\n';
   std::cout << "NOTE: IF SSH YOU NEED TO USE OPTION 2 OR ENABLE X11 FORWARDING"

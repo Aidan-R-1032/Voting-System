@@ -5,12 +5,18 @@
 
 /**
  * @class iUserInterface
- * @brief Interface for user interface classes.
+ * @brief Interface used by the classes that implement input/output for the Voting System
  */
 class iUserInterface {
  public:
-  virtual ~iUserInterface() {}
+  /**
+   * @brief gets the file name path needed for running the election
+   * @return returns full pathname of ballot file
+   */
   virtual std::string getFileName() const = 0;
+  /**
+   * @brief displays the winners for the election and audit file results if user requests
+   */
   virtual void displayResults() const = 0;
 };
 

@@ -16,10 +16,11 @@ ElectionInitializer::ElectionInitializer(std::string electionProcessStartDate,
 }
 
 void ElectionInitializer::openUI() {
-  terminalUI terminalObj;
+  terminalUI terminalObj; // creating terminalUI object
 }
 
 void ElectionInitializer::openUI(QApplication& a) {
+  // opening QT window
   MainWindow* w = new MainWindow();
   w->show();
   a.exec();

@@ -22,7 +22,14 @@ class ElectionInitializer {
    * choice of terminalUI or GUI
    */
   ElectionInitializer(std::string electionProcessStartDate, int uiType);
+  /**
+   * @brief used to open the terminal UI
+   */
   void openUI();
+  /**
+   * @brief Constructor for a ElectionInitializer object
+   * @param a the instance of QApplication needed for QT window
+   */
   void openUI(QApplication &a);
 
  private:

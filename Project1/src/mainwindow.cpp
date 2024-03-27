@@ -22,15 +22,18 @@ MainWindow::MainWindow(QWidget* parent)
 }
 MainWindow::~MainWindow() { delete ui; }
 
+
+// Quiting application if clicking exit button on QT window
 void MainWindow::on_ExitButton_clicked() { QCoreApplication::quit(); }
 
+// Opens linux file explorer to find ballot file and assigns value to field
 void MainWindow::on_SelectButton_clicked() {
   fileName = QFileDialog::getOpenFileName(this, tr("Open CSV"), "/home",
                                           tr("CSV files (*.csv)"));
-
   ui->FilePathDisplay->setText(fileName);
 }
 
+// processes data from selected ballot file
 void MainWindow::on_RunElectionButton_clicked() {
   // START ELECTION
   if (fileName.isEmpty()) {
@@ -39,7 +42,17 @@ void MainWindow::on_RunElectionButton_clicked() {
         tr("NEED TO SELECT CSV FIRST BY CLICKING SELECT BUTTON"));
 
   } else {
-    ElectionFileReader* efr = new ElectionFileReader();
+    displayResults();
+  }
+}
+
+// Cant implenent in UI
+std::string MainWindow::getFileName() const { return ""; }
+
+
+// runs election data from ballot and displays data to QT window
+void MainWindow::displayResults() const {
+  ElectionFileReader* efr = new ElectionFileReader();
     efr->readFile(ui->FilePathDisplay->text().toStdString());
     std::stringstream
         winnerString;  // winnerString - winnerString to return data
@@ -57,9 +70,5 @@ void MainWindow::on_RunElectionButton_clicked() {
     auditFullFilePath.append("results.csv");
     QString qAuditFilePath = QString::fromStdString(auditFullFilePath);
     ui->AuditFilePath->setText(qAuditFilePath);
-  }
-}
-
-std::string MainWindow::getFileName() const { return "test"; }
-
-void MainWindow::displayResults() const {}
+    delete(efr);
+    }

@@ -25,8 +25,15 @@ class ElectionFileReader {
    * @return the list of candidates that won seats
    */
   std::vector<Candidate*> getWinners();
-
+  /**
+   * @brief gets audit file in the form of a string
+   * @return returns the string audit file
+   */
   std::string getAuditFileFromElection();
+  /**
+   * @brief gets source file path that was entered for processing
+   * @return returns the input file full path
+   */
   std::string getSourceFileFromElection();
 
  protected:

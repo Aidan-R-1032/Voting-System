@@ -6,12 +6,12 @@
 #include "iUserInterface.h"
 /**
  * @class terminalUI
- * @brief This class represents the class that starts and works with QT window
+ * @brief This class represents terminalUI that users can input into the software via the terminal
  */
 class terminalUI : iUserInterface {
  public:
   /**
-   * @brief Constructor for a Gui object.
+   * @brief Constructor for terminalUI
    */
   terminalUI();
 

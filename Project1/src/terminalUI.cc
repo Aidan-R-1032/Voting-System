@@ -58,4 +58,5 @@ void terminalUI::displayResults() const {
       std::cout << "**NEED TO CHOOSE y or n **: \n";
     }
   }
+  free(efr);
 }

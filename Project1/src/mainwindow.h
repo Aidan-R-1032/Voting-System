@@ -14,6 +14,9 @@ class MainWindow : public QMainWindow, public iUserInterface {
   Q_OBJECT
 
  public:
+   /**
+   * @brief QT window constructor
+   */
   MainWindow(QWidget *parent = nullptr);
   ~MainWindow();
 
@@ -24,14 +27,21 @@ class MainWindow : public QMainWindow, public iUserInterface {
   std::string getFileName() const override;
 
   /**
-   * @brief Displays the results on the Gui.
+   * @brief Displays the results on the QT window.
    */
   void displayResults() const override;
  private slots:
+   /**
+   * @brief Exits QT window
+   */
   void on_ExitButton_clicked();
-
+   /**
+   * @brief opens linux file explorer to find ballot csv file
+   */
   void on_SelectButton_clicked();
-
+   /**
+   * @brief runs and processes election file results
+   */
   void on_RunElectionButton_clicked();
 
  private:

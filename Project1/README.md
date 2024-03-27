@@ -12,3 +12,9 @@ From there the program will prompt you to enter:
 2 For Terminal input
 
 NOTE: If not on CSElab machines physically or through VOLE, 1 will not work via SSH unless special permissions are setup
+
+
+How-To Doxygen:
+cd into Project1/src
+doxygen Doxyfile
+Results will then be outputted to documentation folder

@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: IElectionDataType.h
+Description: Interface that defines functionality for different election types (OPL, CPL)
+Author: Aidan Ruiz
 */
 
 #ifndef IELECTIONDATATYPE_H_

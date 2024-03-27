@@ -1,9 +1,8 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: OPL.cc
+Description: Calculates winners usingOPL
+Author: Arthur Dao
 */
-
 #include "OPL.h"
 
 #include <algorithm>

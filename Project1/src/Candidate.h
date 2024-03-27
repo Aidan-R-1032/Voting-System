@@ -1,8 +1,9 @@
 /**
 File Name: Candidate.cc
-Description:
-Author:
+Description: Header file responsible for candidate to represent the candidates as objects 
+Author: Aidan Ruiz
 */
+
 
 #ifndef CANDIDATE_H_
 #define CANDIDATE_H_

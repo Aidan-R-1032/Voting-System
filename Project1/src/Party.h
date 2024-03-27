@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: Party.h
+Description: Header file for Party object creation
+Author: Aidan Ruiz
 */
 
 #ifndef PARTY_H_

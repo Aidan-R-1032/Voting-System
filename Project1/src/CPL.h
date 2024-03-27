@@ -1,8 +1,9 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: CPL.cc
+Description: Header file for calculating winners using CPL
+Author: Aidan Ruiz
 */
+
 
 #ifndef CPL_H_
 #define CPL_H_

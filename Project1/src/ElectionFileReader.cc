@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: ElectionFileReader.cc
+Description: Responsible for reading in the CSV and processing whether OPL or CPL
+Author: Aidan
 */
 
 #include "ElectionFileReader.h"

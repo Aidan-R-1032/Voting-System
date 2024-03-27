@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: CPL.cc
+Description: Calculates winners using CPL
+Author: Aidan Ruiz
 */
 
 #include "CPL.h"

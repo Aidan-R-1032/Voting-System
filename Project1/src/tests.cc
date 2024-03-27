@@ -1,7 +1,7 @@
 /**
 File Name: Candidate.cc
-Description:
-Author:
+Description: Google Unit Test
+Author: tieBreaker()
 */
 
 // #include <fstream>

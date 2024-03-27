@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: Party.cc
+Description: Party object creation
+Author: Aidan Ruiz
 */
 
 #include "Party.h"

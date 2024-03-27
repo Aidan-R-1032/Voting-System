@@ -1,7 +1,7 @@
 /**
 File Name: Candidate.cc
-Description:
-Author:
+Description: Responsible for represent the candidates as objects 
+Author: Aidan Ruiz
 */
 
 #include "Candidate.h"

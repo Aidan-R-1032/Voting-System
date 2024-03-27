@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: OPL.cc
+Description: Header file for calculating winners usingOPL
+Author: Arthur Dao
 */
 
 #ifndef OPL_H_

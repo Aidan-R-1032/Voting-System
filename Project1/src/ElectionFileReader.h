@@ -1,7 +1,7 @@
 /**
-File Name: Candidate.cc
-Description:
-Author:
+File Name: ElectionFileReader.cc
+Description: Header file responsible for reading in the CSV and processing whether OPL or CPL
+Author: Aidan
 */
 
 #ifndef ELECTIONFILEREADER_H_

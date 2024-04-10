@@ -8,6 +8,8 @@ Author: Aidan Ruiz
 #define OPL_H_
 
 #include "IElectionDataType.h"
+#include <string>
+#include <vector>
 
 /**
  * @brief Class representing the Open Party List method for election.
@@ -32,6 +34,8 @@ class OPL : public IElectionDataType {
    */
 
   void sortCandidatesByVotes();
+
+  void readMultipleFiles(std::vector<std::string> filenames);
 };
 
 #endif

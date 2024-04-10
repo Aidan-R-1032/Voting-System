@@ -31,6 +31,7 @@ class CPL : public IElectionDataType {
    */
 
   std::vector<Candidate*> calculateWinners() override;
+  void readMultipleFiles(std::vector<std::string> filenames) override;
 };
 
 #endif

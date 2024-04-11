@@ -14,6 +14,7 @@ Author: Aidan
 
 #include "CPL.h"
 #include "OPL.h"
+#include "MPO.h"
 
 void ElectionFileReader::readFiles(std::vector<std::string> filenames) {
   if(filenames.size() != 0){
@@ -78,6 +79,9 @@ void ElectionFileReader::readFiles(std::vector<std::string> filenames) {
       // }
     } else if (electionType == "CPL") {
       ed = new CPL();
+      ed->readMultipleFiles(filenames);
+    } else if (electionType == "MPO") {
+      ed = new MPO();
       ed->readMultipleFiles(filenames);
     }
   }

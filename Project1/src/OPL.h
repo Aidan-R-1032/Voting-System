@@ -16,6 +16,7 @@ Author: Aidan Ruiz
  */
 class OPL : public IElectionDataType {
  public:
+  OPL() { this->electionType = "OPL"; }
   /**
    * @brief Decides the winners of an election using open party list method.
    * @param no parameters needed.

@@ -23,6 +23,7 @@ ElectionInitializer::ElectionInitializer(std::string electionProcessStartDate,
 
 void ElectionInitializer::openUI() {
   terminalUI terminalObj; // creating terminalUI object
+
 }
 
 void ElectionInitializer::openUI(QApplication& a) {

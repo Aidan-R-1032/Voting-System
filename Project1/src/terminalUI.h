@@ -22,10 +22,10 @@ class terminalUI : iUserInterface {
   terminalUI();
 
   /**
-   * @brief Retrieves the file path of csv
-   * @return A string with filepath
+   * @brief Retrieves the file path of a single CSVs or multiple CSVs
+   * @return A vector with CSV filepaths
    */
-  std::string getFileName() const override;
+  std::vector<std::string> getFileName() const override;
 
   /**
    * @brief Displays the results on the terminalUI.

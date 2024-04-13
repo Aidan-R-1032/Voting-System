@@ -35,8 +35,10 @@ int main(int argc, char* argv[]) {
     uiStart.openUI(a);
   } else if (userOpt == 2) {
     ElectionInitializer uiStart(string_time.str(), 2);
+
     // opening terminal
     uiStart.openUI();
+
   } else {
     std::cout << "NEED TO INPUT 1 or 2" << userOpt << '\n';
   }

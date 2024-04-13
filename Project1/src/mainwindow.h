@@ -8,7 +8,7 @@ Author: Elvedin Handzic
 #define MAINWINDOW_H
 
 #include <QMainWindow>
-
+#include <QListWidget>
 #include "iUserInterface.h"
 QT_BEGIN_NAMESPACE
 namespace Ui {
@@ -30,7 +30,7 @@ class MainWindow : public QMainWindow, public iUserInterface {
    * @brief Retrieves the file path of csv
    * @return A string with filepath
    */
-  std::string getFileName() const override;
+  std::vector<std::string> getFileName() const override;
 
   /**
    * @brief Displays the results on the QT window.
@@ -42,7 +42,7 @@ class MainWindow : public QMainWindow, public iUserInterface {
    */
   void on_ExitButton_clicked();
    /**
-   * @brief opens linux file explorer to find ballot csv file
+   * @brief opens linux file explorer to find ballot csv file and allows multiple files to be chosen
    */
   void on_SelectButton_clicked();
    /**
@@ -52,6 +52,6 @@ class MainWindow : public QMainWindow, public iUserInterface {
 
  private:
   Ui::MainWindow *ui;
-  QString fileName;
+  QVector<QString> fileNames;
 };
 #endif  // MAINWINDOW_H

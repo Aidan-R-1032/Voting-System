@@ -25,7 +25,7 @@ class ElectionFileReader {
    * @brief takes in the name of a csv and stores data into IElectionDataType
    * object ed
    */
-  void readFile(std::string filename);
+  void readFile(std::vector<std::string> filename);
   /**
    * @brief gets the winners of the election from the data provide by the csv
    * @return the list of candidates that won seats

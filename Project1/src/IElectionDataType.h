@@ -1,7 +1,7 @@
 /**
 File Name: IElectionDataType.h
-Description: Interface that defines functionality for different election types (OPL, CPL)
-Author: Aidan Ruiz
+Description: Interface that defines functionality for different election types
+(OPL, CPL) Author: Aidan Ruiz
 */
 
 #ifndef IELECTIONDATATYPE_H_
@@ -37,8 +37,12 @@ class IElectionDataType {
    */
   void generateAuditFile(std::string electionType,
                          std::vector<Candidate*> winners) {
-
-    std::stringstream aS; //as - auditString to return data
+    if (winners.size() == 0) {
+      std::cout << "impossible to write audit file with no winners"
+                << std::endl;
+      return;
+    }
+    std::stringstream aS;  // as - auditString to return data
 
     if (electionType != "CPL") {
       allocatePartySeats();
@@ -70,14 +74,14 @@ class IElectionDataType {
     }
     fout << "Largest Remainder Approach Calculation: ";
     aS << "Largest Remainder Approach Calculation: ";
-    fout << numBallots << "/" << numSeats << "=" << numBallots / numSeats << "\n";
-    aS << numBallots << "/" << numSeats << "=" << numBallots / numSeats
+    fout << numBallots << "/" << numSeats << "=" << numBallots / numSeats
          << "\n";
+    aS << numBallots << "/" << numSeats << "=" << numBallots / numSeats << "\n";
 
     fout << "Parties, Votes, FirstAllocation Of Seats, Remaining Votes, Second "
             "Allocation of Seats, Final Seat Total, % of Vote to % of Seats\n";
     aS << "Parties, Votes, FirstAllocation Of Seats, Remaining Votes, Second "
-            "Allocation of Seats, Final Seat Total, % of Vote to % of Seats\n";
+          "Allocation of Seats, Final Seat Total, % of Vote to % of Seats\n";
     for (Party* p : parties) {
       fout << p->getName() << ",";
       aS << p->getName() << ",";
@@ -121,7 +125,6 @@ class IElectionDataType {
     int divider = numBallots / numSeats;  // used for first allocation of seats
 
     for (Party* p : parties) {
-
       int seats = p->getVotes() / divider;
       int remainder = p->getVotes() % divider;
       p->setSeats(seats);  // first allocation of seats
@@ -141,28 +144,29 @@ class IElectionDataType {
       remainingSeats -= 1;
     }
   }
-  
 
   void preAssignCoinTossResults() {
     srand(static_cast<unsigned int>(time(nullptr)));
     for (Candidate* candidate : candidates) {
-        candidate->setCoinTossResult(rand() % 2); 
+      candidate->setCoinTossResult(rand() % 2);
     }
-}
-/**
+  }
+  /**
    * @brief determines which of two candidates wins in the event of a tie
    * @param candidate1 the first candidate participating
    * @param candidate2 the second candidate participating
    * @return 1 if candidate1 wins, 0 if candidate2 wins
    */
-int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
+  int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
     if (candidate1->getCoinTossResult() == candidate2->getCoinTossResult()) {
-        return candidate1->getName() < candidate2->getName() ? 1 : 0;
+      return candidate1->getName() < candidate2->getName() ? 1 : 0;
     }
-    return candidate1->getCoinTossResult() > candidate2->getCoinTossResult() ? 1 : 0;
-}
+    return candidate1->getCoinTossResult() > candidate2->getCoinTossResult()
+               ? 1
+               : 0;
+  }
   // int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
-    
+
   //   srand(time(0));
   //   int randomNum = rand();
   //   return randomNum % 2;
@@ -237,9 +241,7 @@ int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
     Candidate* c = candidates[index];
     c->setVotes(c->getVotes() + 1);
   }
-  std::string getAuditFile() {
-    return auditString;
-  }
+  std::string getAuditFile() { return auditString; }
   /**
    * @brief adds a vote to the candidate in the vector at a specified index
    * @param index the index of the candidate in the candidates vector
@@ -259,8 +261,14 @@ int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
    */
   Party* partyAt(int index) { return parties[index]; }
 
-  std::vector<Party*> getParties(){return parties;}
+  std::vector<Party*> getParties() { return parties; }
 
+  /**
+   * @brief compiles the data from multiple .csv files into this instance
+   * @param filenames the names of the imported files
+   * @return boolean indicating if the files were read successfully
+   */
+  virtual void readMultipleFiles(std::vector<std::string> filenames) = 0;
 
  protected:
   int numSeats = 0;

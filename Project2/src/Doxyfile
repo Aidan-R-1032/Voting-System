@@ -1,0 +1,14 @@
+# Doxyfile configuration
+
+INPUT                  = ../../Project1/src
+
+OUTPUT_DIRECTORY       = ../../Project2/documentation
+
+FILE_PATTERNS          = *.h
+
+PROJECT_NAME           = "Team17 Project 2"
+
+PROJECT_NUMBER         = 1.0
+
+
+PROJECT_BRIEF          = "This project has been implemented to evolve the functionality of the different elections Closed-Party List & Open-Party List. Instead of accepting only 1 file, it has the ability to accept multiple files at once. Adding on to that, we have created 2 more functions called: MPO & MV that allow 2 more different elections to be run through this program." 

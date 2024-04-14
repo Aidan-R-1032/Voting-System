@@ -39,7 +39,6 @@ std::vector<Candidate*> OPL::calculateWinners() {
   for (int i = 0; i < numSeats; i++) {
     winners.push_back(candidates[i]);
   }
-  generateAuditFile("OPL", winners);
   return winners;
 }
 

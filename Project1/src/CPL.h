@@ -4,7 +4,6 @@ Description: Header file for calculating winners using CPL
 Author: Aidan Ruiz
 */
 
-
 #ifndef CPL_H_
 #define CPL_H_
 
@@ -20,6 +19,7 @@ Author: Aidan Ruiz
  */
 class CPL : public IElectionDataType {
  public:
+  CPL() { this->electionType = "CPL"; }
   /**
    * @brief Traverses and determines the winners of an election based on using
    * the Closed Party List Method.

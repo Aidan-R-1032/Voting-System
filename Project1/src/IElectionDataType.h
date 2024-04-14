@@ -35,8 +35,7 @@ class IElectionDataType {
   /**
    * @brief Writes the audit file containing for this election
    */
-  void generateAuditFile(std::string electionType,
-                         std::vector<Candidate*> winners) {
+  void generateAuditFile(std::vector<Candidate*> winners) {
     if (winners.size() == 0) {
       std::cout << "impossible to write audit file with no winners"
                 << std::endl;
@@ -279,6 +278,7 @@ class IElectionDataType {
   std::vector<Candidate*> candidates = {};
   std::string sourceFile;
   std::string auditString;
+  std::string electionType = "undefined";
 };
 
 #endif  // IELECTIONDATATYPE_H_

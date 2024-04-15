@@ -1,5 +1,0 @@
-if(EXISTS "C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/tests[1]_tests.cmake")
-  include("C:/Users/Rodri/Desktop/Csci 5801/repo-Team17/build/tests[1]_tests.cmake")
-else()
-  add_test(tests_NOT_BUILT tests_NOT_BUILT)
-endif()

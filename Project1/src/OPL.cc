@@ -39,10 +39,12 @@ std::vector<Candidate*> OPL::calculateWinners() {
   for (int i = 0; i < numSeats; i++) {
     winners.push_back(candidates[i]);
   }
+    generateAuditFile(winners);
+
   return winners;
 }
 
-std::string checkHeader(std::vector<std::string> filenames) {
+std::string OPL::checkHeaders(std::vector<std::string> filenames) {
   std::string prevFileHeader = "";
   std::string ballotsString =
       "";  // integers separated by newlines that correspond to the number of
@@ -95,7 +97,7 @@ std::string checkHeader(std::vector<std::string> filenames) {
 }
 
 void OPL::readMultipleFiles(std::vector<std::string> filenames) {
-  std::string compiledFileInfo = checkHeader(filenames);
+  std::string compiledFileInfo = checkHeaders(filenames);
   if (compiledFileInfo != "") {
     std::stringstream cfiBuffer(compiledFileInfo);
     std::string header = "";

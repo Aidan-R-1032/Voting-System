@@ -65,36 +65,35 @@ std::vector<std::string> terminalUI::getFileName() const {
 }
 
 void terminalUI::displayResults() const {
-  getFileName();
-  // ElectionFileReader* efr = new ElectionFileReader();
-  // efr->readFile(getFileName());
-  // efr->getWinners();
-  // std::cout << "\n"
-  //           << "The winners of the election are: \n";
-  // std::vector<Candidate*> winners = efr->getWinners();
-  // for (Candidate* c : winners) {
-  //   std::cout << c->getName() << std::endl;
-  // }
+  ElectionFileReader* efr = new ElectionFileReader();
+  efr->readFiles(getFileName());
+  efr->getWinners();
+  std::cout << "\n"
+            << "The winners of the election are: \n";
+  std::vector<Candidate*> winners = efr->getWinners();
+  for (Candidate* c : winners) {
+    std::cout << c->getName() << std::endl;
+  }
 
-  // bool corInput = false;
-  // std::string chooseOpt;
+  bool corInput = false;
+  std::string chooseOpt;
 
-  // while (corInput == false) {
-  //   std::cout << "Would you like to display the audit file results? (y/n): ";
-  //   std::cin >> chooseOpt;
-  //   std::cout << "Option chosen: " << chooseOpt << "\n";
+  while (corInput == false) {
+    std::cout << "Would you like to display the audit file results? (y/n): ";
+    std::cin >> chooseOpt;
+    std::cout << "Option chosen: " << chooseOpt << "\n";
 
-  //   if (chooseOpt == "n") {
-  //     corInput = true;
-  //   } else if (chooseOpt == "y") {
-  //     std::cout << "\n" << efr->getAuditFileFromElection() << "\n";
-  //     std::string auditFullFilePath = efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
-  //     auditFullFilePath.append("results.csv");
-  //     std::cout << "Results written to: " << auditFullFilePath<< "\n";
-  //     corInput = true;
-  //   } else {
-  //     std::cout << "**NEED TO CHOOSE y or n **: \n";
-  //   }
-  // }
-  // free(efr);
+    if (chooseOpt == "n") {
+      corInput = true;
+    } else if (chooseOpt == "y") {
+      std::cout << "\n" << efr->getAuditFileFromElection() << "\n";
+      std::string auditFullFilePath = efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
+      auditFullFilePath.append("results.csv");
+      std::cout << "Results written to: " << auditFullFilePath<< "\n";
+      corInput = true;
+    } else {
+      std::cout << "**NEED TO CHOOSE y or n **: \n";
+    }
+  }
+  free(efr);
 }

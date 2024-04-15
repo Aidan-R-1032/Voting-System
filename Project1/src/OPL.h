@@ -37,6 +37,8 @@ class OPL : public IElectionDataType {
   void sortCandidatesByVotes();
 
   void readMultipleFiles(std::vector<std::string> filenames);
+    std::string checkHeaders(std::vector<std::string> filenames);
+
 };
 
 #endif

@@ -28,11 +28,11 @@ std::vector<Candidate*> CPL::calculateWinners() {
                                                  // party (if applicable)
     }
   }
-  // generateAuditFile("CPL", winners);
+  generateAuditFile(winners);
   return winners;
 }
 
-std::string checkHeaders(const std::vector<std::string> filenames) {
+std::string CPL::checkHeaders(const std::vector<std::string> filenames) {
   std::string prevFileHeader = "";
   std::string ballotsString =
       "";  // integers separated by newlines that correspond to the number of

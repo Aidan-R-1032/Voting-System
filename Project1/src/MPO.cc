@@ -7,7 +7,7 @@
 
 #include "Party.h"
 
-std::string checkHeaders(std::vector<std::string> filenames) {
+std::string MPO::checkHeaders(std::vector<std::string> filenames) {
   std::string prevFileHeader = "";
   std::string ballotsString = "";
   for (int i = 0; i < filenames.size(); i++) {
@@ -125,4 +125,12 @@ void MPO::readMultipleFiles(std::vector<std::string> filenames) {
       rfile.close();
       this->numBallots += ballotsPerFile[i];
     }
+    std::vector<Candidate*> winners = {};
+  sortCandidatesByVotes();
+  for (int i = 0; i < numSeats; i++) {
+    winners.push_back(candidates[i]);
+  }
+    generateAuditFile(winners);
 }
+
+

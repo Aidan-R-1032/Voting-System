@@ -41,6 +41,7 @@ void MainWindow::on_SelectButton_clicked() {
 
     ui->listWidget->clear();  
     for (const QString& file : fileNames) {
+        
         ui->listWidget->addItem(file);
     }
 }
@@ -48,17 +49,17 @@ void MainWindow::on_SelectButton_clicked() {
 // processes data from selected ballot file
 void MainWindow::on_RunElectionButton_clicked() {
   // START ELECTION
-  // if (fileName.isEmpty()) {
-  //   QMessageBox::warning(
-  //       this, tr("FILE SELECTION ERROR"),
-  //       tr("NEED TO SELECT CSV FIRST BY CLICKING SELECT BUTTON"));
+  if (ui->listWidget->count() == 0) {
+    QMessageBox::warning(
+        this, tr("FILE SELECTION ERROR"),
+        tr("NEED TO SELECT CSV FIRST BY CLICKING SELECT BUTTON"));
 
-  // } else {
-  //   displayResults();
-  // }
+  } else {
+    displayResults();
+  }
 }
 
-// Cant implenent in UI
+// Cant implenent in UI, keep on default
 std::vector<std::string> MainWindow::getFileName() const {   
   std::vector<std::string> allFiles;
 return allFiles; 
@@ -67,23 +68,30 @@ return allFiles;
 
 // runs election data from ballot and displays data to QT window
 void MainWindow::displayResults() const {
-  // ElectionFileReader* efr = new ElectionFileReader();
-  //   efr->readFile(ui->FilePathDisplay->text().toStdString());
-  //   std::stringstream
-  //       winnerString;  // winnerString - winnerString to return data
+  ElectionFileReader* efr = new ElectionFileReader();
+  std::vector<std::string> fileList;
+  for(int i = 0; i < ui->listWidget->count(); ++i)
+{
+    QString str = ui->listWidget->item(i)->text();
+    fileList.push_back(str.toStdString());
+}
 
-  //   winnerString << "\n"
-  //                << "The winners of the election are: \n";
-  //   std::vector<Candidate*> winners = efr->getWinners();
-  //   for (Candidate* c : winners) {
-  //     winnerString << c->getName() << "\n";
-  //   }
-  //   QString qAuditFile = QString::fromStdString(
-  //       winnerString.str() + "\n\n" + efr->getAuditFileFromElection());
-  //   ui->plainTextEdit->setPlainText(qAuditFile);
-  //   std::string auditFullFilePath = "Results: " + efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
-  //   auditFullFilePath.append("results.csv");
-  //   QString qAuditFilePath = QString::fromStdString(auditFullFilePath);
-  //   ui->AuditFilePath->setText(qAuditFilePath);
-  //   delete(efr);
+  efr->readFiles(fileList);
+    std::stringstream
+        winnerString;  // winnerString - winnerString to return data
+
+    winnerString << "\n"
+                 << "The winners of the election are: \n";
+    std::vector<Candidate*> winners = efr->getWinners();
+    for (Candidate* c : winners) {
+      winnerString << c->getName() << "\n";
+    }
+    QString qAuditFile = QString::fromStdString(
+        winnerString.str() + "\n\n" + efr->getAuditFileFromElection());
+    ui->plainTextEdit->setPlainText(qAuditFile);
+    std::string auditFullFilePath = "Results: " + efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
+    auditFullFilePath.append("results.csv");
+    QString qAuditFilePath = QString::fromStdString(auditFullFilePath);
+    ui->AuditFilePath->setText(qAuditFilePath);
+    delete(efr);
     }

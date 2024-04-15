@@ -32,6 +32,8 @@ add_executable(VotingSystem
     Party.cc
     CPL.cc
     OPL.cc
+    MPO.cc
+
     Candidate.cc
 )
 target_link_libraries(VotingSystem Qt5::Widgets Qt5::Core Qt5::Gui)
@@ -44,6 +46,7 @@ add_executable(tests
     Party.cc
     CPL.cc
     OPL.cc
+    MPO.cc
     Candidate.cc
     mainwindow.cpp
 )

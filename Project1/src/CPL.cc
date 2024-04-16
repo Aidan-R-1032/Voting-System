@@ -3,7 +3,7 @@ File Name: CPL.cc
 Description: Calculates winners using CPL
 Author: Aidan Ruiz
 */
-// Testing 123 to see if my push works. 123 123 123 123 
+// Testing 123
 #include "CPL.h"
 
 #include <algorithm>

@@ -1,19 +1,20 @@
-// /**
-// File Name: Candidate.cc
-// Description: Google Unit Test
-// Author: Rodrigo Alanis
-// */
-// #include "gtest/gtest.h"
+/**
+File Name: Candidate.cc
+Description: Google Unit Test
+Author: Rodrigo Alanis
+*/
+#include "gtest/gtest.h"
 
-// #include <fstream>
-// #include <sstream>
+#include <fstream>
+#include <sstream>
 
-// #include "CPL.h"
-// #include "Candidate.h"
-// #include "ElectionFileReader.h"
-// #include "OPL.h"
-// #include "Party.h"
-// #include "IElectionDataType.h"
+#include "CPL.h"
+#include "Candidate.h"
+#include "ElectionFileReader.h"
+#include "OPL.h"
+#include "MPO.h"
+#include "Party.h"
+#include "IElectionDataType.h"
 
 // TEST(CandidateTest, ConstructorAndGetters) {
 //   Candidate* candidate = new Candidate("John Doe", "Party A", 1);
@@ -255,7 +256,7 @@
 
 // TEST(ElectionFileReaderTest, ReadAndProcessCPLFile) {
 //   ElectionFileReader reader;
-//   reader.readFile("../../Project1/testing/CPL.csv");
+//   reader.readFile("../../Project2/testing/CPL.csv");
 //   std::vector<Candidate*> winners = reader.getWinners();
 //   EXPECT_EQ(winners.size(), 3);
 //   EXPECT_EQ(winners[0]->getName(), " Joe");
@@ -263,13 +264,237 @@
 
 // TEST(ElectionFileReaderTest, ReadAndProcessOPLFile) {
 //   ElectionFileReader reader;
-//   reader.readFile("../../Project1/testing/OPL.csv");
+//     std::vector<std::string> filePaths = {
+//     "../../repo-Team17/Project1/testing/OPL.csv"
+//     };
+//   reader.readFiles(filePaths);
 //   std::vector<Candidate*> winners = reader.getWinners();
 //   EXPECT_EQ(winners.size(), 2);
 //   EXPECT_EQ(winners[0]->getName(), " Alawa");
 // }
 
-// int main(int argc, char** argv) {
-//   ::testing::InitGoogleTest(&argc, argv);
-//   return RUN_ALL_TESTS();
-// }
+//OPL
+TEST(OPLTest, ReadMultipleFilesWithConsistentHeaders) {
+  OPL opl;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/OPL1.csv",
+    // "../../Project2/testing/OPL2.csv",
+    "../../repo-Team17/Project1/testing/OPL3.csv"
+    };
+  opl.readMultipleFiles(filePaths);
+  EXPECT_EQ(opl.getNumCandidates(), 6);
+  EXPECT_EQ(opl.getNumParties(), 3);
+  EXPECT_EQ(opl.getNumBallots(), 15);
+}
+
+TEST(OPLTest, InconsistentHeaders) {
+  OPL opl;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/OPL1.csv",
+    "../../repo-Team17/Project1/testing/OPL3.csv",
+    "../../repo-Team17/Project1/testing/MPO3.csv"
+    };
+  opl.readMultipleFiles(filePaths);
+  EXPECT_EQ(opl.getNumCandidates(), 0); 
+}
+
+TEST(OPLTest, AggregateVotesFromMultipleFiles) {
+  OPL opl;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/OPL1.csv",
+    // "../../Project2/testing/OPL2.csv",
+    "../../repo-Team17/Project1/testing/OPL3.csv"
+    };
+  opl.readMultipleFiles(filePaths);
+  EXPECT_EQ(opl.candidateAt(0)->getVotes(), 3);
+  EXPECT_EQ(opl.candidateAt(1)->getVotes(), 2);
+}
+
+TEST(OPLTest, HandleEmptyOrNonexistentFiles) {
+  OPL opl;
+  std::vector<std::string> badFiles = {"nonexistent1.csv", "nonexistent2.csv"};
+  opl.readMultipleFiles(badFiles);
+  EXPECT_EQ(opl.getNumCandidates(), 0);
+}
+TEST(ElectionFileReaderTest, ReadAndProcessOPLMultipleFiles) {
+  ElectionFileReader reader;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/OPL1.csv",
+    // "../../Project2/testing/OPL2.csv",
+    "../../repo-Team17/Project1/testing/OPL3.csv"
+    };
+  reader.readFiles(filePaths);
+  std::vector<Candidate*> winners = reader.getWinners();
+  EXPECT_EQ(winners.size(), 2);
+  EXPECT_EQ(winners[0]->getName(), " Alawa");
+}
+//CPL
+TEST(CPLTest, ReadMultipleFilesWithConsistentHeaders) {
+  CPL cpl;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/CPL1.csv",
+    "../../repo-Team17/Project1/testing/CPL2.csv",
+    "../../repo-Team17/Project1/testing/CPL3.csv"
+    };
+  cpl.readMultipleFiles(filePaths);
+  EXPECT_EQ(cpl.getNumCandidates(), 11);
+  EXPECT_EQ(cpl.getNumParties(), 6);
+  EXPECT_EQ(cpl.getNumBallots(), 26);
+}
+
+TEST(CPLTest, InconsistentHeaders) {
+  CPL cpl;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/CPL1.csv",
+    "../../repo-Team17/Project1/testing/OPL2.csv",
+    "../../repo-Team17/Project1/testing/MPO3.csv"
+    };
+  cpl.readMultipleFiles(filePaths);
+  EXPECT_EQ(cpl.getNumCandidates(), 0); 
+}
+
+TEST(CPLTest, AggregateVotesFromMultipleFiles) {
+  CPL cpl;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/CPL1.csv",
+    "../../repo-Team17/Project1/testing/CPL2.csv",
+    "../../repo-Team17/Project1/testing/CPL3.csv"
+    };
+  cpl.readMultipleFiles(filePaths);
+  EXPECT_EQ(cpl.partyAt(0)->getName(), "Democratic");
+  EXPECT_EQ(cpl.partyAt(0)->getVotes(), 10);
+}
+
+TEST(CPLTest, HandleEmptyOrNonexistentFiles) {
+  CPL cpl;
+  std::vector<std::string> badFiles = {"nonexistent1.csv", "nonexistent2.csv"};
+  cpl.readMultipleFiles(badFiles);
+  EXPECT_EQ(cpl.getNumCandidates(), 0);
+}
+TEST(ElectionFileReaderTest, ReadAndProcessCPLMultipleFiles) {
+  ElectionFileReader reader;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/CPL1.csv",
+    "../../repo-Team17/Project1/testing/CPL2.csv",
+    "../../repo-Team17/Project1/testing/CPL3.csv"
+    };
+  reader.readFiles(filePaths);
+  std::vector<Candidate*> winners = reader.getWinners();
+  EXPECT_EQ(winners.size(), 3);
+  EXPECT_EQ(winners[0]->getName(), " Joe");
+}
+// //MPO
+TEST(MPOTest, ReadMultipleFilesWithConsistentHeaders) {
+  MPO mpo;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/MPO1.csv",
+    "../../repo-Team17/Project1/testing/MPO2.csv",
+    "../../repo-Team17/Project1/testing/MPO3.csv"
+    };
+  mpo.readMultipleFiles(filePaths);
+  EXPECT_EQ(mpo.getNumCandidates(), 6);
+  EXPECT_EQ(mpo.getNumParties(), 3);
+  EXPECT_EQ(mpo.getNumBallots(), 32);
+}
+
+TEST(MPOTest, InconsistentHeaders) {
+  MPO mpo;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/MPO1.csv",
+    "../../repo-Team17/Project1/testing/OPL2.csv",
+    "../../repo-Team17/Project1/testing/CPL3.csv"
+    };
+  mpo.readMultipleFiles(filePaths);
+  EXPECT_EQ(mpo.getNumCandidates(), 0); 
+}
+
+TEST(MPOTest, AggregateVotesFromMultipleFiles) {
+  MPO mpo;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/MPO1.csv",
+    "../../repo-Team17/Project1/testing/MPO2.csv",
+    "../../repo-Team17/Project1/testing/MPO3.csv"
+    };
+  mpo.readMultipleFiles(filePaths);
+  EXPECT_EQ(mpo.candidateAt(0)->getVotes(), 8);
+  EXPECT_EQ(mpo.candidateAt(1)->getVotes(), 6);
+}
+
+TEST(MPOTest, HandleEmptyOrNonexistentFiles) {
+  MPO mpo;
+  std::vector<std::string> badFiles = {"nonexistent1.csv", "nonexistent2.csv"};
+  mpo.readMultipleFiles(badFiles);
+  EXPECT_EQ(mpo.getNumCandidates(), 0);
+}
+TEST(ElectionFileReaderTest, ReadAndProcessMPOMultipleFiles) {
+  ElectionFileReader reader;
+  std::vector<std::string> filePaths = {
+    "../../repo-Team17/Project1/testing/MPO1.csv",
+    "../../repo-Team17/Project1/testing/MPO2.csv",
+    "../../repo-Team17/Project1/testing/MPO3.csv"
+    };
+  reader.readFiles(filePaths);
+  std::vector<Candidate*> winners = reader.getWinners();
+  EXPECT_EQ(winners.size(), 2);
+  EXPECT_EQ(winners[0]->getName(), "Pike");
+}
+// //MV
+// // TEST(MVTest, ReadMultipleFilesWithConsistentHeaders) {
+// //   MV mv;
+// //   std::vector<std::string> filePaths = {
+// //     "../../repo-Team17/Project1/testing/MV1.csv",
+// //     "../../repo-Team17/Project1/testing/MV2.csv",
+// //     "../../repo-Team17/Project1/testing/MV3.csv"
+// //     };
+// //   mv.readMultipleFiles(filePaths);
+// //   EXPECT_EQ(mv.getNumCandidates(), 2);
+// //   EXPECT_EQ(mv.getNumParties(), 2);
+// //   EXPECT_EQ(mv.getNumBallots(), 10);
+// // }
+
+// // TEST(MVTest, InconsistentHeaders) {
+// //   MV mv;
+// //   std::vector<std::string> filePaths = {
+// //     "../../repo-Team17/Project1/testing/MV1.csv",
+// //     "../../repo-Team17/Project1/testing/OPL2.csv",
+// //     "../../repo-Team17/Project1/testing/CPL3.csv"
+// //     };
+// //   mv.readMultipleFiles(filePaths);
+// //   EXPECT_EQ(mv.getNumCandidates(), 0); 
+// // }
+
+// // TEST(MVTest, AggregateVotesFromMultipleFiles) {
+// //   MV mv;
+// //   std::vector<std::string> filePaths = {
+// //     "../../repo-Team17/Project1/testing/MV1.csv",
+// //     "../../repo-Team17/Project1/testing/MV2.csv",
+// //     "../../repo-Team17/Project1/testing/MV3.csv"
+// //     };
+// //   mv.readMultipleFiles(filePaths);
+// //   EXPECT_EQ(mv.getCandidates().at(0)->getVotes(), 5);
+// //   EXPECT_EQ(mv.getCandidates().at(1)->getVotes(), 5);
+// // }
+
+// // TEST(MVTest, HandleEmptyOrNonexistentFiles) {
+// //   MV mv;
+// //   std::vector<std::string> badFiles = {"nonexistent1.csv", "nonexistent2.csv"};
+// //   mv.readMultipleFiles(badFiles);
+// //   EXPECT_EQ(mv.getNumCandidates(), 0);
+// // }
+// // TEST(ElectionFileReaderTest, ReadAndProcessMVMultipleFiles) {
+// //   ElectionFileReader reader;
+// //   std::vector<std::string> filePaths = {
+// //     "../../repo-Team17/Project1/testing/MV1.csv",
+// //     "../../repo-Team17/Project1/testing/MV2.csv",
+// //     "../../repo-Team17/Project1/testing/MV3.csv"
+// //     };
+// //   reader.readFiles(filePaths);
+// //   std::vector<Candidate*> winners = reader.getWinners();
+// //   EXPECT_EQ(winners.size(), 2);
+// //   EXPECT_EQ(winners[0]->getName(), " Alawa");
+// // }
+
+int main(int argc, char** argv) {
+  ::testing::InitGoogleTest(&argc, argv);
+  return RUN_ALL_TESTS();
+}

@@ -181,6 +181,11 @@ class IElectionDataType {
    */
   void setNumSeats(int s) { numSeats = s; }
   /**
+   * @brief returns the number of ballots up for election
+   * @return the number of ballots up for election
+   */
+  int getNumBallots() { return numBallots; }
+  /**
    * @brief alters the number of ballots
    * @param b the new number of ballots
    */

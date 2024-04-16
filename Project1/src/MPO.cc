@@ -139,7 +139,10 @@ void MPO::readMultipleFiles(std::vector<std::string> filenames) {
         std::getline(columnBuffer, column, ',');
         int candidateIndex = 0;
         while (column != "1") {
-          std::getline(columnBuffer, column, ',');
+          if (!std::getline(columnBuffer, column, ',')) {
+            std::cout << "Error: Could not get column" << std::endl;
+            break;
+          }
           candidateIndex++;
         }
         addCandidateVote(candidateIndex);

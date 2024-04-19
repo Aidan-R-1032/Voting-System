@@ -15,14 +15,21 @@ void MV::readMultipleFiles(std::vector<std::string> filenames) {
   std::istringstream cfiBuffer(compiledFileInfo);
   std::string headerInfo = "";
   std::string ballotsString = "";
-  std::getline(cfiBuffer, headerInfo, ';');
-  std::getline(cfiBuffer, ballotsString, ';');
+  if (!std::getline(cfiBuffer, headerInfo, ';')) {
+    std::cout << "Error reading header information" << std::endl;
+  }
+  if (!std::getline(cfiBuffer, ballotsString, ';')) {
+    std::cout << "Error reading ballot information" << std::endl;
+  }
   std::istringstream headerBuffer(headerInfo);  // separates header information
   std::vector<std::string> headerLines =
       {};  // holds the individual lines of the header
   std::string line = "";
   while (std::getline(headerBuffer, line)) {
     headerLines.push_back(line);
+  }
+  if (!headerBuffer.eof()) {
+    std::cout << "Error reading header lines" << std::endl;
   }
   numSeats = std::stoi(headerLines[0]);
   numCandidates = std::stoi(headerLines[1]);
@@ -74,12 +81,18 @@ void MV::readMultipleFiles(std::vector<std::string> filenames) {
     std::string line;
     std::ifstream rfile;
     rfile.open(filenames[i]);
+    if (!rfile.is_open()) {
+      std::cout << "Error opening file: " << filenames[i] << std::endl;
+    }
     std::string ballot = "";
     for (int j = 0; j < 5; j++) {
       std::getline(rfile, ballot);
     }
     for (int j = 0; j < ballotsPerFile[i]; j++) {
       std::getline(rfile, ballot);
+      if (!rfile) {
+        std::cout << "Error reading file: " << filenames[i] << std::endl;
+      }
       char* ballotCharPtr = new char[ballot.length() + 1];
       strcpy(ballotCharPtr, ballot.c_str());
       std::vector<int> voteIndices = {};

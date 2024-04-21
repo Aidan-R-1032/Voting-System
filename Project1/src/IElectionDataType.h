@@ -261,6 +261,8 @@ int tieBreaker(Candidate* candidate1, Candidate* candidate2) {
 
   std::vector<Party*> getParties(){return parties;}
 
+  void readMultipleFiles(std::vector<std::string> filenames);
+
 
  protected:
   int numSeats = 0;

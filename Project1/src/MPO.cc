@@ -15,10 +15,15 @@ std::string MPO::checkHeaders(std::vector<std::string> filenames) {
     std::string line = "";  // a single line from the file
     std::ifstream rfile;    // buffer for file data
     rfile.open(filenames[i]);
+    if (!rfile.is_open()) {
+      std::cout << "Failed to open file: " << filenames[i] << std::endl;
+      return "";
+    }
     std::getline(rfile, line);
     if (line != electionType) {
       std::cout << filenames[i] << " does not contain MPO keyword in header"
                 << std::endl;
+                rfile.close();
       return "";
     }
     for (int j = 0; j < 3; j++) {  // header is only on the first 4 lines
@@ -32,6 +37,7 @@ std::string MPO::checkHeaders(std::vector<std::string> filenames) {
     std::getline(rfile, line);  // this line has the number of ballots
     ballotsString = ballotsString + line + "\n";
     prevFileHeader = fileHeader;
+    rfile.close();
   }
   std::string filesSummary = prevFileHeader + ";" + ballotsString;
   return filesSummary;
@@ -47,8 +53,16 @@ void MPO::readMultipleFiles(std::vector<std::string> filenames) {
   std::istringstream cfiBuffer(compiledFileInfo);
   std::string headerInfo = "";
   std::string ballotsString = "";
-  std::getline(cfiBuffer, headerInfo, ';');
-  std::getline(cfiBuffer, ballotsString, ';');
+
+  if(!std::getline(cfiBuffer, headerInfo, ';')) {
+    std::cout << "Failed to read header info" << std::endl;
+    return;
+  }
+
+  if (!std::getline(cfiBuffer, ballotsString, ';')) {
+    std::cout << "Failed to read ballot string" << std::endl;
+    return;
+  }
   std::istringstream headerBuffer(headerInfo);  // separates header information
   std::vector<std::string> headerLines =
       {};  // holds the individual lines of the header
@@ -106,9 +120,17 @@ void MPO::readMultipleFiles(std::vector<std::string> filenames) {
       std::string line;
       std::ifstream rfile;
       rfile.open(filenames[i]);
+      if (!rfile.is_open()) {
+        std::cout << "Failed to open file: " << filenames[i] << std::endl;
+        return;
+      }
       std::string ballot = "";
       for (int j = 0; j < 5; j++) {
-        std::getline(rfile, ballot);
+        if (!std::getline(rfile, ballot)) {
+          std::cout << "Failed to read ballot from file: " << filenames[i] << std::endl;
+          rfile.close();
+          return;
+        }
       }
       for (int j = 0; j < ballotsPerFile[i]; j++) {
         std::getline(rfile, ballot);
@@ -117,7 +139,10 @@ void MPO::readMultipleFiles(std::vector<std::string> filenames) {
         std::getline(columnBuffer, column, ',');
         int candidateIndex = 0;
         while (column != "1") {
-          std::getline(columnBuffer, column, ',');
+          if (!std::getline(columnBuffer, column, ',')) {
+            std::cout << "Error: Could not get column" << std::endl;
+            break;
+          }
           candidateIndex++;
         }
         addCandidateVote(candidateIndex);

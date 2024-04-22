@@ -3,7 +3,6 @@ File Name: CPL.cc
 Description: Calculates winners using CPL
 Author: Aidan Ruiz
 */
-
 #include "CPL.h"
 
 #include <algorithm>
@@ -33,18 +32,37 @@ std::vector<Candidate*> CPL::calculateWinners() {
 }
 
 std::string CPL::checkHeaders(const std::vector<std::string> filenames) {
+  if (filenames.empty()) {
+    std::cout << "No filenames provided" << std::endl;
+    return "";
+  }
+
+
   std::string prevFileHeader = "";
-  std::string ballotsString =
-      "";  // integers separated by newlines that correspond to the number of
-           // ballots for each file
+  std::string ballotsString = "";  // integers separated by newlines that correspond to the number of 
+  // ballots for each file
+
+
   for (int i = 0; i < filenames.size(); i++) {
     std::string fileHeader = "";
-
     std::string line;  // a single line from the file
     std::ifstream rfile;
+
     rfile.open(filenames[i]);  // file that is being read from
+    if (!rfile.is_open()) {
+      std::cout << "Failed to open file: " << filenames[i] << std::endl;
+      //Error Handling needed
+      continue; //Skips to the next file to check. 
+    }
+
     std::string electionType;
-    std::getline(rfile, electionType);
+
+    if (!std::getline(rfile, electionType)) {
+      //Failed to read the Election Type.
+      rfile.close();
+      std::cout << "Failed to read election type" << std::endl;
+      return "";
+    }
 
     if (electionType != "CPL") {  // confirm that the election is CPL
       rfile.close();
@@ -52,16 +70,32 @@ std::string CPL::checkHeaders(const std::vector<std::string> filenames) {
       return "";
     }
 
-    std::getline(rfile, line);
+    if (!std::getline(rfile, line)) {
+      //Failed to read the number of seats
+      rfile.close();
+      std::cout << "Failed to read number of seats" << std::endl;
+      return "";
+    }
     fileHeader = fileHeader + line + "\n";  // number of seats on this line
-    std::getline(rfile, line);  // skip this line (number of ballots) as its
-                                // different for each file
+
+    // skip this line (number of ballots) as its
+    // different for each file
+    if (!std::getline(rfile, line)) {
+      //Failed to skip the line containing the number of ballots. 
+      rfile.close();
+      std::cout << "Failed to skip line (number of ballots)" << std::endl;
+      return "";
+    }
+
     ballotsString = ballotsString + line + "\n";
 
-    int fileNumParties = 0;
-    std::getline(rfile,
-                 line);  // number of parties on this line, needed for loop
-    fileHeader = fileHeader + line + "\n";
+    int fileNumParties = 0; // number of parties on this line, needed for loop 
+    if (!std::getline(rfile,line)) { 
+      //Failed to read the number of parties
+      rfile.close();
+      std::cout << "Failed to read number of parties" << std::endl;
+    } 
+    fileHeader = fileHeader + line + "\n"
     fileNumParties = std::stoi(line);
 
     for (int i = 0; i < fileNumParties; i++) {
@@ -92,8 +126,12 @@ void CPL::readMultipleFiles(std::vector<std::string> filenames) {
                             // counts
     std::string header = "";
     std::string ballotCounts = "";
-    std::getline(cfiBuffer, header, ';');
-    std::getline(cfiBuffer, ballotCounts, ';');
+
+    if (!std::getline(cfiBuffer, header, ';') || 
+    !std::getline(cfiBuffer, ballotCounts, ';')) {
+      std::cout << "Failed to read header or ballot counts" << std::endl;
+      return;
+    }
 
     std::istringstream headerBuffer(
         header);  // used to separate the header line by line
@@ -101,6 +139,11 @@ void CPL::readMultipleFiles(std::vector<std::string> filenames) {
     std::string line;
     while (std::getline(headerBuffer, line)) {
       lines.push_back(line);
+    }
+
+    if (lines.size() < 2) {
+      std::cout << "Invalid header format" << std::endl;
+      return;
     }
 
     numSeats = std::stoi(lines[0]);    // number of seats is always first
@@ -114,7 +157,11 @@ void CPL::readMultipleFiles(std::vector<std::string> filenames) {
       std::istringstream buffer(lines[i]);  // buffer for party, candidate1,
                                             // candidate2, ..., candidateN
 
-      std::getline(buffer, partyName, ',');
+      if (!std::getline(buffer, partyName, ',')) {
+        std::cout << "Failed to read part name" << std::endl;
+        return;
+      }
+
       Party* newParty = new Party(partyName);  // creates a new party
       int rank = 1;
       while (std::getline(
@@ -139,15 +186,30 @@ void CPL::readMultipleFiles(std::vector<std::string> filenames) {
     }
     for (int i = 0; i < filenames.size(); i++) {
       std::string line;
-      std::ifstream rfile;
-      rfile.open(filenames[i]);  // file that is being read from
+      std::ifstream rfile(filenames[i]);
+      if (!rfile.is_open()) {
+        std::cout << "Failed to open file: " << filenames[i] << std::endl;
+        return;
+      }  // file that is being read from
+
+
       std::string ballot = "";
       for (int j = 0; j < 4 + numParties;
            j++) {  // skip over the header information
-        std::getline(rfile, ballot);
+        if (!std::getline(rfile, ballot)) {
+          std::cout << "Failed to read ballot" << std::endl;
+          return;
+        }
       }
+
       for (int j = 0; j < ballotsPerFile[i]; j++) {  // processes ballots
-        std::getline(rfile, ballot);                 // 1 ballot / line
+        if (!std::getline(rfile, ballot)) {
+          std::cout << "Failed to read ballot" << std::endl;
+          return;
+        }          
+        
+        
+        // 1 ballot / line
         std::istringstream columnBuffer(
             ballot);  // multiple columns for each ballot
         std::string column = "";

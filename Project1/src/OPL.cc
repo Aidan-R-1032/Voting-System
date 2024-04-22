@@ -10,7 +10,6 @@ Author: Aidan Ruiz
 #include <vector>
 
 // Algorithm 1: SortCandidatesByVotes
-
 // Pass by reference to sort the original vector
 void OPL::sortCandidatesByVotes() {
   std::sort(candidates.begin(), candidates.end(),
@@ -55,8 +54,17 @@ std::string OPL::checkHeaders(std::vector<std::string> filenames) {
     std::string line;  // a single line from the file
     std::ifstream rfile;
     rfile.open(filenames[i]);  // file that is being read from
+    if (!rfile.is_open()) {
+      std::cout << "Failed to open file: " << filenames[i] << std::endl;
+      continue; //Moves to the next file if failed to open previous file.
+    }
+
     std::string electionType;
-    std::getline(rfile, electionType);
+    if (!std::getline(rfile, electionType)) {
+      std::cout << "Failed to read election type from file: " << filenames[i] << std::end;
+      rfile.close()
+      continue; //Move to nexrt file
+    }
 
     if (electionType != "OPL") {  // confirm that the election is CPL
       rfile.close();
@@ -65,19 +73,40 @@ std::string OPL::checkHeaders(std::vector<std::string> filenames) {
     }
 
     std::getline(rfile, line);
+    if (rfile.fail()) {
+      std::cout << "Failed to read line from file." << std::endl;
+      rfile.close();
+    }
+
     fileHeader = fileHeader + line + "\n";  // number of seats on this line
+
     std::getline(rfile, line);  // skip this line (number of ballots) as its
                                 // different for each file
+                                if (rfile.fail(0) {
+                                  std::cout << "Failed to read line from file." << std::endl;
+                                  rfile.close();
+                                })
+
     ballotsString = ballotsString + line + "\n";
 
     int fileNumParties = 0;
     std::getline(rfile,
                  line);  // number of candidates on this line, needed for loop
+    if (rfile.fail()) {
+      std::cout << "Failed to read line from file." << std::endl;
+      rfile.close();
+    }
+
     fileHeader = fileHeader + line + "\n";
     fileNumParties = std::stoi(line);
 
     for (int i = 0; i < fileNumParties; i++) {
       std::getline(rfile, line);
+      if (rfile.fail()) {
+        std::cout << "Failed to read line from file." << std::endl;
+        rfile.close();
+      }
+
       fileHeader = fileHeader + line + "\n";
     }
 
@@ -102,8 +131,13 @@ void OPL::readMultipleFiles(std::vector<std::string> filenames) {
     std::stringstream cfiBuffer(compiledFileInfo);
     std::string header = "";
     std::string ballotCounts = "";
-    std::getline(cfiBuffer, header, ';');        // extracts the header
-    std::getline(cfiBuffer, ballotCounts, ';');  // extracts the ballot counts
+    if (!std::getline(cfiBuffer, header, ';')) {
+      std::cout << "Failed to read header from comiled file info. " << std::endl;
+    }        // extracts the header
+    if (!std::getline(cfiBuffer, ballotCounts, ';')) {
+      std::cout << "Failed to read ballot counts from comiled file info." << std::endl;
+    }  // extracts the ballot counts
+
     std::istringstream headerBuffer(header);     // separates header information
     std::vector<std::string> lines =
         {};  // holds the individual lines of the header
@@ -120,8 +154,12 @@ void OPL::readMultipleFiles(std::vector<std::string> filenames) {
       std::string candidateParty = "";
       std::istringstream candidateBuffer(
           lines[i]);  // buffer holds canddiate,party pair
-      std::getline(candidateBuffer, candidateParty, ',');
-      std::getline(candidateBuffer, candidateName, ',');
+      if (!std::getline(candidateBuffer, candidateParty, ',')) {
+        std::cout << "Failed to read candidate party from line " << i << std::endl;
+      }
+      if (!std::getline(candidateBuffer, candidateName, ',')) {
+        std::cout << "Failed to read candidate name from line " << i << std::endl;
+      }
       if (candidateParty != lastPartyName) {
         Party* newParty = new Party(candidateParty);
         this->addParty(newParty);
@@ -147,16 +185,26 @@ void OPL::readMultipleFiles(std::vector<std::string> filenames) {
       rfile.open(filenames[i]);
       std::string ballot = "";
       for (int j = 0; j < 4 + numCandidates; j++) {
-        std::getline(rfile, ballot);
+        if (!std::getline(rfile, ballot)) {
+          std::cout << "Failed to read ballot from file " << filenames[i] << std::endl;
+          rfile.close();
+        }
       }
       for (int j = 0; j < ballotsPerFile[i]; j++) {
-        std::getline(rfile, ballot);
+        if (!std::getline(rfile, ballot)) {
+          std::cout << "Failed to read file of ballot" << filenames[i] << std::endl;
+          rfile.close();
+        }
+
         std::istringstream columnBuffer(ballot);
         std::string column = "";
         std::getline(columnBuffer, column, ',');
         int candidateIndex = 0;
         while (column != "1") {
-          std::getline(columnBuffer, column, ',');
+          if (!std::getline(columnBuffer, column, ',')) {
+            std::cout << "Failed to read column from ballot in file " << filenames[i] << std::endl;
+            rfile.close();
+          }
           candidateIndex++;
         }
         addCandidateVote(candidateIndex);

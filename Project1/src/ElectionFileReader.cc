@@ -25,6 +25,11 @@ void ElectionFileReader::readFiles(std::vector<std::string> filenames) {
     std::string electionType;  // OPL or CPL
     std::getline(file, electionType);
     file.close();
+    std::cout << "EFR FILENAMES ARE: ";
+for (const auto& filename : filenames) {
+    std::cout << filename << " ";
+}
+std::cout << std::endl;
     if (electionType == "OPL") {
       ed = new OPL();
       ed->readMultipleFiles(filenames);

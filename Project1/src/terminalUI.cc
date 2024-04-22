@@ -87,9 +87,7 @@ void terminalUI::displayResults() const {
       corInput = true;
     } else if (chooseOpt == "y") {
       std::cout << "\n" << efr->getAuditFileFromElection() << "\n";
-      std::string auditFullFilePath = efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
-      auditFullFilePath.append("results.csv");
-      std::cout << "Results written to: " << auditFullFilePath<< "\n";
+      std::cout << "Results written to: " << efr->getSourceFileFromElection()<< "\n";
       corInput = true;
     } else {
       std::cout << "**NEED TO CHOOSE y or n **: \n";

@@ -89,8 +89,7 @@ void MainWindow::displayResults() const {
     QString qAuditFile = QString::fromStdString(
         winnerString.str() + "\n\n" + efr->getAuditFileFromElection());
     ui->plainTextEdit->setPlainText(qAuditFile);
-    std::string auditFullFilePath = "Results: " + efr->getSourceFileFromElection().substr(0, efr->getSourceFileFromElection().length() - 4);
-    auditFullFilePath.append("results.csv");
+    std::string auditFullFilePath = "Results written to " + efr->getSourceFileFromElection();
     QString qAuditFilePath = QString::fromStdString(auditFullFilePath);
     ui->AuditFilePath->setText(qAuditFilePath);
     delete(efr);

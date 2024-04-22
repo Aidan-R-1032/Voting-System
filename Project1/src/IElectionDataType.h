@@ -48,7 +48,7 @@ class IElectionDataType {
       allocatePartySeats();
     }
     std::ofstream fout;
-    std::string outputFile = sourceFile.substr(0, sourceFile.length() - 4);
+    std::string outputFile;
     outputFile.append("results");
     outputFile.append(electionType);
     std::chrono::system_clock::time_point now = std::chrono::system_clock::now();
@@ -57,7 +57,10 @@ class IElectionDataType {
     std::stringstream string_time;
     string_time << local_tm.tm_mon + 1  << local_tm.tm_mday << local_tm.tm_year + 1900 << local_tm.tm_hour << local_tm.tm_min << local_tm.tm_sec;
     outputFile.append(string_time.str());
-    outputFile.append(".csv");    fout.open(outputFile);
+    outputFile.append(".csv"); 
+    sourceFile = outputFile;
+   
+    fout.open(outputFile);
 
     fout << "Election Type: " << electionType << "\n";
     aS << "Election Type: " << electionType << "\n";

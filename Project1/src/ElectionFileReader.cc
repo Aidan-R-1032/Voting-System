@@ -16,7 +16,6 @@ CPL Author: Aidan
 #include "MPO.h"
 #include "MV.h"
 #include "OPL.h"
-#include "MPO.h"
 
 void ElectionFileReader::readFiles(std::vector<std::string> filenames) {
   if (filenames.size() != 0) {

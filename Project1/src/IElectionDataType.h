@@ -10,6 +10,7 @@ Description: Interface that defines functionality for different election types
 #include <algorithm>
 #include <cstdlib>
 #include <ctime>
+#include <chrono>
 #include <fstream>
 #include <iostream>
 #include <map>
@@ -48,8 +49,15 @@ class IElectionDataType {
     }
     std::ofstream fout;
     std::string outputFile = sourceFile.substr(0, sourceFile.length() - 4);
-    outputFile.append("results.csv");
-    fout.open(outputFile);
+    outputFile.append("results");
+    outputFile.append(electionType);
+    std::chrono::system_clock::time_point now = std::chrono::system_clock::now();
+    std::time_t tt = std::chrono::system_clock::to_time_t(now);
+    std::tm local_tm = *localtime(&tt);
+    std::stringstream string_time;
+    string_time << local_tm.tm_mon + 1  << local_tm.tm_mday << local_tm.tm_year + 1900 << local_tm.tm_hour << local_tm.tm_min << local_tm.tm_sec;
+    outputFile.append(string_time.str());
+    outputFile.append(".csv");    fout.open(outputFile);
 
     fout << "Election Type: " << electionType << "\n";
     aS << "Election Type: " << electionType << "\n";
@@ -267,9 +275,8 @@ class IElectionDataType {
 
   std::vector<Party*> getParties() { return parties; }
 
-  void readMultipleFiles(std::vector<std::string> filenames);
+  virtual void readMultipleFiles(std::vector<std::string> filenames) = 0;
 
-  void readMultipleFiles(std::vector<std::string> filenames);
 
 
  protected:

@@ -1,0 +1,4 @@
+<map id="ElectionFileReader" name="ElectionFileReader">
+<area shape="rect" id="node1" title="the class that is responsible for translating a csv file to an IElectionDataType" alt="" coords="5,95,148,121"/>
+<area shape="rect" id="node2" href="$classIElectionDataType.html" title="represents an election in a politcal system" alt="" coords="7,5,146,32"/>
+</map>

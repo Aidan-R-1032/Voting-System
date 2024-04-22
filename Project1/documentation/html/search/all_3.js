@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['generateauditfile_10',['generateAuditFile',['../classIElectionDataType.html#a37e43d7821ec4452b812a5cd88bdcb55',1,'IElectionDataType']]],
+  ['getcandidates_11',['getCandidates',['../classParty.html#adc951a3e8c65310e34035cf22777ff29',1,'Party']]],
+  ['getfirstalloc_12',['getFirstAlloc',['../classParty.html#a52dc675fa0cf622a017893c00043691a',1,'Party']]],
+  ['getname_13',['getName',['../classCandidate.html#af862d92e21d66d74f1d5cae92937d3da',1,'Candidate::getName()'],['../classParty.html#aac52af6d958b5e84cfcef5d2705330e7',1,'Party::getName()']]],
+  ['getnumcandidates_14',['getNumCandidates',['../classIElectionDataType.html#adf0707e2493544a38d7b90e4a338b7bc',1,'IElectionDataType']]],
+  ['getnumparties_15',['getNumParties',['../classIElectionDataType.html#a9ba14ff094ad7253d368df25132140a0',1,'IElectionDataType']]],
+  ['getnumseats_16',['getNumSeats',['../classIElectionDataType.html#a8f7dd1eb85dc7770da7282fa41c7d603',1,'IElectionDataType']]],
+  ['getparty_17',['getParty',['../classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3',1,'Candidate']]],
+  ['getpartykey_18',['getPartyKey',['../classParty.html#a5e17c4711c5df7ef4a13c4be1dba2dc5',1,'Party']]],
+  ['getpartyrank_19',['getPartyRank',['../classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d',1,'Candidate']]],
+  ['getremainder_20',['getRemainder',['../classParty.html#ad14b136bbc9fc8f330e695e8dc45d35a',1,'Party']]],
+  ['getseats_21',['getSeats',['../classParty.html#a88c0d6edcf133d537b434fe2f3cc3209',1,'Party']]],
+  ['getsecondalloc_22',['getSecondAlloc',['../classParty.html#af943d6fc0b2a03401336fac61e2f318d',1,'Party']]],
+  ['getsourcefile_23',['getSourceFile',['../classIElectionDataType.html#a64cd0d535e582fb6999b154c6bc510b1',1,'IElectionDataType']]],
+  ['getvotes_24',['getVotes',['../classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a',1,'Candidate::getVotes()'],['../classParty.html#af90c58d031501f291f8604df9c534552',1,'Party::getVotes()']]],
+  ['getwinners_25',['getWinners',['../classElectionFileReader.html#a6080339e4ce922b42e762b58175d26fb',1,'ElectionFileReader']]]
+];

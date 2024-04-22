@@ -1,0 +1,75 @@
+\hypertarget{classCPL}{}\doxysection{CPL Class Reference}
+\label{classCPL}\index{CPL@{CPL}}
+
+
+Class representing the Closed \mbox{\hyperlink{classParty}{Party}} List method for election.  
+
+
+
+
+{\ttfamily \#include $<$CPL.\+h$>$}
+
+
+
+Inheritance diagram for CPL\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classCPL__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for CPL\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classCPL__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classCPL_aaae96b3a11470823719d670157090b70}{calculate\+Winners}} () override
+\begin{DoxyCompactList}\small\item\em Traverses and determines the winners of an election based on using the Closed \mbox{\hyperlink{classParty}{Party}} List Method. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Additional Inherited Members}
+
+
+\doxysubsection{Detailed Description}
+Class representing the Closed \mbox{\hyperlink{classParty}{Party}} List method for election. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCPL_aaae96b3a11470823719d670157090b70}\label{classCPL_aaae96b3a11470823719d670157090b70}} 
+\index{CPL@{CPL}!calculateWinners@{calculateWinners}}
+\index{calculateWinners@{calculateWinners}!CPL@{CPL}}
+\doxysubsubsection{\texorpdfstring{calculateWinners()}{calculateWinners()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$\ast$$>$ CPL\+::calculate\+Winners (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Traverses and determines the winners of an election based on using the Closed \mbox{\hyperlink{classParty}{Party}} List Method. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em no} & parameters \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Returns a Vector that contains the \mbox{\hyperlink{classCandidate}{Candidate}} Objects representing the winners. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \mbox{\hyperlink{classIElectionDataType_aab05b3132df337a7c3df733fd696a02f}{IElection\+Data\+Type}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Project1/src/CPL.\+h\end{DoxyCompactItemize}

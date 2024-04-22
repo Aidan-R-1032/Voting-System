@@ -1,0 +1,58 @@
+\hypertarget{classElectionFileReader}{}\doxysection{Election\+File\+Reader Class Reference}
+\label{classElectionFileReader}\index{ElectionFileReader@{ElectionFileReader}}
+
+
+the class that is responsible for translating a csv file to an \mbox{\hyperlink{classIElectionDataType}{IElection\+Data\+Type}}  
+
+
+
+
+{\ttfamily \#include $<$Election\+File\+Reader.\+h$>$}
+
+
+
+Collaboration diagram for Election\+File\+Reader\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=187pt]{classElectionFileReader__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classElectionFileReader_a0fc615637de39d0374cab48dc9a81ff0}\label{classElectionFileReader_a0fc615637de39d0374cab48dc9a81ff0}} 
+void \mbox{\hyperlink{classElectionFileReader_a0fc615637de39d0374cab48dc9a81ff0}{read\+File}} (std\+::string filename)
+\begin{DoxyCompactList}\small\item\em takes in the name of a csv and stores data into \mbox{\hyperlink{classIElectionDataType}{IElection\+Data\+Type}} object ed \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classElectionFileReader_a6080339e4ce922b42e762b58175d26fb}{get\+Winners}} ()
+\begin{DoxyCompactList}\small\item\em gets the winners of the election from the data provide by the csv \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classElectionFileReader_a1326941acc5fe744512d21f64658f67a}\label{classElectionFileReader_a1326941acc5fe744512d21f64658f67a}} 
+\mbox{\hyperlink{classIElectionDataType}{IElection\+Data\+Type}} $\ast$ {\bfseries ed}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+the class that is responsible for translating a csv file to an \mbox{\hyperlink{classIElectionDataType}{IElection\+Data\+Type}} 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classElectionFileReader_a6080339e4ce922b42e762b58175d26fb}\label{classElectionFileReader_a6080339e4ce922b42e762b58175d26fb}} 
+\index{ElectionFileReader@{ElectionFileReader}!getWinners@{getWinners}}
+\index{getWinners@{getWinners}!ElectionFileReader@{ElectionFileReader}}
+\doxysubsubsection{\texorpdfstring{getWinners()}{getWinners()}}
+{\footnotesize\ttfamily std\+::vector$<$\mbox{\hyperlink{classCandidate}{Candidate}}$\ast$$>$ Election\+File\+Reader\+::get\+Winners (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+gets the winners of the election from the data provide by the csv 
+
+\begin{DoxyReturn}{Returns}
+the list of candidates that won seats 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Project1/src/Election\+File\+Reader.\+h\end{DoxyCompactItemize}

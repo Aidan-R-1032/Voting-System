@@ -267,12 +267,10 @@ class IElectionDataType {
 
   std::vector<Party*> getParties() { return parties; }
 
-  /**
-   * @brief compiles the data from multiple .csv files into this instance
-   * @param filenames the names of the imported files
-   * @return boolean indicating if the files were read successfully
-   */
-  virtual void readMultipleFiles(std::vector<std::string> filenames) = 0;
+  void readMultipleFiles(std::vector<std::string> filenames);
+
+  void readMultipleFiles(std::vector<std::string> filenames);
+
 
  protected:
   int numSeats = 0;

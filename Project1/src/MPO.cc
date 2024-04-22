@@ -16,7 +16,7 @@ std::string MPO::checkHeaders(std::vector<std::string> filenames) {
     std::ifstream rfile;    // buffer for file data
     rfile.open(filenames[i]);
     std::getline(rfile, line);
-    if (line != "MPO") {
+    if (line != electionType) {
       std::cout << filenames[i] << " does not contain MPO keyword in header"
                 << std::endl;
       return "";
@@ -125,12 +125,4 @@ void MPO::readMultipleFiles(std::vector<std::string> filenames) {
       rfile.close();
       this->numBallots += ballotsPerFile[i];
     }
-    std::vector<Candidate*> winners = {};
-  sortCandidatesByVotes();
-  for (int i = 0; i < numSeats; i++) {
-    winners.push_back(candidates[i]);
-  }
-    generateAuditFile(winners);
 }
-
-

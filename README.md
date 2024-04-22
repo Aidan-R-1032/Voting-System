@@ -1,6 +1,5 @@
-We will be using our one time 2 day extension to submit on March 27 for Project Waterfall: Implementation, Testing Documentation, and Buglist (DUE Monday, March 25 at 6:00 p.m.)
-
 # Build and Run Instructions:
+- cd to Project you want to access (cd Project1 or cd Project2)
 - mkdir build
 - cd build
 - cmake ../src
@@ -15,7 +14,7 @@ NOTE: If not on CSElab machines physically or through VOLE, 1 will not work via 
 
 
 # How-To Doxygen:
-- cd into Project1/src
+- cd into Project1/src or cd into Project2/src
 - doxygen Doxyfile
 - Results will then be outputted to documentation folder
 
@@ -24,3 +23,6 @@ NOTE: If not on CSElab machines physically or through VOLE, 1 will not work via 
 - cmake ../src
 - make
 - ./tests
+
+# Audit file location
+- Audit files will be located in the build directory where the executables are with format results[electiontype][month/day/year/time]

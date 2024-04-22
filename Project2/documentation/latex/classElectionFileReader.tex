@@ -21,11 +21,15 @@ Collaboration diagram for Election\+File\+Reader\+:\nopagebreak
 \doxysubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\Hypertarget{classElectionFileReader_a0fc615637de39d0374cab48dc9a81ff0}\label{classElectionFileReader_a0fc615637de39d0374cab48dc9a81ff0}} 
-void \mbox{\hyperlink{classElectionFileReader_a0fc615637de39d0374cab48dc9a81ff0}{read\+File}} (std\+::string filename)
+\mbox{\Hypertarget{classElectionFileReader_af9bd9c7ec84a323f0e825e7435cbb917}\label{classElectionFileReader_af9bd9c7ec84a323f0e825e7435cbb917}} 
+void \mbox{\hyperlink{classElectionFileReader_af9bd9c7ec84a323f0e825e7435cbb917}{read\+Files}} (std\+::vector$<$ std\+::string $>$ filenames)
 \begin{DoxyCompactList}\small\item\em takes in the name of a csv and stores data into \mbox{\hyperlink{classIElectionDataType}{IElection\+Data\+Type}} object ed \end{DoxyCompactList}\item 
 std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classElectionFileReader_a6080339e4ce922b42e762b58175d26fb}{get\+Winners}} ()
-\begin{DoxyCompactList}\small\item\em gets the winners of the election from the data provide by the csv \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em gets the winners of the election from the data provide by the csv \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classElectionFileReader_af0100d9ffd0de96b07f4b963a631d568}{get\+Audit\+File\+From\+Election}} ()
+\begin{DoxyCompactList}\small\item\em gets audit file in the form of a string \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{classElectionFileReader_a6227f0b6fca728a9433c44a4ed77ca2b}{get\+Source\+File\+From\+Election}} ()
+\begin{DoxyCompactList}\small\item\em gets source file path that was entered for processing \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsection*{Protected Attributes}
 \begin{DoxyCompactItemize}
 \item 
@@ -37,7 +41,35 @@ std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\
 \doxysubsection{Detailed Description}
 the class that is responsible for translating a csv file to an \mbox{\hyperlink{classIElectionDataType}{IElection\+Data\+Type}} 
 
+File Name\+: Election\+File\+Reader.\+cc Description\+: Header file responsible for reading in the CSV and processing whether \mbox{\hyperlink{classOPL}{OPL}} or \mbox{\hyperlink{classCPL}{CPL}} Author\+: Aidan 
+
 \doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classElectionFileReader_af0100d9ffd0de96b07f4b963a631d568}\label{classElectionFileReader_af0100d9ffd0de96b07f4b963a631d568}} 
+\index{ElectionFileReader@{ElectionFileReader}!getAuditFileFromElection@{getAuditFileFromElection}}
+\index{getAuditFileFromElection@{getAuditFileFromElection}!ElectionFileReader@{ElectionFileReader}}
+\doxysubsubsection{\texorpdfstring{getAuditFileFromElection()}{getAuditFileFromElection()}}
+{\footnotesize\ttfamily std\+::string Election\+File\+Reader\+::get\+Audit\+File\+From\+Election (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+gets audit file in the form of a string 
+
+\begin{DoxyReturn}{Returns}
+returns the string audit file 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classElectionFileReader_a6227f0b6fca728a9433c44a4ed77ca2b}\label{classElectionFileReader_a6227f0b6fca728a9433c44a4ed77ca2b}} 
+\index{ElectionFileReader@{ElectionFileReader}!getSourceFileFromElection@{getSourceFileFromElection}}
+\index{getSourceFileFromElection@{getSourceFileFromElection}!ElectionFileReader@{ElectionFileReader}}
+\doxysubsubsection{\texorpdfstring{getSourceFileFromElection()}{getSourceFileFromElection()}}
+{\footnotesize\ttfamily std\+::string Election\+File\+Reader\+::get\+Source\+File\+From\+Election (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+gets source file path that was entered for processing 
+
+\begin{DoxyReturn}{Returns}
+returns the input file full path 
+\end{DoxyReturn}
 \mbox{\Hypertarget{classElectionFileReader_a6080339e4ce922b42e762b58175d26fb}\label{classElectionFileReader_a6080339e4ce922b42e762b58175d26fb}} 
 \index{ElectionFileReader@{ElectionFileReader}!getWinners@{getWinners}}
 \index{getWinners@{getWinners}!ElectionFileReader@{ElectionFileReader}}
@@ -55,4 +87,4 @@ the list of candidates that won seats
 
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
-Project1/src/Election\+File\+Reader.\+h\end{DoxyCompactItemize}
+src/Election\+File\+Reader.\+h\end{DoxyCompactItemize}

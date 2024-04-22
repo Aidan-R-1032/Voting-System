@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: Class Hierarchy</title>
+<title>Team17 Evolved Project: Class Hierarchy</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -70,13 +70,21 @@ $(function() {
 <div class="textblock">
 <p><a href="inherits.html">Go to the graphical class hierarchy</a></p>
 This inheritance list is sorted roughly, but not completely, alphabetically:</div><div class="directory">
-<div class="levels">[detail level <span onclick="javascript:toggleLevel(1);">1</span><span onclick="javascript:toggleLevel(2);">2</span>]</div><table class="directory">
+<div class="levels">[detail level <span onclick="javascript:toggleLevel(1);">1</span><span onclick="javascript:toggleLevel(2);">2</span><span onclick="javascript:toggleLevel(3);">3</span><span onclick="javascript:toggleLevel(4);">4</span>]</div><table class="directory">
 <tr id="row_0_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classCandidate.html" target="_self">Candidate</a></td><td class="desc"><a class="el" href="classCandidate.html" title="represents a candidate in a election who may or may not belong to a party.">Candidate</a> in a election who may or may not belong to a party </td></tr>
 <tr id="row_1_"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classElectionFileReader.html" target="_self">ElectionFileReader</a></td><td class="desc">Class that is responsible for translating a csv file to an <a class="el" href="classIElectionDataType.html" title="represents an election in a politcal system">IElectionDataType</a> </td></tr>
-<tr id="row_2_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_2_" class="arrow" onclick="toggleFolder('2_')">&#9660;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classIElectionDataType.html" target="_self">IElectionDataType</a></td><td class="desc">Election in a politcal system </td></tr>
-<tr id="row_2_0_"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classCPL.html" target="_self">CPL</a></td><td class="desc">Class representing the Closed <a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> List method for election </td></tr>
-<tr id="row_2_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classOPL.html" target="_self">OPL</a></td><td class="desc">Class representing the Open <a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> List method for election </td></tr>
-<tr id="row_3_"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classParty.html" target="_self">Party</a></td><td class="desc"><a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> in a politcal system that can participate in an election </td></tr>
+<tr id="row_2_" class="even"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classElectionInitializer.html" target="_self">ElectionInitializer</a></td><td class="desc">This class servers as the intitializer for the election process </td></tr>
+<tr id="row_3_"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_3_" class="arrow" onclick="toggleFolder('3_')">&#9660;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classIElectionDataType.html" target="_self">IElectionDataType</a></td><td class="desc">Election in a politcal system </td></tr>
+<tr id="row_3_0_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classCPL.html" target="_self">CPL</a></td><td class="desc">Class representing the Closed <a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> List method for election </td></tr>
+<tr id="row_3_1_"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span id="arr_3_1_" class="arrow" onclick="toggleFolder('3_1_')">&#9660;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classOPL.html" target="_self">OPL</a></td><td class="desc">Class representing the Open <a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> List method for election </td></tr>
+<tr id="row_3_1_0_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span id="arr_3_1_0_" class="arrow" onclick="toggleFolder('3_1_0_')">&#9660;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classMPO.html" target="_self">MPO</a></td><td class="desc">Class representing the Multiple Popularity Only List method for election </td></tr>
+<tr id="row_3_1_0_0_"><td class="entry"><span style="width:64px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classMV.html" target="_self">MV</a></td><td class="desc">Class representing the Munincipal Voting System election style </td></tr>
+<tr id="row_4_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_4_" class="arrow" onclick="toggleFolder('4_')">&#9660;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classiUserInterface.html" target="_self">iUserInterface</a></td><td class="desc">Interface used by the classes that implement input/output for the Voting System </td></tr>
+<tr id="row_4_0_"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classMainWindow.html" target="_self">MainWindow</a></td><td class="desc">Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display them </td></tr>
+<tr id="row_4_1_" class="even"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classterminalUI.html" target="_self">terminalUI</a></td><td class="desc">This class represents <a class="el" href="classterminalUI.html" title="This class represents terminalUI that users can input into the software via the terminal.">terminalUI</a> that users can input into the software via the terminal </td></tr>
+<tr id="row_5_"><td class="entry"><span style="width:16px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classParty.html" target="_self">Party</a></td><td class="desc"><a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> in a politcal system that can participate in an election </td></tr>
+<tr id="row_6_" class="even"><td class="entry"><span style="width:0px;display:inline-block;">&#160;</span><span id="arr_6_" class="arrow" onclick="toggleFolder('6_')">&#9660;</span><span class="icona"><span class="icon">C</span></span><b>QMainWindow</b></td><td class="desc"></td></tr>
+<tr id="row_6_0_"><td class="entry"><span style="width:32px;display:inline-block;">&#160;</span><span class="icona"><span class="icon">C</span></span><a class="el" href="classMainWindow.html" target="_self">MainWindow</a></td><td class="desc">Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display them </td></tr>
 </table>
 </div><!-- directory -->
 </div><!-- contents -->

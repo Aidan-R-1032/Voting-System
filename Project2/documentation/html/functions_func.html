@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: Class Members - Functions</title>
+<title>Team17 Evolved Project: Class Members - Functions</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -100,12 +100,39 @@ $(function() {
 </ul>
 
 
+<h3><a id="index_d"></a>- d -</h3><ul>
+<li>displayResults()
+: <a class="el" href="classiUserInterface.html#a8c3227299a9fd999bd0b291e89bc95ef">iUserInterface</a>
+, <a class="el" href="classMainWindow.html#ae5212e0e2ccc7fbbed6a83e8d1c24be8">MainWindow</a>
+, <a class="el" href="classterminalUI.html#a826c6f59e64f1b0d0aa172ff2726871a">terminalUI</a>
+</li>
+</ul>
+
+
+<h3><a id="index_e"></a>- e -</h3><ul>
+<li>ElectionInitializer()
+: <a class="el" href="classElectionInitializer.html#a6c6ea306885d4e5db9f996d461b33968">ElectionInitializer</a>
+</li>
+</ul>
+
+
 <h3><a id="index_g"></a>- g -</h3><ul>
 <li>generateAuditFile()
-: <a class="el" href="classIElectionDataType.html#a37e43d7821ec4452b812a5cd88bdcb55">IElectionDataType</a>
+: <a class="el" href="classIElectionDataType.html#ab30a680ad61190373343e7f633d9faff">IElectionDataType</a>
+</li>
+<li>getAuditFileFromElection()
+: <a class="el" href="classElectionFileReader.html#af0100d9ffd0de96b07f4b963a631d568">ElectionFileReader</a>
 </li>
 <li>getCandidates()
 : <a class="el" href="classParty.html#adc951a3e8c65310e34035cf22777ff29">Party</a>
+</li>
+<li>getCoinTossResult()
+: <a class="el" href="classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6">Candidate</a>
+</li>
+<li>getFileName()
+: <a class="el" href="classiUserInterface.html#a236e61e42307b8335fd9b1038a3558db">iUserInterface</a>
+, <a class="el" href="classMainWindow.html#a9676f8593adcf6df8709dfe6934789c4">MainWindow</a>
+, <a class="el" href="classterminalUI.html#a7afc9f8fb14b99572c3752f9832439fd">terminalUI</a>
 </li>
 <li>getFirstAlloc()
 : <a class="el" href="classParty.html#a52dc675fa0cf622a017893c00043691a">Party</a>
@@ -113,6 +140,9 @@ $(function() {
 <li>getName()
 : <a class="el" href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">Candidate</a>
 , <a class="el" href="classParty.html#aac52af6d958b5e84cfcef5d2705330e7">Party</a>
+</li>
+<li>getNumBallots()
+: <a class="el" href="classIElectionDataType.html#a01ddec8db51126b542787ea72cb086bc">IElectionDataType</a>
 </li>
 <li>getNumCandidates()
 : <a class="el" href="classIElectionDataType.html#adf0707e2493544a38d7b90e4a338b7bc">IElectionDataType</a>
@@ -144,12 +174,29 @@ $(function() {
 <li>getSourceFile()
 : <a class="el" href="classIElectionDataType.html#a64cd0d535e582fb6999b154c6bc510b1">IElectionDataType</a>
 </li>
+<li>getSourceFileFromElection()
+: <a class="el" href="classElectionFileReader.html#a6227f0b6fca728a9433c44a4ed77ca2b">ElectionFileReader</a>
+</li>
 <li>getVotes()
 : <a class="el" href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">Candidate</a>
 , <a class="el" href="classParty.html#af90c58d031501f291f8604df9c534552">Party</a>
 </li>
 <li>getWinners()
 : <a class="el" href="classElectionFileReader.html#a6080339e4ce922b42e762b58175d26fb">ElectionFileReader</a>
+</li>
+</ul>
+
+
+<h3><a id="index_m"></a>- m -</h3><ul>
+<li>MainWindow()
+: <a class="el" href="classMainWindow.html#a996c5a2b6f77944776856f08ec30858d">MainWindow</a>
+</li>
+</ul>
+
+
+<h3><a id="index_o"></a>- o -</h3><ul>
+<li>openUI()
+: <a class="el" href="classElectionInitializer.html#a75a019f6e55025c033563ec770264d2d">ElectionInitializer</a>
 </li>
 </ul>
 
@@ -165,13 +212,16 @@ $(function() {
 
 
 <h3><a id="index_r"></a>- r -</h3><ul>
-<li>readFile()
-: <a class="el" href="classElectionFileReader.html#a0fc615637de39d0374cab48dc9a81ff0">ElectionFileReader</a>
+<li>readFiles()
+: <a class="el" href="classElectionFileReader.html#af9bd9c7ec84a323f0e825e7435cbb917">ElectionFileReader</a>
 </li>
 </ul>
 
 
 <h3><a id="index_s"></a>- s -</h3><ul>
+<li>setCoinTossResult()
+: <a class="el" href="classCandidate.html#a28ee9d0e0bad0787d9988d4f33d45300">Candidate</a>
+</li>
 <li>setFirstAlloc()
 : <a class="el" href="classParty.html#a0ddd59359898d510a7207d7bbefe9828">Party</a>
 </li>
@@ -207,6 +257,9 @@ $(function() {
 
 
 <h3><a id="index_t"></a>- t -</h3><ul>
+<li>terminalUI()
+: <a class="el" href="classterminalUI.html#a21fa79985046b3692aea73182967dd23">terminalUI</a>
+</li>
 <li>tieBreaker()
 : <a class="el" href="classIElectionDataType.html#a5ef18c0652f1a2df48521419f5cd455a">IElectionDataType</a>
 </li>

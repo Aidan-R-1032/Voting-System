@@ -1,3 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="node1" href="$classParty.html" title="represents an party in a politcal system that can participate in an election." alt="" coords="5,5,61,32"/>
+<area shape="rect" id="node1" href="$classIElectionDataType.html" title="represents an election in a politcal system" alt="" coords="5,31,144,57"/>
+<area shape="rect" id="node2" href="$classCPL.html" title="Class representing the Closed Party List method for election." alt="" coords="192,5,239,32"/>
+<area shape="rect" id="node3" href="$classOPL.html" title="Class representing the Open Party List method for election." alt="" coords="192,56,239,83"/>
+<area shape="rect" id="node4" href="$classMPO.html" title="Class representing the Multiple Popularity Only List method for election." alt="" coords="287,56,339,83"/>
+<area shape="rect" id="node5" href="$classMV.html" title="Class representing the Munincipal Voting System election style." alt="" coords="387,56,429,83"/>
 </map>

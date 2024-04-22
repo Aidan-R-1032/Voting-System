@@ -33,12 +33,20 @@ Collaboration diagram for OPL\+:\nopagebreak
 std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classOPL_a06556af9b88876bad33db03eee6f7651}{calculate\+Winners}} () override
 \begin{DoxyCompactList}\small\item\em Decides the winners of an election using open party list method. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classOPL_a79fcef995d5ad49e8975c1413c2d06fc}{sort\+Candidates\+By\+Votes}} ()
-\begin{DoxyCompactList}\small\item\em Sorts the Candidates based off of the votes of each \mbox{\hyperlink{classCandidate}{Candidate}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em Sorts the Candidates based off of the votes of each \mbox{\hyperlink{classCandidate}{Candidate}}. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classOPL_a8a7417150b5c47d1902cee49f15f80d9}\label{classOPL_a8a7417150b5c47d1902cee49f15f80d9}} 
+void {\bfseries read\+Multiple\+Files} (std\+::vector$<$ std\+::string $>$ filenames)
+\item 
+\mbox{\Hypertarget{classOPL_a427df173b681ff3f2478aa1503424f18}\label{classOPL_a427df173b681ff3f2478aa1503424f18}} 
+std\+::string {\bfseries check\+Headers} (std\+::vector$<$ std\+::string $>$ filenames)
+\end{DoxyCompactItemize}
 \doxysubsection*{Additional Inherited Members}
 
 
 \doxysubsection{Detailed Description}
 Class representing the Open \mbox{\hyperlink{classParty}{Party}} List method for election. 
+
+File Name\+: OPL.\+cc Description\+: Header file for calculating winners using\+OPL Author\+: Aidan Ruiz 
 
 \doxysubsection{Member Function Documentation}
 \mbox{\Hypertarget{classOPL_a06556af9b88876bad33db03eee6f7651}\label{classOPL_a06556af9b88876bad33db03eee6f7651}} 
@@ -61,8 +69,7 @@ Vector containing Cnadidate objects that represents winners.
 \end{DoxyReturn}
 
 \begin{DoxyExceptions}{Exceptions}
-{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. ~\newline
- \\
+{\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
 \hline
 \end{DoxyExceptions}
 
@@ -91,4 +98,4 @@ no return value, this is a void function.
 
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
-Project1/src/OPL.\+h\end{DoxyCompactItemize}
+src/OPL.\+h\end{DoxyCompactItemize}

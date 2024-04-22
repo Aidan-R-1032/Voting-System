@@ -1,0 +1,59 @@
+\hypertarget{classiUserInterface}{}\doxysection{i\+User\+Interface Class Reference}
+\label{classiUserInterface}\index{iUserInterface@{iUserInterface}}
+
+
+Interface used by the classes that implement input/output for the Voting System.  
+
+
+
+
+{\ttfamily \#include $<$i\+User\+Interface.\+h$>$}
+
+
+
+Inheritance diagram for i\+User\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=246pt]{classiUserInterface__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+virtual std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{classiUserInterface_a236e61e42307b8335fd9b1038a3558db}{get\+File\+Name}} () const =0
+\begin{DoxyCompactList}\small\item\em gets the file names of path needed for running the election \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classiUserInterface_a8c3227299a9fd999bd0b291e89bc95ef}\label{classiUserInterface_a8c3227299a9fd999bd0b291e89bc95ef}} 
+virtual void \mbox{\hyperlink{classiUserInterface_a8c3227299a9fd999bd0b291e89bc95ef}{display\+Results}} () const =0
+\begin{DoxyCompactList}\small\item\em displays the winners for the election and audit file results if user requests \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Interface used by the classes that implement input/output for the Voting System. 
+
+File Name\+: \mbox{\hyperlink{iUserInterface_8h_source}{i\+User\+Interface.\+h}} Description\+: Interface that both UI types implement to read the file in and then calculate and display results Author\+: Elvedin Handzic 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classiUserInterface_a236e61e42307b8335fd9b1038a3558db}\label{classiUserInterface_a236e61e42307b8335fd9b1038a3558db}} 
+\index{iUserInterface@{iUserInterface}!getFileName@{getFileName}}
+\index{getFileName@{getFileName}!iUserInterface@{iUserInterface}}
+\doxysubsubsection{\texorpdfstring{getFileName()}{getFileName()}}
+{\footnotesize\ttfamily virtual std\+::vector$<$std\+::string$>$ i\+User\+Interface\+::get\+File\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+gets the file names of path needed for running the election 
+
+\begin{DoxyReturn}{Returns}
+returns vector of full pathname for ballot files 
+\end{DoxyReturn}
+
+
+Implemented in \mbox{\hyperlink{classterminalUI_a7afc9f8fb14b99572c3752f9832439fd}{terminal\+UI}}, and \mbox{\hyperlink{classMainWindow_a9676f8593adcf6df8709dfe6934789c4}{Main\+Window}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/i\+User\+Interface.\+h\end{DoxyCompactItemize}

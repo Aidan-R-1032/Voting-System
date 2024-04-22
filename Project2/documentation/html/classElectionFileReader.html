@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: ElectionFileReader Class Reference</title>
+<title>Team17 Evolved Project: ElectionFileReader Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -88,13 +88,19 @@ Collaboration diagram for ElectionFileReader:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a0fc615637de39d0374cab48dc9a81ff0"><td class="memItemLeft" align="right" valign="top"><a id="a0fc615637de39d0374cab48dc9a81ff0"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElectionFileReader.html#a0fc615637de39d0374cab48dc9a81ff0">readFile</a> (std::string filename)</td></tr>
-<tr class="memdesc:a0fc615637de39d0374cab48dc9a81ff0"><td class="mdescLeft">&#160;</td><td class="mdescRight">takes in the name of a csv and stores data into <a class="el" href="classIElectionDataType.html" title="represents an election in a politcal system">IElectionDataType</a> object ed <br /></td></tr>
-<tr class="separator:a0fc615637de39d0374cab48dc9a81ff0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af9bd9c7ec84a323f0e825e7435cbb917"><td class="memItemLeft" align="right" valign="top"><a id="af9bd9c7ec84a323f0e825e7435cbb917"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElectionFileReader.html#af9bd9c7ec84a323f0e825e7435cbb917">readFiles</a> (std::vector&lt; std::string &gt; filenames)</td></tr>
+<tr class="memdesc:af9bd9c7ec84a323f0e825e7435cbb917"><td class="mdescLeft">&#160;</td><td class="mdescRight">takes in the name of a csv and stores data into <a class="el" href="classIElectionDataType.html" title="represents an election in a politcal system">IElectionDataType</a> object ed <br /></td></tr>
+<tr class="separator:af9bd9c7ec84a323f0e825e7435cbb917"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6080339e4ce922b42e762b58175d26fb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classCandidate.html">Candidate</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElectionFileReader.html#a6080339e4ce922b42e762b58175d26fb">getWinners</a> ()</td></tr>
 <tr class="memdesc:a6080339e4ce922b42e762b58175d26fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets the winners of the election from the data provide by the csv  <a href="classElectionFileReader.html#a6080339e4ce922b42e762b58175d26fb">More...</a><br /></td></tr>
 <tr class="separator:a6080339e4ce922b42e762b58175d26fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0100d9ffd0de96b07f4b963a631d568"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElectionFileReader.html#af0100d9ffd0de96b07f4b963a631d568">getAuditFileFromElection</a> ()</td></tr>
+<tr class="memdesc:af0100d9ffd0de96b07f4b963a631d568"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets audit file in the form of a string  <a href="classElectionFileReader.html#af0100d9ffd0de96b07f4b963a631d568">More...</a><br /></td></tr>
+<tr class="separator:af0100d9ffd0de96b07f4b963a631d568"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6227f0b6fca728a9433c44a4ed77ca2b"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classElectionFileReader.html#a6227f0b6fca728a9433c44a4ed77ca2b">getSourceFileFromElection</a> ()</td></tr>
+<tr class="memdesc:a6227f0b6fca728a9433c44a4ed77ca2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets source file path that was entered for processing  <a href="classElectionFileReader.html#a6227f0b6fca728a9433c44a4ed77ca2b">More...</a><br /></td></tr>
+<tr class="separator:a6227f0b6fca728a9433c44a4ed77ca2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -104,7 +110,48 @@ Protected Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>the class that is responsible for translating a csv file to an <a class="el" href="classIElectionDataType.html" title="represents an election in a politcal system">IElectionDataType</a> </p>
+<p>File Name: ElectionFileReader.cc Description: Header file responsible for reading in the CSV and processing whether <a class="el" href="classOPL.html" title="Class representing the Open Party List method for election.">OPL</a> or <a class="el" href="classCPL.html" title="Class representing the Closed Party List method for election.">CPL</a> Author: Aidan </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
+<a id="af0100d9ffd0de96b07f4b963a631d568"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0100d9ffd0de96b07f4b963a631d568">&#9670;&nbsp;</a></span>getAuditFileFromElection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ElectionFileReader::getAuditFileFromElection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>gets audit file in the form of a string </p>
+<dl class="section return"><dt>Returns</dt><dd>returns the string audit file </dd></dl>
+
+</div>
+</div>
+<a id="a6227f0b6fca728a9433c44a4ed77ca2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6227f0b6fca728a9433c44a4ed77ca2b">&#9670;&nbsp;</a></span>getSourceFileFromElection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string ElectionFileReader::getSourceFileFromElection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>gets source file path that was entered for processing </p>
+<dl class="section return"><dt>Returns</dt><dd>returns the input file full path </dd></dl>
+
+</div>
+</div>
 <a id="a6080339e4ce922b42e762b58175d26fb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6080339e4ce922b42e762b58175d26fb">&#9670;&nbsp;</a></span>getWinners()</h2>
 
@@ -126,7 +173,7 @@ Protected Attributes</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>Project1/src/<a class="el" href="ElectionFileReader_8h_source.html">ElectionFileReader.h</a></li>
+<li>src/<a class="el" href="ElectionFileReader_8h_source.html">ElectionFileReader.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

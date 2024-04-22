@@ -1,5 +1,5 @@
 /**
-File Name: mainwindow.h
+@brief File Name: mainwindow.h
 Description: Header file for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display theme
 Author: Elvedin Handzic
 */
@@ -16,6 +16,9 @@ class MainWindow;
 }
 QT_END_NAMESPACE
 
+/**
+*@brief Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display them. 
+*/
 class MainWindow : public QMainWindow, public iUserInterface {
   Q_OBJECT
 

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['type_38',['Type',['../classType.html',1,'']]]
+  ['party_67',['Party',['../classParty.html',1,'']]]
 ];

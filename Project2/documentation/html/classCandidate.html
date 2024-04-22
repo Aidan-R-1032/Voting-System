@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: Candidate Class Reference</title>
+<title>Team17 Evolved Project: Candidate Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -96,9 +96,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a54374a6406e4573391576151916b341f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCandidate.html#a54374a6406e4573391576151916b341f">setVotes</a> (int v)</td></tr>
 <tr class="memdesc:a54374a6406e4573391576151916b341f"><td class="mdescLeft">&#160;</td><td class="mdescRight">alters the number of votes the candidate has received  <a href="classCandidate.html#a54374a6406e4573391576151916b341f">More...</a><br /></td></tr>
 <tr class="separator:a54374a6406e4573391576151916b341f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28ee9d0e0bad0787d9988d4f33d45300"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCandidate.html#a28ee9d0e0bad0787d9988d4f33d45300">setCoinTossResult</a> (int result)</td></tr>
+<tr class="memdesc:a28ee9d0e0bad0787d9988d4f33d45300"><td class="mdescLeft">&#160;</td><td class="mdescRight">sets coin toss result  <a href="classCandidate.html#a28ee9d0e0bad0787d9988d4f33d45300">More...</a><br /></td></tr>
+<tr class="separator:a28ee9d0e0bad0787d9988d4f33d45300"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1cb0a17152e1f11724d90f5509a287f6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6">getCoinTossResult</a> ()</td></tr>
+<tr class="memdesc:a1cb0a17152e1f11724d90f5509a287f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">sets coin toss result  <a href="classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6">More...</a><br /></td></tr>
+<tr class="separator:a1cb0a17152e1f11724d90f5509a287f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>represents a candidate in a election who may or may not belong to a party. </p>
+<p>File Name: Candidate.cc Description: Header file responsible for candidate to represent the candidates as objects Author: Aidan Ruiz</p>
 <dl class="section return"><dt>Returns</dt><dd>There is no return value for this class except the functions below that may have a return value. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -112,9 +119,6 @@ Public Member Functions</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">Candidate::Candidate </td>
@@ -140,11 +144,6 @@ Public Member Functions</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>Constructor for a party object. </p>
@@ -167,14 +166,31 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a1cb0a17152e1f11724d90f5509a287f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1cb0a17152e1f11724d90f5509a287f6">&#9670;&nbsp;</a></span>getCoinTossResult()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int Candidate::getCoinTossResult </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>sets coin toss result </p>
+<dl class="section return"><dt>Returns</dt><dd>returns cointoss result </dd></dl>
+
+</div>
+</div>
 <a id="af862d92e21d66d74f1d5cae92937d3da"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af862d92e21d66d74f1d5cae92937d3da">&#9670;&nbsp;</a></span>getName()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">std::string Candidate::getName </td>
@@ -183,11 +199,6 @@ Public Member Functions</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>gets the name of the candidate </p>
@@ -212,9 +223,6 @@ Public Member Functions</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">std::string Candidate::getParty </td>
@@ -223,11 +231,6 @@ Public Member Functions</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>gets the associated party of the candidate </p>
@@ -252,9 +255,6 @@ Public Member Functions</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">int Candidate::getPartyRank </td>
@@ -263,11 +263,6 @@ Public Member Functions</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>gets the candidates party rank </p>
@@ -292,9 +287,6 @@ Public Member Functions</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">int Candidate::getVotes </td>
@@ -303,11 +295,6 @@ Public Member Functions</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>gets the number of votes the candidate has received </p>
@@ -327,14 +314,37 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a28ee9d0e0bad0787d9988d4f33d45300"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28ee9d0e0bad0787d9988d4f33d45300">&#9670;&nbsp;</a></span>setCoinTossResult()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Candidate::setCoinTossResult </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>result</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>sets coin toss result </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">result</td><td>results number </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a54374a6406e4573391576151916b341f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a54374a6406e4573391576151916b341f">&#9670;&nbsp;</a></span>setVotes()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void Candidate::setVotes </td>
@@ -344,11 +354,6 @@ Public Member Functions</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>alters the number of votes the candidate has received </p>
@@ -369,7 +374,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>Project1/src/<a class="el" href="Candidate_8h_source.html">Candidate.h</a></li>
+<li>src/<a class="el" href="Candidate_8h_source.html">Candidate.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

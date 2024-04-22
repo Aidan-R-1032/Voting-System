@@ -11,8 +11,7 @@ represents an election in a politcal system
 
 
 
-Inheritance diagram for IElection\+Data\+Type\+:
-\nopagebreak
+Inheritance diagram for IElection\+Data\+Type\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -24,17 +23,22 @@ Inheritance diagram for IElection\+Data\+Type\+:
 \item 
 virtual std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ \mbox{\hyperlink{classIElectionDataType_aab05b3132df337a7c3df733fd696a02f}{calculate\+Winners}} ()=0
 \begin{DoxyCompactList}\small\item\em Determines the winners of an election. \end{DoxyCompactList}\item 
-\mbox{\Hypertarget{classIElectionDataType_a37e43d7821ec4452b812a5cd88bdcb55}\label{classIElectionDataType_a37e43d7821ec4452b812a5cd88bdcb55}} 
-void \mbox{\hyperlink{classIElectionDataType_a37e43d7821ec4452b812a5cd88bdcb55}{generate\+Audit\+File}} (std\+::string election\+Type, std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ winners)
+\mbox{\Hypertarget{classIElectionDataType_ab30a680ad61190373343e7f633d9faff}\label{classIElectionDataType_ab30a680ad61190373343e7f633d9faff}} 
+void \mbox{\hyperlink{classIElectionDataType_ab30a680ad61190373343e7f633d9faff}{generate\+Audit\+File}} (std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ winners)
 \begin{DoxyCompactList}\small\item\em Writes the audit file containing for this election. \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classIElectionDataType_a35e3cb506ff3701fa33937c594f0f155}{allocate\+Party\+Seats}} ()
 \begin{DoxyCompactList}\small\item\em Allocates seats to parties based on the largest remainder method. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classIElectionDataType_a22118d3eba640c6008286ee86db35e72}\label{classIElectionDataType_a22118d3eba640c6008286ee86db35e72}} 
+void {\bfseries pre\+Assign\+Coin\+Toss\+Results} ()
+\item 
 int \mbox{\hyperlink{classIElectionDataType_a5ef18c0652f1a2df48521419f5cd455a}{tie\+Breaker}} (\mbox{\hyperlink{classCandidate}{Candidate}} $\ast$candidate1, \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$candidate2)
 \begin{DoxyCompactList}\small\item\em determines which of two candidates wins in the event of a tie \end{DoxyCompactList}\item 
 int \mbox{\hyperlink{classIElectionDataType_a8f7dd1eb85dc7770da7282fa41c7d603}{get\+Num\+Seats}} ()
 \begin{DoxyCompactList}\small\item\em returns the number of seats up for election \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classIElectionDataType_ad0dcace68e4e1244b4171c0deab98b12}{set\+Num\+Seats}} (int s)
 \begin{DoxyCompactList}\small\item\em alters the number of seats up for election \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classIElectionDataType_a01ddec8db51126b542787ea72cb086bc}{get\+Num\+Ballots}} ()
+\begin{DoxyCompactList}\small\item\em returns the number of ballots up for election \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classIElectionDataType_a41e280e1f5e50309838a2d3f618107df}{set\+Num\+Ballots}} (int b)
 \begin{DoxyCompactList}\small\item\em alters the number of ballots \end{DoxyCompactList}\item 
 int \mbox{\hyperlink{classIElectionDataType_adf0707e2493544a38d7b90e4a338b7bc}{get\+Num\+Candidates}} ()
@@ -54,6 +58,9 @@ std\+::string \mbox{\hyperlink{classIElectionDataType_a64cd0d535e582fb6999b154c6
 \begin{DoxyCompactList}\small\item\em gets the name of the file where the data originated \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classIElectionDataType_a7cee06c55df5d9b1f0a4d706908dd748}{add\+Candidate\+Vote}} (int index)
 \begin{DoxyCompactList}\small\item\em adds a vote to the candidate in the vector at a specified index \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classIElectionDataType_adc5cdcb85d7b8ffc6ea676b0aef25afe}\label{classIElectionDataType_adc5cdcb85d7b8ffc6ea676b0aef25afe}} 
+std\+::string {\bfseries get\+Audit\+File} ()
+\item 
 void \mbox{\hyperlink{classIElectionDataType_ad2df69d039a3f3ae8ce45a0b2fe7e652}{add\+Party\+Vote}} (int index)
 \begin{DoxyCompactList}\small\item\em adds a vote to the candidate in the vector at a specified index \end{DoxyCompactList}\item 
 \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ \mbox{\hyperlink{classIElectionDataType_ae1d626f549ec29e2ae1233c3f2dc79a8}{candidate\+At}} (int index)
@@ -62,6 +69,9 @@ void \mbox{\hyperlink{classIElectionDataType_ad2df69d039a3f3ae8ce45a0b2fe7e652}{
 \begin{DoxyCompactList}\small\item\em gets the party at a specific index \end{DoxyCompactList}\item 
 \mbox{\Hypertarget{classIElectionDataType_add78f98b1065c7639f8a2b9391b472b2}\label{classIElectionDataType_add78f98b1065c7639f8a2b9391b472b2}} 
 std\+::vector$<$ \mbox{\hyperlink{classParty}{Party}} $\ast$ $>$ {\bfseries get\+Parties} ()
+\item 
+\mbox{\Hypertarget{classIElectionDataType_a7b15c9ccc2dcd1473c5525d81cb28c2c}\label{classIElectionDataType_a7b15c9ccc2dcd1473c5525d81cb28c2c}} 
+virtual void {\bfseries read\+Multiple\+Files} (std\+::vector$<$ std\+::string $>$ filenames)=0
 \end{DoxyCompactItemize}
 \doxysubsection*{Protected Attributes}
 \begin{DoxyCompactItemize}
@@ -86,11 +96,19 @@ std\+::vector$<$ \mbox{\hyperlink{classCandidate}{Candidate}} $\ast$ $>$ {\bfser
 \item 
 \mbox{\Hypertarget{classIElectionDataType_a5b5512b336e9b522556b3e782963ef7f}\label{classIElectionDataType_a5b5512b336e9b522556b3e782963ef7f}} 
 std\+::string {\bfseries source\+File}
+\item 
+\mbox{\Hypertarget{classIElectionDataType_a4522dc88f1d091850c52d8770efcfe59}\label{classIElectionDataType_a4522dc88f1d091850c52d8770efcfe59}} 
+std\+::string {\bfseries audit\+String}
+\item 
+\mbox{\Hypertarget{classIElectionDataType_a3e79cf3b746cad97c97d302e3edc2039}\label{classIElectionDataType_a3e79cf3b746cad97c97d302e3edc2039}} 
+std\+::string {\bfseries election\+Type} = \char`\"{}undefined\char`\"{}
 \end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
 represents an election in a politcal system 
+
+File Name\+: \mbox{\hyperlink{IElectionDataType_8h_source}{IElection\+Data\+Type.\+h}} Description\+: Interface that defines functionality for different election types (\mbox{\hyperlink{classOPL}{OPL}}, \mbox{\hyperlink{classCPL}{CPL}}) Author\+: Aidan Ruiz 
 
 \doxysubsection{Member Function Documentation}
 \mbox{\Hypertarget{classIElectionDataType_a7cee06c55df5d9b1f0a4d706908dd748}\label{classIElectionDataType_a7cee06c55df5d9b1f0a4d706908dd748}} 
@@ -178,6 +196,19 @@ gets the candidate at a specific index
 {\em index} & the index of the candidate in the candidates vector \\
 \hline
 \end{DoxyParams}
+\mbox{\Hypertarget{classIElectionDataType_a01ddec8db51126b542787ea72cb086bc}\label{classIElectionDataType_a01ddec8db51126b542787ea72cb086bc}} 
+\index{IElectionDataType@{IElectionDataType}!getNumBallots@{getNumBallots}}
+\index{getNumBallots@{getNumBallots}!IElectionDataType@{IElectionDataType}}
+\doxysubsubsection{\texorpdfstring{getNumBallots()}{getNumBallots()}}
+{\footnotesize\ttfamily int IElection\+Data\+Type\+::get\+Num\+Ballots (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+returns the number of ballots up for election 
+
+\begin{DoxyReturn}{Returns}
+the number of ballots up for election 
+\end{DoxyReturn}
 \mbox{\Hypertarget{classIElectionDataType_adf0707e2493544a38d7b90e4a338b7bc}\label{classIElectionDataType_adf0707e2493544a38d7b90e4a338b7bc}} 
 \index{IElectionDataType@{IElectionDataType}!getNumCandidates@{getNumCandidates}}
 \index{getNumCandidates@{getNumCandidates}!IElectionDataType@{IElectionDataType}}
@@ -301,4 +332,4 @@ determines which of two candidates wins in the event of a tie
 
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
-Project1/src/IElection\+Data\+Type.\+h\end{DoxyCompactItemize}
+src/IElection\+Data\+Type.\+h\end{DoxyCompactItemize}

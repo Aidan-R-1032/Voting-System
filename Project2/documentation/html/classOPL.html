@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: OPL Class Reference</title>
+<title>Team17 Evolved Project: OPL Class Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -81,7 +81,9 @@ Inheritance diagram for OPL:</div>
 <div class="center"><img src="classOPL__inherit__graph.png" border="0" usemap="#aOPL_inherit__map" alt="Inheritance graph"/></div>
 <map name="aOPL_inherit__map" id="aOPL_inherit__map">
 <area shape="rect" title="Class representing the Open Party List method for election." alt="" coords="51,80,98,107"/>
+<area shape="rect" href="classMPO.html" title="Class representing the Multiple Popularity Only List method for election." alt="" coords="49,155,101,181"/>
 <area shape="rect" href="classIElectionDataType.html" title="represents an election in a politcal system" alt="" coords="5,5,144,32"/>
+<area shape="rect" href="classMV.html" title="Class representing the Munincipal Voting System election style." alt="" coords="53,229,96,256"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -102,14 +104,23 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a79fcef995d5ad49e8975c1413c2d06fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classOPL.html#a79fcef995d5ad49e8975c1413c2d06fc">sortCandidatesByVotes</a> ()</td></tr>
 <tr class="memdesc:a79fcef995d5ad49e8975c1413c2d06fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sorts the Candidates based off of the votes of each <a class="el" href="classCandidate.html" title="represents a candidate in a election who may or may not belong to a party.">Candidate</a>.  <a href="classOPL.html#a79fcef995d5ad49e8975c1413c2d06fc">More...</a><br /></td></tr>
 <tr class="separator:a79fcef995d5ad49e8975c1413c2d06fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a7417150b5c47d1902cee49f15f80d9"><td class="memItemLeft" align="right" valign="top"><a id="a8a7417150b5c47d1902cee49f15f80d9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>readMultipleFiles</b> (std::vector&lt; std::string &gt; filenames)</td></tr>
+<tr class="separator:a8a7417150b5c47d1902cee49f15f80d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a427df173b681ff3f2478aa1503424f18"><td class="memItemLeft" align="right" valign="top"><a id="a427df173b681ff3f2478aa1503424f18"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>checkHeaders</b> (std::vector&lt; std::string &gt; filenames)</td></tr>
+<tr class="separator:a427df173b681ff3f2478aa1503424f18"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classIElectionDataType"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classIElectionDataType')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classIElectionDataType.html">IElectionDataType</a></td></tr>
-<tr class="memitem:a37e43d7821ec4452b812a5cd88bdcb55 inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="a37e43d7821ec4452b812a5cd88bdcb55"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#a37e43d7821ec4452b812a5cd88bdcb55">generateAuditFile</a> (std::string electionType, std::vector&lt; <a class="el" href="classCandidate.html">Candidate</a> * &gt; winners)</td></tr>
-<tr class="memdesc:a37e43d7821ec4452b812a5cd88bdcb55 inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the audit file containing for this election. <br /></td></tr>
-<tr class="separator:a37e43d7821ec4452b812a5cd88bdcb55 inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab30a680ad61190373343e7f633d9faff inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="ab30a680ad61190373343e7f633d9faff"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#ab30a680ad61190373343e7f633d9faff">generateAuditFile</a> (std::vector&lt; <a class="el" href="classCandidate.html">Candidate</a> * &gt; winners)</td></tr>
+<tr class="memdesc:ab30a680ad61190373343e7f633d9faff inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes the audit file containing for this election. <br /></td></tr>
+<tr class="separator:ab30a680ad61190373343e7f633d9faff inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a35e3cb506ff3701fa33937c594f0f155 inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#a35e3cb506ff3701fa33937c594f0f155">allocatePartySeats</a> ()</td></tr>
 <tr class="memdesc:a35e3cb506ff3701fa33937c594f0f155 inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">Allocates seats to parties based on the largest remainder method.  <a href="classIElectionDataType.html#a35e3cb506ff3701fa33937c594f0f155">More...</a><br /></td></tr>
 <tr class="separator:a35e3cb506ff3701fa33937c594f0f155 inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22118d3eba640c6008286ee86db35e72 inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="a22118d3eba640c6008286ee86db35e72"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>preAssignCoinTossResults</b> ()</td></tr>
+<tr class="separator:a22118d3eba640c6008286ee86db35e72 inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5ef18c0652f1a2df48521419f5cd455a inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#a5ef18c0652f1a2df48521419f5cd455a">tieBreaker</a> (<a class="el" href="classCandidate.html">Candidate</a> *candidate1, <a class="el" href="classCandidate.html">Candidate</a> *candidate2)</td></tr>
 <tr class="memdesc:a5ef18c0652f1a2df48521419f5cd455a inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">determines which of two candidates wins in the event of a tie  <a href="classIElectionDataType.html#a5ef18c0652f1a2df48521419f5cd455a">More...</a><br /></td></tr>
 <tr class="separator:a5ef18c0652f1a2df48521419f5cd455a inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -119,6 +130,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <tr class="memitem:ad0dcace68e4e1244b4171c0deab98b12 inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#ad0dcace68e4e1244b4171c0deab98b12">setNumSeats</a> (int s)</td></tr>
 <tr class="memdesc:ad0dcace68e4e1244b4171c0deab98b12 inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">alters the number of seats up for election  <a href="classIElectionDataType.html#ad0dcace68e4e1244b4171c0deab98b12">More...</a><br /></td></tr>
 <tr class="separator:ad0dcace68e4e1244b4171c0deab98b12 inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01ddec8db51126b542787ea72cb086bc inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#a01ddec8db51126b542787ea72cb086bc">getNumBallots</a> ()</td></tr>
+<tr class="memdesc:a01ddec8db51126b542787ea72cb086bc inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the number of ballots up for election  <a href="classIElectionDataType.html#a01ddec8db51126b542787ea72cb086bc">More...</a><br /></td></tr>
+<tr class="separator:a01ddec8db51126b542787ea72cb086bc inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a41e280e1f5e50309838a2d3f618107df inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#a41e280e1f5e50309838a2d3f618107df">setNumBallots</a> (int b)</td></tr>
 <tr class="memdesc:a41e280e1f5e50309838a2d3f618107df inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">alters the number of ballots  <a href="classIElectionDataType.html#a41e280e1f5e50309838a2d3f618107df">More...</a><br /></td></tr>
 <tr class="separator:a41e280e1f5e50309838a2d3f618107df inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -146,6 +160,9 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" hre
 <tr class="memitem:a7cee06c55df5d9b1f0a4d706908dd748 inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#a7cee06c55df5d9b1f0a4d706908dd748">addCandidateVote</a> (int index)</td></tr>
 <tr class="memdesc:a7cee06c55df5d9b1f0a4d706908dd748 inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds a vote to the candidate in the vector at a specified index  <a href="classIElectionDataType.html#a7cee06c55df5d9b1f0a4d706908dd748">More...</a><br /></td></tr>
 <tr class="separator:a7cee06c55df5d9b1f0a4d706908dd748 inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc5cdcb85d7b8ffc6ea676b0aef25afe inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="adc5cdcb85d7b8ffc6ea676b0aef25afe"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>getAuditFile</b> ()</td></tr>
+<tr class="separator:adc5cdcb85d7b8ffc6ea676b0aef25afe inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad2df69d039a3f3ae8ce45a0b2fe7e652 inherit pub_methods_classIElectionDataType"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classIElectionDataType.html#ad2df69d039a3f3ae8ce45a0b2fe7e652">addPartyVote</a> (int index)</td></tr>
 <tr class="memdesc:ad2df69d039a3f3ae8ce45a0b2fe7e652 inherit pub_methods_classIElectionDataType"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds a vote to the candidate in the vector at a specified index  <a href="classIElectionDataType.html#ad2df69d039a3f3ae8ce45a0b2fe7e652">More...</a><br /></td></tr>
 <tr class="separator:ad2df69d039a3f3ae8ce45a0b2fe7e652 inherit pub_methods_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -183,9 +200,16 @@ std::vector&lt; <a class="el" href="classCandidate.html">Candidate</a> * &gt;&#1
 <tr class="memitem:a5b5512b336e9b522556b3e782963ef7f inherit pro_attribs_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="a5b5512b336e9b522556b3e782963ef7f"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sourceFile</b></td></tr>
 <tr class="separator:a5b5512b336e9b522556b3e782963ef7f inherit pro_attribs_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4522dc88f1d091850c52d8770efcfe59 inherit pro_attribs_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="a4522dc88f1d091850c52d8770efcfe59"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>auditString</b></td></tr>
+<tr class="separator:a4522dc88f1d091850c52d8770efcfe59 inherit pro_attribs_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e79cf3b746cad97c97d302e3edc2039 inherit pro_attribs_classIElectionDataType"><td class="memItemLeft" align="right" valign="top"><a id="a3e79cf3b746cad97c97d302e3edc2039"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>electionType</b> = &quot;undefined&quot;</td></tr>
+<tr class="separator:a3e79cf3b746cad97c97d302e3edc2039 inherit pro_attribs_classIElectionDataType"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Class representing the Open <a class="el" href="classParty.html" title="represents an party in a politcal system that can participate in an election.">Party</a> List method for election. </p>
+<p>File Name: OPL.cc Description: Header file for calculating winners usingOPL Author: Aidan Ruiz </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a06556af9b88876bad33db03eee6f7651"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a06556af9b88876bad33db03eee6f7651">&#9670;&nbsp;</a></span>calculateWinners()</h2>
@@ -220,8 +244,7 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sourceFile</b>
 <dl class="section return"><dt>Returns</dt><dd>Vector containing Cnadidate objects that represents winners. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
-    <tr><td class="paramname">ExceptionType</td><td>| There are no ExceptionType when an exception is thrown. <br  />
- </td></tr>
+    <tr><td class="paramname">ExceptionType</td><td>| There are no ExceptionType when an exception is thrown. </td></tr>
   </table>
   </dd>
 </dl>
@@ -257,7 +280,7 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>sourceFile</b>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li>Project1/src/<a class="el" href="OPL_8h_source.html">OPL.h</a></li>
+<li>src/<a class="el" href="OPL_8h_source.html">OPL.h</a></li>
 </ul>
 </div><!-- contents -->
 <!-- start footer part -->

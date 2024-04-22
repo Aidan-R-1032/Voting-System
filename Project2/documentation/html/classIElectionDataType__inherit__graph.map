@@ -2,4 +2,6 @@
 <area shape="rect" id="node1" title="represents an election in a politcal system" alt="" coords="5,5,144,32"/>
 <area shape="rect" id="node2" href="$classCPL.html" title="Class representing the Closed Party List method for election." alt="" coords="17,80,63,107"/>
 <area shape="rect" id="node3" href="$classOPL.html" title="Class representing the Open Party List method for election." alt="" coords="87,80,134,107"/>
+<area shape="rect" id="node4" href="$classMPO.html" title="Class representing the Multiple Popularity Only List method for election." alt="" coords="85,155,137,181"/>
+<area shape="rect" id="node5" href="$classMV.html" title="Class representing the Munincipal Voting System election style." alt="" coords="89,229,132,256"/>
 </map>

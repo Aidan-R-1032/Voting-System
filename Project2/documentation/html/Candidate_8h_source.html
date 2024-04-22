@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: Project1/src/Candidate.h Source File</title>
+<title>Team17 Evolved Project: src/Candidate.h Source File</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -63,7 +63,7 @@ $(function() {
 
 <div id="nav-path" class="navpath">
   <ul>
-<li class="navelem"><a class="el" href="dir_a02403b15ef5df26b3d4343d9e6dd2de.html">Project1</a></li><li class="navelem"><a class="el" href="dir_fb6daa1fd067b6a4ba48efb10e898369.html">src</a></li>  </ul>
+<li class="navelem"><a class="el" href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li>  </ul>
 </div>
 </div><!-- top -->
 <div class="header">
@@ -71,39 +71,45 @@ $(function() {
 <div class="title">Candidate.h</div>  </div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="preprocessor">#ifndef CANDIDATE_H_</span></div>
-<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160;<span class="preprocessor">#define CANDIDATE_H_</span></div>
-<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160; </div>
-<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="preprocessor">#include &lt;iostream&gt;</span></div>
-<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160; </div>
-<div class="line"><a name="l00014"></a><span class="lineno"><a class="line" href="classCandidate.html">   14</a></span>&#160;<span class="keyword">class </span><a class="code" href="classCandidate.html">Candidate</a> {</div>
-<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160; <span class="keyword">public</span>:</div>
-<div class="line"><a name="l00024"></a><span class="lineno"><a class="line" href="classCandidate.html#a3ac3f73c31bcbc5a8cb7399d0c838af7">   24</a></span>&#160;  <a class="code" href="classCandidate.html#a3ac3f73c31bcbc5a8cb7399d0c838af7">Candidate</a>(std::string name, std::string party, <span class="keywordtype">int</span> ranking):</div>
-<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;   name(name), party(party), ranking(ranking){}</div>
-<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;  </div>
-<div class="line"><a name="l00033"></a><span class="lineno"><a class="line" href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">   33</a></span>&#160;  std::string <a class="code" href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">getName</a>() { <span class="keywordflow">return</span> name; }</div>
-<div class="line"><a name="l00040"></a><span class="lineno"><a class="line" href="classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3">   40</a></span>&#160;  std::string <a class="code" href="classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3">getParty</a>() { <span class="keywordflow">return</span> party; }</div>
-<div class="line"><a name="l00047"></a><span class="lineno"><a class="line" href="classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d">   47</a></span>&#160;  <span class="keywordtype">int</span> <a class="code" href="classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d">getPartyRank</a>() { <span class="keywordflow">return</span> ranking; }</div>
-<div class="line"><a name="l00054"></a><span class="lineno"><a class="line" href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">   54</a></span>&#160;  <span class="keywordtype">int</span> <a class="code" href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">getVotes</a>() { <span class="keywordflow">return</span> votes; }</div>
-<div class="line"><a name="l00061"></a><span class="lineno"><a class="line" href="classCandidate.html#a54374a6406e4573391576151916b341f">   61</a></span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classCandidate.html#a54374a6406e4573391576151916b341f">setVotes</a>(<span class="keywordtype">int</span> v) { votes = v; }</div>
-<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160; </div>
-<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160; <span class="keyword">private</span>:</div>
-<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;  std::string name;</div>
-<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;  std::string party;</div>
-<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;  <span class="keywordtype">int</span> ranking;</div>
-<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;  <span class="keywordtype">int</span> votes = 0;</div>
-<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;};</div>
-<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160; </div>
-<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;<span class="preprocessor">#endif  </span><span class="comment">// CANDIDATE_H_</span></div>
-<div class="ttc" id="aclassCandidate_html"><div class="ttname"><a href="classCandidate.html">Candidate</a></div><div class="ttdoc">represents a candidate in a election who may or may not belong to a party.</div><div class="ttdef"><b>Definition:</b> Candidate.h:14</div></div>
-<div class="ttc" id="aclassCandidate_html_a238fd3ea6db4cb248565ca9e3b3f608a"><div class="ttname"><a href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">Candidate::getVotes</a></div><div class="ttdeci">int getVotes()</div><div class="ttdoc">gets the number of votes the candidate has received</div><div class="ttdef"><b>Definition:</b> Candidate.h:54</div></div>
-<div class="ttc" id="aclassCandidate_html_a3ac3f73c31bcbc5a8cb7399d0c838af7"><div class="ttname"><a href="classCandidate.html#a3ac3f73c31bcbc5a8cb7399d0c838af7">Candidate::Candidate</a></div><div class="ttdeci">Candidate(std::string name, std::string party, int ranking)</div><div class="ttdoc">Constructor for a party object.</div><div class="ttdef"><b>Definition:</b> Candidate.h:24</div></div>
-<div class="ttc" id="aclassCandidate_html_a459c7d0c4e5708ded61d1ad33182a1e3"><div class="ttname"><a href="classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3">Candidate::getParty</a></div><div class="ttdeci">std::string getParty()</div><div class="ttdoc">gets the associated party of the candidate</div><div class="ttdef"><b>Definition:</b> Candidate.h:40</div></div>
-<div class="ttc" id="aclassCandidate_html_a54374a6406e4573391576151916b341f"><div class="ttname"><a href="classCandidate.html#a54374a6406e4573391576151916b341f">Candidate::setVotes</a></div><div class="ttdeci">void setVotes(int v)</div><div class="ttdoc">alters the number of votes the candidate has received</div><div class="ttdef"><b>Definition:</b> Candidate.h:61</div></div>
-<div class="ttc" id="aclassCandidate_html_a6137f3ca6ab23c10915aa75eb64ee53d"><div class="ttname"><a href="classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d">Candidate::getPartyRank</a></div><div class="ttdeci">int getPartyRank()</div><div class="ttdoc">gets the candidates party rank</div><div class="ttdef"><b>Definition:</b> Candidate.h:47</div></div>
-<div class="ttc" id="aclassCandidate_html_af862d92e21d66d74f1d5cae92937d3da"><div class="ttname"><a href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">Candidate::getName</a></div><div class="ttdeci">std::string getName()</div><div class="ttdoc">gets the name of the candidate</div><div class="ttdef"><b>Definition:</b> Candidate.h:33</div></div>
+<div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160; </div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="preprocessor">#ifndef CANDIDATE_H_</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="preprocessor">#define CANDIDATE_H_</span></div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160; </div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor">#include &lt;iostream&gt;</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160; </div>
+<div class="line"><a name="l00024"></a><span class="lineno"><a class="line" href="classCandidate.html">   24</a></span>&#160;<span class="keyword">class </span><a class="code" href="classCandidate.html">Candidate</a> {</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00035"></a><span class="lineno"><a class="line" href="classCandidate.html#a3ac3f73c31bcbc5a8cb7399d0c838af7">   35</a></span>&#160;  <a class="code" href="classCandidate.html#a3ac3f73c31bcbc5a8cb7399d0c838af7">Candidate</a>(std::string name, std::string party, <span class="keywordtype">int</span> ranking);</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160; </div>
+<div class="line"><a name="l00044"></a><span class="lineno"><a class="line" href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">   44</a></span>&#160;  std::string <a class="code" href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">getName</a>();</div>
+<div class="line"><a name="l00052"></a><span class="lineno"><a class="line" href="classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3">   52</a></span>&#160;  std::string <a class="code" href="classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3">getParty</a>();</div>
+<div class="line"><a name="l00060"></a><span class="lineno"><a class="line" href="classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d">   60</a></span>&#160;  <span class="keywordtype">int</span> <a class="code" href="classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d">getPartyRank</a>();</div>
+<div class="line"><a name="l00068"></a><span class="lineno"><a class="line" href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">   68</a></span>&#160;  <span class="keywordtype">int</span> <a class="code" href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">getVotes</a>();</div>
+<div class="line"><a name="l00076"></a><span class="lineno"><a class="line" href="classCandidate.html#a54374a6406e4573391576151916b341f">   76</a></span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classCandidate.html#a54374a6406e4573391576151916b341f">setVotes</a>(<span class="keywordtype">int</span> v);</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160; </div>
+<div class="line"><a name="l00082"></a><span class="lineno"><a class="line" href="classCandidate.html#a28ee9d0e0bad0787d9988d4f33d45300">   82</a></span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classCandidate.html#a28ee9d0e0bad0787d9988d4f33d45300">setCoinTossResult</a>(<span class="keywordtype">int</span> result);</div>
+<div class="line"><a name="l00087"></a><span class="lineno"><a class="line" href="classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6">   87</a></span>&#160;  <span class="keywordtype">int</span> <a class="code" href="classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6">getCoinTossResult</a>();</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160; </div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;  std::string name;</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;  std::string party;</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;  <span class="keywordtype">int</span> ranking;</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;  <span class="keywordtype">int</span> votes = 0;</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;  <span class="keywordtype">int</span> coinTossResult;</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;};</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160; </div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;<span class="preprocessor">#endif  </span><span class="comment">// CANDIDATE_H_</span></div>
+<div class="ttc" id="aclassCandidate_html"><div class="ttname"><a href="classCandidate.html">Candidate</a></div><div class="ttdoc">represents a candidate in a election who may or may not belong to a party.</div><div class="ttdef"><b>Definition:</b> Candidate.h:24</div></div>
+<div class="ttc" id="aclassCandidate_html_a1cb0a17152e1f11724d90f5509a287f6"><div class="ttname"><a href="classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6">Candidate::getCoinTossResult</a></div><div class="ttdeci">int getCoinTossResult()</div><div class="ttdoc">sets coin toss result</div></div>
+<div class="ttc" id="aclassCandidate_html_a238fd3ea6db4cb248565ca9e3b3f608a"><div class="ttname"><a href="classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a">Candidate::getVotes</a></div><div class="ttdeci">int getVotes()</div><div class="ttdoc">gets the number of votes the candidate has received</div></div>
+<div class="ttc" id="aclassCandidate_html_a28ee9d0e0bad0787d9988d4f33d45300"><div class="ttname"><a href="classCandidate.html#a28ee9d0e0bad0787d9988d4f33d45300">Candidate::setCoinTossResult</a></div><div class="ttdeci">void setCoinTossResult(int result)</div><div class="ttdoc">sets coin toss result</div></div>
+<div class="ttc" id="aclassCandidate_html_a3ac3f73c31bcbc5a8cb7399d0c838af7"><div class="ttname"><a href="classCandidate.html#a3ac3f73c31bcbc5a8cb7399d0c838af7">Candidate::Candidate</a></div><div class="ttdeci">Candidate(std::string name, std::string party, int ranking)</div><div class="ttdoc">Constructor for a party object.</div></div>
+<div class="ttc" id="aclassCandidate_html_a459c7d0c4e5708ded61d1ad33182a1e3"><div class="ttname"><a href="classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3">Candidate::getParty</a></div><div class="ttdeci">std::string getParty()</div><div class="ttdoc">gets the associated party of the candidate</div></div>
+<div class="ttc" id="aclassCandidate_html_a54374a6406e4573391576151916b341f"><div class="ttname"><a href="classCandidate.html#a54374a6406e4573391576151916b341f">Candidate::setVotes</a></div><div class="ttdeci">void setVotes(int v)</div><div class="ttdoc">alters the number of votes the candidate has received</div></div>
+<div class="ttc" id="aclassCandidate_html_a6137f3ca6ab23c10915aa75eb64ee53d"><div class="ttname"><a href="classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d">Candidate::getPartyRank</a></div><div class="ttdeci">int getPartyRank()</div><div class="ttdoc">gets the candidates party rank</div></div>
+<div class="ttc" id="aclassCandidate_html_af862d92e21d66d74f1d5cae92937d3da"><div class="ttname"><a href="classCandidate.html#af862d92e21d66d74f1d5cae92937d3da">Candidate::getName</a></div><div class="ttdeci">std::string getName()</div><div class="ttdoc">gets the name of the candidate</div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

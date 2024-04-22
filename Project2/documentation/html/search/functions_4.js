@@ -1,4 +1,24 @@
 var searchData=
 [
-  ['readfile_74',['readFile',['../classElectionFileReader.html#a0fc615637de39d0374cab48dc9a81ff0',1,'ElectionFileReader']]]
+  ['generateauditfile_80',['generateAuditFile',['../classIElectionDataType.html#ab30a680ad61190373343e7f633d9faff',1,'IElectionDataType']]],
+  ['getauditfilefromelection_81',['getAuditFileFromElection',['../classElectionFileReader.html#af0100d9ffd0de96b07f4b963a631d568',1,'ElectionFileReader']]],
+  ['getcandidates_82',['getCandidates',['../classParty.html#adc951a3e8c65310e34035cf22777ff29',1,'Party']]],
+  ['getcointossresult_83',['getCoinTossResult',['../classCandidate.html#a1cb0a17152e1f11724d90f5509a287f6',1,'Candidate']]],
+  ['getfilename_84',['getFileName',['../classiUserInterface.html#a236e61e42307b8335fd9b1038a3558db',1,'iUserInterface::getFileName()'],['../classMainWindow.html#a9676f8593adcf6df8709dfe6934789c4',1,'MainWindow::getFileName()'],['../classterminalUI.html#a7afc9f8fb14b99572c3752f9832439fd',1,'terminalUI::getFileName()']]],
+  ['getfirstalloc_85',['getFirstAlloc',['../classParty.html#a52dc675fa0cf622a017893c00043691a',1,'Party']]],
+  ['getname_86',['getName',['../classCandidate.html#af862d92e21d66d74f1d5cae92937d3da',1,'Candidate::getName()'],['../classParty.html#aac52af6d958b5e84cfcef5d2705330e7',1,'Party::getName()']]],
+  ['getnumballots_87',['getNumBallots',['../classIElectionDataType.html#a01ddec8db51126b542787ea72cb086bc',1,'IElectionDataType']]],
+  ['getnumcandidates_88',['getNumCandidates',['../classIElectionDataType.html#adf0707e2493544a38d7b90e4a338b7bc',1,'IElectionDataType']]],
+  ['getnumparties_89',['getNumParties',['../classIElectionDataType.html#a9ba14ff094ad7253d368df25132140a0',1,'IElectionDataType']]],
+  ['getnumseats_90',['getNumSeats',['../classIElectionDataType.html#a8f7dd1eb85dc7770da7282fa41c7d603',1,'IElectionDataType']]],
+  ['getparty_91',['getParty',['../classCandidate.html#a459c7d0c4e5708ded61d1ad33182a1e3',1,'Candidate']]],
+  ['getpartykey_92',['getPartyKey',['../classParty.html#a5e17c4711c5df7ef4a13c4be1dba2dc5',1,'Party']]],
+  ['getpartyrank_93',['getPartyRank',['../classCandidate.html#a6137f3ca6ab23c10915aa75eb64ee53d',1,'Candidate']]],
+  ['getremainder_94',['getRemainder',['../classParty.html#ad14b136bbc9fc8f330e695e8dc45d35a',1,'Party']]],
+  ['getseats_95',['getSeats',['../classParty.html#a88c0d6edcf133d537b434fe2f3cc3209',1,'Party']]],
+  ['getsecondalloc_96',['getSecondAlloc',['../classParty.html#af943d6fc0b2a03401336fac61e2f318d',1,'Party']]],
+  ['getsourcefile_97',['getSourceFile',['../classIElectionDataType.html#a64cd0d535e582fb6999b154c6bc510b1',1,'IElectionDataType']]],
+  ['getsourcefilefromelection_98',['getSourceFileFromElection',['../classElectionFileReader.html#a6227f0b6fca728a9433c44a4ed77ca2b',1,'ElectionFileReader']]],
+  ['getvotes_99',['getVotes',['../classCandidate.html#a238fd3ea6db4cb248565ca9e3b3f608a',1,'Candidate::getVotes()'],['../classParty.html#af90c58d031501f291f8604df9c534552',1,'Party::getVotes()']]],
+  ['getwinners_100',['getWinners',['../classElectionFileReader.html#a6080339e4ce922b42e762b58175d26fb',1,'ElectionFileReader']]]
 ];

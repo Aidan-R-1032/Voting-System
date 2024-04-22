@@ -23,11 +23,17 @@ int \mbox{\hyperlink{classCandidate_a6137f3ca6ab23c10915aa75eb64ee53d}{get\+Part
 int \mbox{\hyperlink{classCandidate_a238fd3ea6db4cb248565ca9e3b3f608a}{get\+Votes}} ()
 \begin{DoxyCompactList}\small\item\em gets the number of votes the candidate has received \end{DoxyCompactList}\item 
 void \mbox{\hyperlink{classCandidate_a54374a6406e4573391576151916b341f}{set\+Votes}} (int v)
-\begin{DoxyCompactList}\small\item\em alters the number of votes the candidate has received \end{DoxyCompactList}\end{DoxyCompactItemize}
+\begin{DoxyCompactList}\small\item\em alters the number of votes the candidate has received \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classCandidate_a28ee9d0e0bad0787d9988d4f33d45300}{set\+Coin\+Toss\+Result}} (int result)
+\begin{DoxyCompactList}\small\item\em sets coin toss result \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classCandidate_a1cb0a17152e1f11724d90f5509a287f6}{get\+Coin\+Toss\+Result}} ()
+\begin{DoxyCompactList}\small\item\em sets coin toss result \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
 represents a candidate in a election who may or may not belong to a party. 
+
+File Name\+: Candidate.\+cc Description\+: Header file responsible for candidate to represent the candidates as objects Author\+: Aidan Ruiz
 
 \begin{DoxyReturn}{Returns}
 There is no return value for this class except the functions below that may have a return value. 
@@ -44,7 +50,7 @@ There is no return value for this class except the functions below that may have
 \index{Candidate@{Candidate}!Candidate@{Candidate}}
 \index{Candidate@{Candidate}!Candidate@{Candidate}}
 \doxysubsubsection{\texorpdfstring{Candidate()}{Candidate()}}
-{\footnotesize\ttfamily Candidate\+::\+Candidate (\begin{DoxyParamCaption}\item[{std\+::string}]{name,  }\item[{std\+::string}]{party,  }\item[{int}]{ranking }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily Candidate\+::\+Candidate (\begin{DoxyParamCaption}\item[{std\+::string}]{name,  }\item[{std\+::string}]{party,  }\item[{int}]{ranking }\end{DoxyParamCaption})}
 
 
 
@@ -70,11 +76,24 @@ No Return value for this $\vert$ Default Constructor.
 
 
 \doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classCandidate_a1cb0a17152e1f11724d90f5509a287f6}\label{classCandidate_a1cb0a17152e1f11724d90f5509a287f6}} 
+\index{Candidate@{Candidate}!getCoinTossResult@{getCoinTossResult}}
+\index{getCoinTossResult@{getCoinTossResult}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{getCoinTossResult()}{getCoinTossResult()}}
+{\footnotesize\ttfamily int Candidate\+::get\+Coin\+Toss\+Result (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+sets coin toss result 
+
+\begin{DoxyReturn}{Returns}
+returns cointoss result 
+\end{DoxyReturn}
 \mbox{\Hypertarget{classCandidate_af862d92e21d66d74f1d5cae92937d3da}\label{classCandidate_af862d92e21d66d74f1d5cae92937d3da}} 
 \index{Candidate@{Candidate}!getName@{getName}}
 \index{getName@{getName}!Candidate@{Candidate}}
 \doxysubsubsection{\texorpdfstring{getName()}{getName()}}
-{\footnotesize\ttfamily std\+::string Candidate\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily std\+::string Candidate\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
 
 
 
@@ -97,7 +116,7 @@ string representing the name of the candidate
 \index{Candidate@{Candidate}!getParty@{getParty}}
 \index{getParty@{getParty}!Candidate@{Candidate}}
 \doxysubsubsection{\texorpdfstring{getParty()}{getParty()}}
-{\footnotesize\ttfamily std\+::string Candidate\+::get\+Party (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily std\+::string Candidate\+::get\+Party (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
 
 
 
@@ -120,7 +139,7 @@ string representing the party name
 \index{Candidate@{Candidate}!getPartyRank@{getPartyRank}}
 \index{getPartyRank@{getPartyRank}!Candidate@{Candidate}}
 \doxysubsubsection{\texorpdfstring{getPartyRank()}{getPartyRank()}}
-{\footnotesize\ttfamily int Candidate\+::get\+Party\+Rank (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily int Candidate\+::get\+Party\+Rank (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
 
 
 
@@ -143,7 +162,7 @@ the party rank of the candidate
 \index{Candidate@{Candidate}!getVotes@{getVotes}}
 \index{getVotes@{getVotes}!Candidate@{Candidate}}
 \doxysubsubsection{\texorpdfstring{getVotes()}{getVotes()}}
-{\footnotesize\ttfamily int Candidate\+::get\+Votes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily int Candidate\+::get\+Votes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
 
 
 
@@ -162,11 +181,26 @@ the number of votes the candidate has received
 {\em Exception\+Type} & $\vert$ There are no Exception\+Type when an exception is thrown. \\
 \hline
 \end{DoxyExceptions}
+\mbox{\Hypertarget{classCandidate_a28ee9d0e0bad0787d9988d4f33d45300}\label{classCandidate_a28ee9d0e0bad0787d9988d4f33d45300}} 
+\index{Candidate@{Candidate}!setCoinTossResult@{setCoinTossResult}}
+\index{setCoinTossResult@{setCoinTossResult}!Candidate@{Candidate}}
+\doxysubsubsection{\texorpdfstring{setCoinTossResult()}{setCoinTossResult()}}
+{\footnotesize\ttfamily void Candidate\+::set\+Coin\+Toss\+Result (\begin{DoxyParamCaption}\item[{int}]{result }\end{DoxyParamCaption})}
+
+
+
+sets coin toss result 
+
+
+\begin{DoxyParams}{Parameters}
+{\em result} & results number \\
+\hline
+\end{DoxyParams}
 \mbox{\Hypertarget{classCandidate_a54374a6406e4573391576151916b341f}\label{classCandidate_a54374a6406e4573391576151916b341f}} 
 \index{Candidate@{Candidate}!setVotes@{setVotes}}
 \index{setVotes@{setVotes}!Candidate@{Candidate}}
 \doxysubsubsection{\texorpdfstring{setVotes()}{setVotes()}}
-{\footnotesize\ttfamily void Candidate\+::set\+Votes (\begin{DoxyParamCaption}\item[{int}]{v }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+{\footnotesize\ttfamily void Candidate\+::set\+Votes (\begin{DoxyParamCaption}\item[{int}]{v }\end{DoxyParamCaption})}
 
 
 
@@ -189,4 +223,4 @@ returns the votes $\vert$ Void function
 
 The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
 \item 
-Project1/src/Candidate.\+h\end{DoxyCompactItemize}
+src/Candidate.\+h\end{DoxyCompactItemize}

@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['electionfilereader_44',['ElectionFileReader',['../classElectionFileReader.html',1,'']]]
+  ['electionfilereader_59',['ElectionFileReader',['../classElectionFileReader.html',1,'']]],
+  ['electioninitializer_60',['ElectionInitializer',['../classElectionInitializer.html',1,'']]]
 ];

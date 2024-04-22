@@ -1,0 +1,5 @@
+<map id="MPO" name="MPO">
+<area shape="rect" id="node1" title="Class representing the Multiple Popularity Only List method for election." alt="" coords="49,155,101,181"/>
+<area shape="rect" id="node2" href="$classOPL.html" title="Class representing the Open Party List method for election." alt="" coords="51,80,98,107"/>
+<area shape="rect" id="node3" href="$classIElectionDataType.html" title="represents an election in a politcal system" alt="" coords="5,5,144,32"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="terminalUI" name="terminalUI">
+<area shape="rect" id="node1" title="This class represents terminalUI that users can input into the software via the terminal." alt="" coords="17,80,108,107"/>
+<area shape="rect" id="node2" href="$classiUserInterface.html" title="Interface used by the classes that implement input/output for the Voting System." alt="" coords="5,5,120,32"/>
+</map>

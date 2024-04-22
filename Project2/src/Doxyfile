@@ -1,16 +1,16 @@
 # Doxyfile configuration
 
-INPUT                  = Project2/src
+INPUT                  = src
 
-OUTPUT_DIRECTORY       = Project2/documentation
+OUTPUT_DIRECTORY       = documentation
 
 FILE_PATTERNS          = *.h
 
-PROJECT_NAME           = "Team17 Project"
+PROJECT_NAME           = "Team17 Evolved Project"
 
 PROJECT_NUMBER         = 1.0
 
 
-PROJECT_BRIEF          = "The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.
+PROJECT_BRIEF          = "This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) & Municipal Voting (MV)."
 
 

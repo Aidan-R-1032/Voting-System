@@ -4,7 +4,9 @@
 #include "MPO.h"
 #include <string>
 #include <vector>
-
+/**
+ * @brief Class representing the Munincipal Voting System election style.
+ */
 class MV : public MPO {
     public: 
         MV() { this->electionType = "MV"; }

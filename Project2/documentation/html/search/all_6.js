@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['party_28',['Party',['../classParty.html',1,'Party'],['../classParty.html#ab7eb172ab879241b8a3d55a6dfff2417',1,'Party::Party()']]],
-  ['partyat_29',['partyAt',['../classIElectionDataType.html#ab6b3a3596eb41620f9adfd39b4ff97e6',1,'IElectionDataType']]]
+  ['mainwindow_35',['MainWindow',['../classMainWindow.html',1,'MainWindow'],['../classMainWindow.html#a996c5a2b6f77944776856f08ec30858d',1,'MainWindow::MainWindow()']]],
+  ['mpo_36',['MPO',['../classMPO.html',1,'']]],
+  ['mv_37',['MV',['../classMV.html',1,'']]]
 ];

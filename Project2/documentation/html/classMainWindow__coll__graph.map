@@ -1,0 +1,5 @@
+<map id="MainWindow" name="MainWindow">
+<area shape="rect" id="node1" title="Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and..." alt="" coords="79,80,186,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,5,121,32"/>
+<area shape="rect" id="node3" href="$classiUserInterface.html" title="Interface used by the classes that implement input/output for the Voting System." alt="" coords="146,5,261,32"/>
+</map>

@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Team17 Project: Class Hierarchy</title>
+<title>Team17 Evolved Project: Class Hierarchy</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -21,10 +21,10 @@
  <tbody>
  <tr style="height: 56px;">
   <td id="projectalign" style="padding-left: 0.5em;">
-   <div id="projectname">Team17 Project
+   <div id="projectname">Team17 Evolved Project
    &#160;<span id="projectnumber">1.0</span>
    </div>
-   <div id="projectbrief">The project invovles developing a voting system that utilzies the software requirement specification (SRS) document and software design document (SDD) that was worked on beforehand throughout the previous stages of the Waterfall process. This project focuses on targeting two different voting system elections: Closed Party List and Open Party List. With different algorithms created, this project will be able to calculate the winners from different party elections.</div>
+   <div id="projectbrief">This Project involves adding on to our previous project by adding multiple functions that can handle 2 more different types of elections. The two new elections that this project additionally handles are Multiple Popularity Only (MPO) &amp; Municipal Voting (MV).</div>
   </td>
  </tr>
  </tbody>
@@ -80,14 +80,29 @@ $(function() {
 <area shape="rect" href="classElectionFileReader.html" title="the class that is responsible for translating a csv file to an IElectionDataType" alt="" coords="5,5,148,32"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_2.png" border="0" usemap="#aIElectionDataType" alt=""/>
+<tr><td><img src="inherit_graph_2.png" border="0" usemap="#aElectionInitializer" alt=""/>
+<map name="aElectionInitializer" id="aElectionInitializer">
+<area shape="rect" href="classElectionInitializer.html" title="This class servers as the intitializer for the election process." alt="" coords="5,5,140,32"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_3.png" border="0" usemap="#aIElectionDataType" alt=""/>
 <map name="aIElectionDataType" id="aIElectionDataType">
 <area shape="rect" href="classIElectionDataType.html" title="represents an election in a politcal system" alt="" coords="5,31,144,57"/>
 <area shape="rect" href="classCPL.html" title="Class representing the Closed Party List method for election." alt="" coords="192,5,239,32"/>
 <area shape="rect" href="classOPL.html" title="Class representing the Open Party List method for election." alt="" coords="192,56,239,83"/>
+<area shape="rect" href="classMPO.html" title="Class representing the Multiple Popularity Only List method for election." alt="" coords="287,56,339,83"/>
+<area shape="rect" href="classMV.html" title="Class representing the Munincipal Voting System election style." alt="" coords="387,56,429,83"/>
 </map>
 </td></tr>
-<tr><td><img src="inherit_graph_3.png" border="0" usemap="#aParty" alt=""/>
+<tr><td><img src="inherit_graph_4.png" border="0" usemap="#aiUserInterface" alt=""/>
+<map name="aiUserInterface" id="aiUserInterface">
+<area shape="rect" href="classiUserInterface.html" title="Interface used by the classes that implement input/output for the Voting System." alt="" coords="6,56,121,83"/>
+<area shape="rect" href="classMainWindow.html" title="Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and..." alt="" coords="169,5,276,32"/>
+<area shape="rect" href="classterminalUI.html" title="This class represents terminalUI that users can input into the software via the terminal." alt="" coords="177,56,268,83"/>
+<area shape="rect" title=" " alt="" coords="5,5,121,32"/>
+</map>
+</td></tr>
+<tr><td><img src="inherit_graph_5.png" border="0" usemap="#aParty" alt=""/>
 <map name="aParty" id="aParty">
 <area shape="rect" href="classParty.html" title="represents an party in a politcal system that can participate in an election." alt="" coords="5,5,61,32"/>
 </map>

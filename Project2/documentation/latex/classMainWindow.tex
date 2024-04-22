@@ -1,0 +1,70 @@
+\hypertarget{classMainWindow}{}\doxysection{Main\+Window Class Reference}
+\label{classMainWindow}\index{MainWindow@{MainWindow}}
+
+
+Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display them.  
+
+
+
+
+{\ttfamily \#include $<$mainwindow.\+h$>$}
+
+
+
+Inheritance diagram for Main\+Window\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=272pt]{classMainWindow__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Main\+Window\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=272pt]{classMainWindow__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classMainWindow_a996c5a2b6f77944776856f08ec30858d}\label{classMainWindow_a996c5a2b6f77944776856f08ec30858d}} 
+\mbox{\hyperlink{classMainWindow_a996c5a2b6f77944776856f08ec30858d}{Main\+Window}} (QWidget $\ast$parent=nullptr)
+\begin{DoxyCompactList}\small\item\em QT window constructor. \end{DoxyCompactList}\item 
+std\+::vector$<$ std\+::string $>$ \mbox{\hyperlink{classMainWindow_a9676f8593adcf6df8709dfe6934789c4}{get\+File\+Name}} () const override
+\begin{DoxyCompactList}\small\item\em Retrieves the file path of csv. \end{DoxyCompactList}\item 
+\mbox{\Hypertarget{classMainWindow_ae5212e0e2ccc7fbbed6a83e8d1c24be8}\label{classMainWindow_ae5212e0e2ccc7fbbed6a83e8d1c24be8}} 
+void \mbox{\hyperlink{classMainWindow_ae5212e0e2ccc7fbbed6a83e8d1c24be8}{display\+Results}} () const override
+\begin{DoxyCompactList}\small\item\em Displays the results on the QT window. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Main Window for Qt GUI for Voting System that allows user to enter ballot file, calculate results and display them. 
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classMainWindow_a9676f8593adcf6df8709dfe6934789c4}\label{classMainWindow_a9676f8593adcf6df8709dfe6934789c4}} 
+\index{MainWindow@{MainWindow}!getFileName@{getFileName}}
+\index{getFileName@{getFileName}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{getFileName()}{getFileName()}}
+{\footnotesize\ttfamily std\+::vector$<$std\+::string$>$ Main\+Window\+::get\+File\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Retrieves the file path of csv. 
+
+\begin{DoxyReturn}{Returns}
+A string with filepath 
+\end{DoxyReturn}
+
+
+Implements \mbox{\hyperlink{classiUserInterface_a236e61e42307b8335fd9b1038a3558db}{i\+User\+Interface}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+src/mainwindow.\+h\end{DoxyCompactItemize}

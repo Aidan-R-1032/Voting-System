@@ -61,8 +61,8 @@ std::string OPL::checkHeaders(std::vector<std::string> filenames) {
 
     std::string electionType;
     if (!std::getline(rfile, electionType)) {
-      std::cout << "Failed to read election type from file: " << filenames[i] << std::end;
-      rfile.close()
+      std::cout << "Failed to read election type from file: " << filenames[i] << std::endl;
+      rfile.close();
       continue; //Move to nexrt file
     }
 
@@ -82,10 +82,10 @@ std::string OPL::checkHeaders(std::vector<std::string> filenames) {
 
     std::getline(rfile, line);  // skip this line (number of ballots) as its
                                 // different for each file
-                                if (rfile.fail(0) {
+                                if (rfile.fail()) {
                                   std::cout << "Failed to read line from file." << std::endl;
                                   rfile.close();
-                                })
+                                }
 
     ballotsString = ballotsString + line + "\n";
 

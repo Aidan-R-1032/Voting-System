@@ -95,7 +95,7 @@ std::string CPL::checkHeaders(const std::vector<std::string> filenames) {
       rfile.close();
       std::cout << "Failed to read number of parties" << std::endl;
     } 
-    fileHeader = fileHeader + line + "\n"
+    fileHeader = fileHeader + line + "\n";
     fileNumParties = std::stoi(line);
 
     for (int i = 0; i < fileNumParties; i++) {
